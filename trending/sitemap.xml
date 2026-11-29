@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://detailz.xyz/trending/rayan-cherki/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/premier-league-standings/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/tee-higgins/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/roma-vs-monza/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -8,7 +9,6 @@
   <url><loc>https://detailz.xyz/trending/appletv/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/aris-vs-olympiacos/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/roma-monza/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/rayan-cherki/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/cherki/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/homelander/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/matvei-michkov/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
