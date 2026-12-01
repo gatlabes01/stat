@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://detailz.xyz/trending/new-zealand-vs-india/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/kevin-durant/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/amber-alert/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/garett-bolles/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/anzalone/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/murray-state-basketball/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -8,9 +11,6 @@
   <url><loc>https://detailz.xyz/trending/christmas-at-graceland/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ryan-rollins/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/who-killed-abby-in-hunting-wives/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/new-zealand-vs-india/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/kevin-durant/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/amber-alert/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/matvei-michkov/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/mark-harmon/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/stock-market-23-hours/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
