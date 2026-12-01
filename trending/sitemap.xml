@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://detailz.xyz/trending/montana-vs-arizona-state/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/mitchell-evans/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/new-zealand-vs-india/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/supreme-court-ar-15/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/apple-pay-down/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/laura-rutledge/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/baylor-scheierman/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -10,7 +11,6 @@
   <url><loc>https://detailz.xyz/trending/garett-bolles/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/m-night-shyamalan/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/jabari-smith-jr/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/montana-vs-arizona-state/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/stock-market-23-hours/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/spencer-rattler/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/universal-studios-orlando/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -299,7 +299,6 @@
   <url><loc>https://detailz.xyz/trending/nashville-vs-cincinnati/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/the-last-of-us-season-3/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/shane-buechele/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/mitchell-evans/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/valencia-vs-osasuna/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/mendoza/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/the-rolling-stones-foreign-tongues-loose-lips/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -722,6 +721,7 @@
   <url><loc>https://detailz.xyz/trending/sga/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/wes-moore/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ncaaf/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/supreme-court-ar-15/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/noaa-la-nina-winter-outlook/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/usc-basketball/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/robin-williams/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
