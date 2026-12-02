@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://detailz.xyz/trending/book/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/mega-millions/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/story/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/gas-prices/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -9,7 +10,6 @@
   <url><loc>https://detailz.xyz/trending/megyn-kelly/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/fundraiser/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/rockstar-games-gta-vi/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/book/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ana-de-armas/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/stock-market-23-hours/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/spencer-rattler/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
