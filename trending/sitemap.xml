@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://detailz.xyz/trending/cfp-rankings/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/knicks-vs-bulls/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/iowa-vs-drake/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/iowa-vs-purdue/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/avalanche-vs-bruins/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -11,6 +9,8 @@
   <url><loc>https://detailz.xyz/trending/concacaf-w-championship/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/sabres-vs-oilers/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/florida-state-vs-tennessee/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/cfp-rankings/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/knicks-vs-bulls/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/matvei-michkov/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/john-wayne-airport-name-change/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/mark-harmon/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
