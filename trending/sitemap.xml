@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://detailz.xyz/trending/river/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/school/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/star/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/book/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/car/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/milk/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/rain/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/office/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/school/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/star/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/car/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/wa/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/sun/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/soccer/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/wallet/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -870,7 +870,6 @@
   <url><loc>https://detailz.xyz/trending/womens-college-basketball/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/michael-porter-jr/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/robert-wagner/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/office/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/trump-red-cross/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/taylor-swift/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/mlb-free-agents/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -1249,6 +1248,7 @@
   <url><loc>https://detailz.xyz/trending/robin-givens/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/tennessee-basketball/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/will-ferrell/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/river/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/raptors-vs-rockets/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/real-sociedad-vs-real-madrid-standings/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/wisconsin-vs-northwestern/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -1571,6 +1571,7 @@
   <url><loc>https://detailz.xyz/trending/mccaffrey/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/jay-glazer/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/jim-mora/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/book/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/caleb-williams-injury/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/market/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/jumanji-open-world/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
