@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://detailz.xyz/trending/weather/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/rocket-launch-today/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/weather-radar/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/radar/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/national-cookie-day-2026/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/john-bolton/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -11,6 +9,8 @@
   <url><loc>https://detailz.xyz/trending/chinese-golf-clubs-shut-down/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/army-navy-game-2026/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/aoc/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/weather/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/weather-radar/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/stock-market-23-hours/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/spencer-rattler/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/universal-studios-orlando/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
