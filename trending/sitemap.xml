@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://detailz.xyz/trending/daycare-center/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/perijove/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/lily-collins/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/back-4-blood-2/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/shane-winnings-promise-keepers/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -11,6 +9,8 @@
   <url><loc>https://detailz.xyz/trending/michelle-yeoh/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/misty-aalto/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/north-west/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/daycare-center/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/game-awards/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/nico-williams/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/stock-market-23-hours/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/spencer-rattler/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -1757,6 +1757,7 @@
   <url><loc>https://detailz.xyz/trending/what-football-games-are-on-today/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/southern-california-flooding/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/todd-bowles/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/perijove/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/weather-winter-storm-warning/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/new-jersey-port-blocks-russian-fuel/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/vikings-football/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -3288,7 +3289,6 @@
   <url><loc>https://detailz.xyz/trending/malik-monk/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/al-hazem-vs-al-nassr/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/como-vs-juventus/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/game-awards/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/chicago-fire-nbc-schedule-change/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/cska-sofia-vs-trabzonspor/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/is-giannis-playing-today/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
