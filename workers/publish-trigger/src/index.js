@@ -2,7 +2,8 @@
  * Cloudflare Cron → GitHub repository_dispatch for trending + TMZ news workflows.
  * Secret: wrangler secret put GITHUB_PAT
  */
-const EVENTS = ["publish-trending", "publish-news"];
+/** News first — TMZ drops need the fastest publish + index path. */
+const EVENTS = ["publish-news", "publish-trending"];
 
 async function dispatch(eventType, token, repo) {
   const res = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {

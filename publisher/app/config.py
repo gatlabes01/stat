@@ -23,6 +23,7 @@ class Settings:
     enrich_batch_size: int
     reenrich_rounds: int
     reenrich_batch_size: int
+    instant_index_deploy_wait_seconds: float
     openai_api_key: str | None
     openai_base_url: str
     openai_model: str
@@ -62,6 +63,9 @@ def load_settings() -> Settings:
         enrich_batch_size=int(os.environ.get("ENRICH_BATCH_SIZE", "20")),
         reenrich_rounds=int(os.environ.get("REENRICH_ROUNDS", "3")),
         reenrich_batch_size=int(os.environ.get("REENRICH_BATCH", "15")),
+        instant_index_deploy_wait_seconds=float(
+            os.environ.get("INSTANT_INDEX_DEPLOY_WAIT_SECONDS", "45")
+        ),
         openai_api_key=os.environ.get("OPENAI_API_KEY") or None,
         openai_base_url=base,
         openai_model=os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),

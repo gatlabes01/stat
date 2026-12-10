@@ -90,11 +90,13 @@ def run_once(*, deploy: str) -> None:
         for s in sync_result.get("enriched_slugs") or []:
             if s and s not in fresh:
                 fresh.append(s)
-        pub = publish_to_github(new_slugs=fresh)
+        pub = publish_to_github(
+            new_slugs=fresh,
+            breaking_slugs=list(sync_result.get("new_slugs") or []),
+        )
         if pub.get("pushed"):
             log.info("Pushed to %s/%s", pub["remote"], pub["branch"])
-            log.info("Sitemap ping: %s", pub.get("sitemap_ping"))
-            log.info("IndexNow: %s", pub.get("indexnow"))
+            log.info("Instant index (breaking=%s): %s", pub.get("breaking_count"), pub.get("instant_index"))
         else:
             log.info("Nothing to push (%s)", pub.get("reason"))
     elif deploy != "none":

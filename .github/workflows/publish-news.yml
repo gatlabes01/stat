@@ -61,6 +61,7 @@ jobs:
           REENRICH_BATCH: "15"
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INSTANT_INDEX_DEPLOY_WAIT_SECONDS: "45"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

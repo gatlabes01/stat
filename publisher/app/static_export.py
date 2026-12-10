@@ -4,7 +4,7 @@ import json
 import os
 import re
 import shutil
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -12,10 +12,16 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from app import database as db
 from app.config import SETTINGS
 from app.paths import project_root
-from app.format_dates import format_story_date, to_iso8601
+from app.format_dates import (
+    format_story_date,
+    parse_utc,
+    to_google_news_iso,
+    to_iso8601,
+    to_rss_pub_date,
+)
 from app.faq_util import faq_to_schema, news_faq_fallback, parse_faq_json
 from app.htmltext import decode_html_text
-from app.seo_ping import ensure_indexnow_key_file
+from app.seo_ping import ensure_indexnow_key_file, escape_xml_text
 from app.sync import COPYRIGHT_NOTICE
 
 TEMPLATES = project_root() / "templates"
@@ -87,22 +93,67 @@ def _news_thumb_url(slug: str, *roots: Path) -> str | None:
 
 
 def _ensure_news_sitemap_index(repo_root: Path, lastmod: str) -> None:
-    loc = f"{SETTINGS.site_url.rstrip('/')}{SETTINGS.news_base_path.rstrip('/')}/sitemap.xml"
-    for name in ("sitemap_index.xml", "sitemap.xml"):
+    base = f"{SETTINGS.site_url.rstrip('/')}{SETTINGS.news_base_path.rstrip('/')}"
+    wanted = (
+        f"{base}/sitemap.xml",
+        f"{base}/news-sitemap.xml",
+    )
+    for name in ("sitemap_index.xml",):
         path = repo_root / name
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        if "/news/sitemap.xml" in text:
+        changed = False
+        for loc in wanted:
+            if loc in text:
+                continue
+            entry = (
+                f"\t<sitemap>\n\t\t<loc>{loc}</loc>\n\t\t<lastmod>{lastmod}</lastmod>\n\t</sitemap>\n"
+            )
+            if "</sitemapindex>" in text:
+                text = text.replace("</sitemapindex>", entry + "</sitemapindex>")
+                changed = True
+        if changed:
+            path.write_text(text, encoding="utf-8")
+
+
+def _write_google_news_sitemap(story_rows: list[dict], news_out: Path) -> None:
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+    lines: list[str] = []
+    pub_name = escape_xml_text(SETTINGS.site_name)
+    for s in story_rows:
+        slug = s.get("slug")
+        if not slug:
             continue
-        entry = (
-            f"\t<sitemap>\n\t\t<loc>{loc}</loc>\n\t\t<lastmod>{lastmod}</lastmod>\n\t</sitemap>\n"
+        dt = parse_utc(s.get("published_at"))
+        if dt and dt < cutoff:
+            continue
+        loc = _abs_url(f"/{slug}/")
+        title = escape_xml_text(s.get("title") or s.get("seo_title") or slug)
+        when = to_google_news_iso(s.get("published_at"))
+        lines.append(
+            "  <url>\n"
+            f"    <loc>{loc}</loc>\n"
+            "    <news:news>\n"
+            "      <news:publication>\n"
+            f"        <news:name>{pub_name}</news:name>\n"
+            "        <news:language>en</news:language>\n"
+            "      </news:publication>\n"
+            f"      <news:publication_date>{when}</news:publication_date>\n"
+            f"      <news:title>{title}</news:title>\n"
+            "    </news:news>\n"
+            "  </url>"
         )
-        if "</sitemapindex>" in text:
-            text = text.replace("</sitemapindex>", entry + "</sitemapindex>")
-        else:
-            continue
-        path.write_text(text, encoding="utf-8")
+    if not lines:
+        return
+    body = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+        '        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(lines)
+        + "\n</urlset>\n"
+    )
+    (news_out / "news-sitemap.xml").write_text(body, encoding="utf-8")
 
 
 def _sitemap_lastmod(published_at: str | None, enriched_at: str | None) -> str:
@@ -222,6 +273,7 @@ def export_static_site(export_dir: Path | None = None) -> dict:
             story["image_url_abs"] = ""
         story["published_label"] = format_story_date(story.get("published_at"))
         story["published_iso"] = to_iso8601(story.get("published_at"))
+        story["rss_pub_date"] = to_rss_pub_date(story.get("published_at"))
         story["modified_iso"] = to_iso8601(story.get("enriched_at") or story.get("published_at"))
         faq_raw = parse_faq_json(story.get("faq_json"))
         if not faq_raw:
@@ -313,13 +365,16 @@ def export_static_site(export_dir: Path | None = None) -> dict:
         + "\n</urlset>\n"
     )
     (news_out / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    _write_google_news_sitemap(story_rows, news_out)
 
-    (news_out / "robots.txt").write_text(
-        "User-agent: *\n"
-        "Allow: /\n"
-        f"Sitemap: {_abs_url('/sitemap.xml')}\n",
-        encoding="utf-8",
-    )
+    robot_lines = [
+        "User-agent: *",
+        "Allow: /",
+        f"Sitemap: {_abs_url('/sitemap.xml')}",
+    ]
+    if (news_out / "news-sitemap.xml").is_file():
+        robot_lines.append(f"Sitemap: {_abs_url('/news-sitemap.xml')}")
+    (news_out / "robots.txt").write_text("\n".join(robot_lines) + "\n", encoding="utf-8")
 
     legacy_articles = news_out / "article"
     if legacy_articles.is_dir():

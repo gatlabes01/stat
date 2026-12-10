@@ -10,8 +10,8 @@ from app.git_keep import git_add_keep
 from app.seo_ping import (
     ensure_indexnow_key_file,
     merge_indexnow_urls,
+    notify_instant_news_release,
     parse_sitemap_locs,
-    ping_sitemap,
     submit_indexnow,
 )
 from app.paths import project_root
@@ -32,6 +32,7 @@ def publish_to_github(
     export_dir: Path | None = None,
     message: str | None = None,
     new_slugs: list[str] | None = None,
+    breaking_slugs: list[str] | None = None,
 ) -> dict:
     root = Path(SETTINGS.repo_root).resolve()
     news_dir = news_root_dir(export_dir).resolve()
@@ -107,24 +108,42 @@ def publish_to_github(
     if last_err:
         raise RuntimeError(last_err)
 
-    ping = ping_sitemap(_abs_url("/sitemap.xml"))
-    ping.update(
-        {f"index_{k}": v for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()}
-    )
-    indexnow: dict = {"skipped": True}
-    if SETTINGS.indexnow_key:
-        host = SETTINGS.site_url.rstrip("/")
-        fresh = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
+    site_base = SETTINGS.site_url.rstrip("/")
+    sitemap_urls = [
+        _abs_url("/sitemap.xml"),
+        f"{site_base}/sitemap_index.xml",
+    ]
+    if (news_dir / "news-sitemap.xml").is_file():
+        sitemap_urls.append(_abs_url("/news-sitemap.xml"))
+
+    breaking = breaking_slugs if breaking_slugs is not None else (new_slugs or [])
+    article_urls = [_abs_url(f"/{s}/") for s in breaking if s]
+    feed_url = _abs_url("/feed.xml")
+
+    instant: dict = {"skipped": True}
+    if article_urls:
+        instant = notify_instant_news_release(
+            site_url=SETTINGS.site_url,
+            indexnow_key=SETTINGS.indexnow_key,
+            article_urls=article_urls,
+            feed_url=feed_url,
+            sitemap_urls=sitemap_urls,
+            deploy_wait_seconds=SETTINGS.instant_index_deploy_wait_seconds,
+            retry_attempts=2,
+        )
+    elif SETTINGS.indexnow_key:
         from_sitemap = parse_sitemap_locs(news_dir / "sitemap.xml")
-        urls = merge_indexnow_urls([[_abs_url("/")], fresh, from_sitemap])
+        urls = merge_indexnow_urls([[_abs_url("/")], from_sitemap])
         if urls:
-            indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
+            instant = {
+                "indexnow_full": submit_indexnow(SETTINGS.site_url, SETTINGS.indexnow_key, urls)
+            }
 
     return {
         "pushed": True,
         "branch": SETTINGS.git_branch,
         "remote": SETTINGS.git_remote,
         "commit_message": commit_msg,
-        "sitemap_ping": ping,
-        "indexnow": indexnow,
+        "instant_index": instant,
+        "breaking_count": len(article_urls),
     }

@@ -2,11 +2,24 @@ from __future__ import annotations
 
 import json
 import logging
+import time
 import urllib.parse
 import urllib.request
+import xml.sax.saxutils as xml_escape
 from pathlib import Path
 
 log = logging.getLogger(__name__)
+
+INDEXNOW_POST_ENDPOINTS = (
+    "https://api.indexnow.org/IndexNow",
+    "https://www.bing.com/indexnow",
+    "https://yandex.com/indexnow/indexnow",
+)
+
+PUBSUB_HUBS = (
+    "https://pubsubhubbub.appspot.com/",
+    "https://pubsubhubbub.superfeedr.com/",
+)
 
 
 def ensure_indexnow_key_file(repo_root: Path, key: str | None) -> Path | None:
@@ -20,7 +33,7 @@ def ensure_indexnow_key_file(repo_root: Path, key: str | None) -> Path | None:
 
 
 def ping_sitemap(sitemap_url: str) -> dict:
-    """Tell Google/Bing to recrawl the news sitemap after a publish."""
+    """Tell Google/Bing to recrawl a sitemap after a publish."""
     results: dict[str, str] = {}
     for name, base in (
         ("google", "https://www.google.com/ping?sitemap="),
@@ -34,6 +47,17 @@ def ping_sitemap(sitemap_url: str) -> dict:
             log.warning("%s sitemap ping failed: %s", name, exc)
             results[name] = f"error:{exc}"
     return results
+
+
+def ping_sitemaps(urls: list[str]) -> dict:
+    out: dict[str, str] = {}
+    for loc in urls:
+        if not loc:
+            continue
+        label = loc.rsplit("/", 1)[-1] or loc
+        for k, v in ping_sitemap(loc).items():
+            out[f"{label}_{k}"] = v
+    return out
 
 
 def parse_sitemap_locs(sitemap_path: Path) -> list[str]:
@@ -64,7 +88,7 @@ def merge_indexnow_urls(*groups: list[str] | None) -> list[str]:
 
 
 def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:
-    """Notify Bing/Yandex/others via IndexNow (optional INDEXNOW_KEY on site root)."""
+    """Notify search engines via IndexNow (optional INDEXNOW_KEY on site root)."""
     if not key or not url_list:
         return {"skipped": "no_key_or_urls"}
     host = site_host.replace("https://", "").replace("http://", "").strip("/")
@@ -72,18 +96,102 @@ def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:
     payload = {
         "host": host,
         "key": key,
+        "keyLocation": f"https://{host}/{key}.txt",
         "urlList": unique,
     }
     data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.indexnow.org/IndexNow",
-        data=data,
-        headers={"Content-Type": "application/json; charset=utf-8"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            return {"status": resp.status, "count": len(unique)}
-    except Exception as exc:
-        log.warning("IndexNow submit failed: %s", exc)
-        return {"error": str(exc)}
+    results: dict[str, str | int] = {"count": len(unique)}
+    for endpoint in INDEXNOW_POST_ENDPOINTS:
+        req = urllib.request.Request(
+            endpoint,
+            data=data,
+            headers={"Content-Type": "application/json; charset=utf-8"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                results[endpoint] = resp.status
+        except Exception as exc:
+            log.warning("IndexNow %s failed: %s", endpoint, exc)
+            results[endpoint] = str(exc)
+    return results
+
+
+def ping_pubsubhubbub(feed_url: str) -> dict:
+    """Ping WebSub hubs so feed readers (including Google) see updates immediately."""
+    if not feed_url:
+        return {"skipped": "no_feed"}
+    results: dict[str, str] = {}
+    body = urllib.parse.urlencode(
+        {
+            "hub.mode": "publish",
+            "hub.url": feed_url,
+        }
+    ).encode("utf-8")
+    for hub in PUBSUB_HUBS:
+        req = urllib.request.Request(
+            hub,
+            data=body,
+            headers={"Content-Type": "application/x-www-form-urlencoded"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                results[hub] = f"ok:{resp.status}"
+        except Exception as exc:
+            log.warning("PubSubHubbub %s failed: %s", hub, exc)
+            results[hub] = f"error:{exc}"
+    return results
+
+
+def notify_instant_news_release(
+    *,
+    site_url: str,
+    indexnow_key: str | None,
+    article_urls: list[str],
+    feed_url: str,
+    sitemap_urls: list[str],
+    deploy_wait_seconds: float = 45.0,
+    retry_attempts: int = 2,
+) -> dict:
+    """
+    After git push + Pages deploy: blast new URLs to IndexNow, RSS hubs, and sitemaps.
+    Retries article URLs so crawlers hit live HTML.
+    """
+    site = site_url.rstrip("/")
+    fresh = merge_indexnow_urls(article_urls)
+    feed = feed_url or f"{site}/news/feed.xml"
+    ping_pack = list(sitemap_urls)
+    ping_pack.append(feed)
+
+    report: dict = {
+        "breaking_url_count": len(fresh),
+        "indexnow_priority": {"skipped": True},
+        "indexnow_retry": [],
+        "pubsub": ping_pubsubhubbub(feed),
+        "sitemap_ping": {},
+    }
+
+    if indexnow_key and fresh:
+        priority = merge_indexnow_urls([fresh, [feed], ping_pack[:3]])
+        report["indexnow_priority"] = submit_indexnow(site, indexnow_key, priority)
+
+        wait = max(0.0, float(deploy_wait_seconds))
+        if wait and retry_attempts > 0:
+            time.sleep(wait)
+        for attempt in range(max(0, retry_attempts)):
+            retry_urls = merge_indexnow_urls([fresh, [feed]])
+            if not retry_urls:
+                break
+            result = submit_indexnow(site, indexnow_key, retry_urls)
+            report["indexnow_retry"].append({"attempt": attempt + 1, **result})
+
+    if indexnow_key and not fresh:
+        report["indexnow_full"] = submit_indexnow(site, indexnow_key, merge_indexnow_urls([ping_pack]))
+
+    report["sitemap_ping"] = ping_sitemaps(ping_pack)
+    return report
+
+
+def escape_xml_text(text: str) -> str:
+    return xml_escape.escape(text or "")
