@@ -21,6 +21,8 @@ class Settings:
     tmz_rss_url: str
     sync_interval_seconds: int
     enrich_batch_size: int
+    reenrich_rounds: int
+    reenrich_batch_size: int
     openai_api_key: str | None
     openai_base_url: str
     openai_model: str
@@ -57,7 +59,9 @@ def load_settings() -> Settings:
         ),
         tmz_rss_url=os.environ.get("TMZ_RSS_URL", "https://www.tmz.com/rss.xml"),
         sync_interval_seconds=int(os.environ.get("SYNC_INTERVAL_SECONDS", "180")),
-        enrich_batch_size=int(os.environ.get("ENRICH_BATCH_SIZE", "8")),
+        enrich_batch_size=int(os.environ.get("ENRICH_BATCH_SIZE", "20")),
+        reenrich_rounds=int(os.environ.get("REENRICH_ROUNDS", "3")),
+        reenrich_batch_size=int(os.environ.get("REENRICH_BATCH", "15")),
         openai_api_key=os.environ.get("OPENAI_API_KEY") or None,
         openai_base_url=base,
         openai_model=os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),

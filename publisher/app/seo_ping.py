@@ -36,14 +36,43 @@ def ping_sitemap(sitemap_url: str) -> dict:
     return results
 
 
+def parse_sitemap_locs(sitemap_path: Path) -> list[str]:
+    try:
+        text = sitemap_path.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    import re
+
+    return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", text, flags=re.I)
+
+
+def merge_indexnow_urls(*groups: list[str] | None) -> list[str]:
+    seen: set[str] = set()
+    out: list[str] = []
+    for group in groups:
+        if not group:
+            continue
+        for url in group:
+            u = (url or "").strip()
+            if not u or u in seen:
+                continue
+            seen.add(u)
+            out.append(u)
+            if len(out) >= 10000:
+                return out
+    return out
+
+
 def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:
     """Notify Bing/Yandex/others via IndexNow (optional INDEXNOW_KEY on site root)."""
     if not key or not url_list:
         return {"skipped": "no_key_or_urls"}
+    host = site_host.replace("https://", "").replace("http://", "").strip("/")
+    unique = merge_indexnow_urls(url_list)
     payload = {
-        "host": site_host.replace("https://", "").replace("http://", "").strip("/"),
+        "host": host,
         "key": key,
-        "urlList": url_list[:10000],
+        "urlList": unique,
     }
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
@@ -54,7 +83,7 @@ def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:
     )
     try:
         with urllib.request.urlopen(req, timeout=25) as resp:
-            return {"status": resp.status, "count": len(url_list)}
+            return {"status": resp.status, "count": len(unique)}
     except Exception as exc:
         log.warning("IndexNow submit failed: %s", exc)
         return {"error": str(exc)}

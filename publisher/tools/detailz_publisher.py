@@ -64,15 +64,16 @@ def run_once(*, deploy: str) -> None:
     log.info("Syncing TMZ feed...")
     sync_result = sync_tmz()
     log.info(
-        "Sync done: fetched=%s new=%s enriched=%s total_published=%s",
+        "Sync done: fetched=%s new=%s enriched=%s rounds=%s total_published=%s",
         sync_result.get("fetched"),
         sync_result.get("new_stories"),
         sync_result.get("enriched_this_run"),
+        sync_result.get("enrich_rounds"),
         sync_result.get("published"),
     )
 
     if not sync_result.get("new_stories") and not sync_result.get("enriched_this_run"):
-        log.info("RSS unchanged — nothing new to publish; skipping export/deploy")
+        log.info("No new RSS items and no enrichment this run; skipping export/deploy")
         return
 
     log.info("Exporting static SEO site...")
@@ -85,7 +86,11 @@ def run_once(*, deploy: str) -> None:
 
     if deploy == "github":
         log.info("Pushing site/ to GitHub...")
-        pub = publish_to_github(new_slugs=sync_result.get("new_slugs") or [])
+        fresh = list(sync_result.get("new_slugs") or [])
+        for s in sync_result.get("enriched_slugs") or []:
+            if s and s not in fresh:
+                fresh.append(s)
+        pub = publish_to_github(new_slugs=fresh)
         if pub.get("pushed"):
             log.info("Pushed to %s/%s", pub["remote"], pub["branch"])
             log.info("Sitemap ping: %s", pub.get("sitemap_ping"))

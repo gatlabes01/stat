@@ -17,6 +17,7 @@ SCHEMA_COLUMNS = [
     ("enriched_at", "TEXT"),
     ("error_message", "TEXT"),
     ("images_json", "TEXT"),
+    ("faq_json", "TEXT"),
 ]
 
 
@@ -159,9 +160,27 @@ def ids_needing_enrichment(conn: sqlite3.Connection, limit: int) -> list[int]:
             status IN ('pending', 'failed')
             OR article_body IS NULL
             OR images_json IS NULL
-            OR seo_title LIKE '%| Detailz'
-            OR (source_title IS NOT NULL AND seo_title IS NOT NULL
-                AND trim(seo_title) != trim(source_title))
+            OR faq_json IS NULL
+            OR (
+                status = 'published'
+                AND (
+                    article_body NOT LIKE '%why-it-matters%'
+                    OR article_body NOT LIKE '%news-faq%'
+                    OR article_body LIKE '%Here''s the latest:%'
+                    OR article_body LIKE '%Breaking it down:%'
+                    OR length(COALESCE(article_body, '')) < 400
+                    OR (
+                        source_title IS NOT NULL
+                        AND seo_title IS NOT NULL
+                        AND lower(trim(seo_title)) = lower(trim(source_title))
+                    )
+                    OR (
+                        source_title IS NOT NULL
+                        AND title IS NOT NULL
+                        AND lower(trim(title)) = lower(trim(source_title))
+                    )
+                )
+            )
         )
         ORDER BY CASE WHEN status = 'pending' THEN 0 ELSE 1 END,
                  published_at DESC, id DESC
@@ -172,10 +191,45 @@ def ids_needing_enrichment(conn: sqlite3.Connection, limit: int) -> list[int]:
     return [int(r["id"]) for r in rows]
 
 
-def all_published_slugs(conn: sqlite3.Connection) -> list[tuple[str, str]]:
+def count_stories_needing_enrichment(conn: sqlite3.Connection) -> int:
+    row = conn.execute(
+        """
+        SELECT COUNT(*) AS n FROM stories
+        WHERE (
+            status IN ('pending', 'failed')
+            OR article_body IS NULL
+            OR images_json IS NULL
+            OR faq_json IS NULL
+            OR (
+                status = 'published'
+                AND (
+                    article_body NOT LIKE '%why-it-matters%'
+                    OR article_body NOT LIKE '%news-faq%'
+                    OR article_body LIKE '%Here''s the latest:%'
+                    OR article_body LIKE '%Breaking it down:%'
+                    OR length(COALESCE(article_body, '')) < 400
+                    OR (
+                        source_title IS NOT NULL
+                        AND seo_title IS NOT NULL
+                        AND lower(trim(seo_title)) = lower(trim(source_title))
+                    )
+                    OR (
+                        source_title IS NOT NULL
+                        AND title IS NOT NULL
+                        AND lower(trim(title)) = lower(trim(source_title))
+                    )
+                )
+            )
+        )
+        """
+    ).fetchone()
+    return int(row["n"])
+
+
+def all_published_slugs(conn: sqlite3.Connection) -> list[tuple[str, str, str | None]]:
     return conn.execute(
         """
-        SELECT slug, published_at FROM stories
+        SELECT slug, published_at, enriched_at FROM stories
         WHERE status = 'published' AND slug IS NOT NULL
         ORDER BY published_at DESC
         """

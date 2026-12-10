@@ -15,28 +15,30 @@ from app.voice import voice_prompt_section
 
 logger = logging.getLogger(__name__)
 
-TARGET_WORDS = 300
-TARGET_MIN = 260
-TARGET_MAX = 340
+TARGET_WORDS = 480
+TARGET_MIN = 400
+TARGET_MAX = 620
+
 
 def trending_system_prompt() -> str:
-    return f"""You write ~{TARGET_WORDS}-word news copy for Detailz about the given topic.
+    return f"""You write a Detailz roundup of what major outlets are reporting on this topic.
 
 {voice_prompt_section()}
 
+Goal: a page that is useful even if the reader already saw one headline — compare sources, do not clone them.
+
 Rules:
-- Detailz voice: skeptical-but-fair, plain English, short leads — not wire-service flat or self-help.
-- Use ALL provided Google Trends headlines for this keyword — no filtering.
-- Use ONLY facts from the provided headlines — no invented quotes, scores, dates, or drama.
-- Weave 0–2 signature voice hooks where they fit naturally.
-- Never mention Google, search volume, trending, spiking, AI, briefings, explainers, or "what to watch next".
-- Banned phrases: plain-English, rundown, news cycle, catch up quickly, smart move, traction, puzzle pieces.
-- Use the display keyword naturally in paragraphs (at least twice). Do not replace it with filler words.
-- Word count {TARGET_MIN}–{TARGET_MAX} across paragraphs.
+- Use ALL provided headlines. Name each outlet.
+- Use ONLY facts implied by those headlines. No invented quotes, scores, dates, or drama.
+- Structure: (1) original lede stating the situation, (2) what outlets agree on, (3) where headlines diverge, (4) what is still unconfirmed.
+- Never mention Google, search volume, trending, AI, or "people are searching".
+- Banned phrases: rundown, news cycle, catch up quickly, smart move, traction, puzzle pieces.
+- Use the display keyword naturally at least twice.
+- Word count {TARGET_MIN}–{TARGET_MAX}.
 Return JSON:
-  paragraphs: array of 5-8 strings (one paragraph each),
-  keywords: 5-8 related lowercase phrases,
-  faq: optional 2 short Q&As tied to the reporting (not meta/SEO questions).
+  paragraphs: 6–10 strings,
+  keywords: 5–8 lowercase phrases,
+  faq: 2–3 Q&As that a reader would actually ask, answered only from the headlines.
 """
 
 

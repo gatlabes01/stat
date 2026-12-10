@@ -1,20 +1,21 @@
 {% from "export/_voice_shell.html" import voice_head, voice_footer %}
 {% from "export/_adsense.html" import adsense_unit %}
 {% from "export/_seo.html" import article_seo_head %}
-{% set title = story['seo_title'] or story['title'] %}
-{% set description = story['meta_description_short'] or story['meta_description'] or title %}
-{% set seo = article_seo_head(title, description, canonical, story['image_url_abs'] or '', story['published_iso']) %}
-{{ voice_head(title, description, canonical, seo, 'wp-singular single single-post vce-single', 'news', abs_url('/feed.xml')) }}
+{% set page_title = story['seo_title'] or story['title'] %}
+{% set h1 = story['title'] or page_title %}
+{% set description = story['meta_description_short'] or story['meta_description'] or page_title %}
+{% set seo = article_seo_head(page_title, h1, description, canonical, story['image_url_abs'] or '', story['published_iso'], story['modified_iso'], story['keywords'] or '', story['faq_schema'], abs_url('/')) %}
+{{ voice_head(page_title, description, canonical, seo, 'wp-singular single single-post vce-single', 'news', abs_url('/feed.xml')) }}
 {{ adsense_unit('vce-ad-below-header vce-ad-container') }}
 <div id="mks-breadcrumbs" class="container mks-bredcrumbs-container">
-  <p id="breadcrumbs"><span><span><a href="/">Home</a></span> » <span><a href="{{ url_for('/') }}">News</a></span> » <span class="breadcrumb_last">{{ title }}</span></span></p>
+  <p id="breadcrumbs"><span><span><a href="/">Home</a></span> » <span><a href="{{ url_for('/') }}">News</a></span> » <span class="breadcrumb_last">{{ h1 }}</span></span></p>
 </div>
 <div id="content" class="container site-content vce-sid-right">
   <div id="primary" class="vce-main-content">
     <main id="main" class="main-box main-box-single">
       <article class="vce-single post type-post status-publish hentry category-celebs">
         <header class="entry-header">
-          <h1 class="entry-title">{{ title }}</h1>
+          <h1 class="entry-title">{{ h1 }}</h1>
         </header>
         {{ adsense_unit() }}
         {% if story['meta_description'] %}
@@ -23,6 +24,27 @@
         {% endif %}
         <div class="entry-content">
           {{ story['article_body']|safe }}
+          {% if adjacent and (adjacent.prev or adjacent.next) %}
+          <nav class="story-adjacent" aria-label="More Detailz News">
+            {% if adjacent.next %}
+            <p class="story-adjacent-newer"><a href="{{ adjacent.next.url }}" rel="next">Newer: {{ adjacent.next.title }}</a></p>
+            {% endif %}
+            {% if adjacent.prev %}
+            <p class="story-adjacent-older"><a href="{{ adjacent.prev.url }}" rel="prev">Older: {{ adjacent.prev.title }}</a></p>
+            {% endif %}
+          </nav>
+          {% endif %}
+          {% if related_news %}
+          <section class="related-news" aria-label="Related stories">
+            <h2>More from Detailz News</h2>
+            <ul>
+            {% for r in related_news %}
+              <li><a href="{{ r.url }}">{{ r.title }}</a></li>
+            {% endfor %}
+            </ul>
+            <p><a href="{{ url_for('/') }}">All celebrity news</a></p>
+          </section>
+          {% endif %}
           {% if trending_links %}
           <section class="news-trending-cross" aria-label="Trending on Detailz">
             <h2>Trending now</h2>

@@ -6,7 +6,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.config import SETTINGS
-from app.seo_ping import ensure_indexnow_key_file, ping_sitemap, submit_indexnow
+from app.seo_ping import (
+    ensure_indexnow_key_file,
+    merge_indexnow_urls,
+    parse_sitemap_locs,
+    ping_sitemap,
+    submit_indexnow,
+)
 from app.git_keep import git_add_keep
 from app.paths import project_root
 from app.trending_export import _abs_url, trending_root_dir
@@ -98,10 +104,13 @@ def publish_trending_to_github(
         {f"hub_{k}": v for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()}
     )
     indexnow = {"skipped": True}
-    if SETTINGS.indexnow_key and new_slugs:
-        host = SETTINGS.site_url.replace("https://", "").replace("http://", "").strip("/")
-        urls = [_abs_url(f"/{s}/") for s in new_slugs]
-        indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
+    if SETTINGS.indexnow_key:
+        host = SETTINGS.site_url.rstrip("/")
+        fresh = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
+        from_sitemap = parse_sitemap_locs(trend_dir / "sitemap.xml")
+        urls = merge_indexnow_urls([[_abs_url("/")], fresh, from_sitemap])
+        if urls:
+            indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
 
     return {
         "pushed": True,

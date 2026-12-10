@@ -4,7 +4,11 @@ on:
   schedule:
     # Offset +2 min from trending publish to reduce simultaneous git pushes.
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
-  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - publisher/**
+      - .github/workflows/publish-news.yml
   repository_dispatch:
     types: [publish-news]
 
@@ -41,7 +45,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r publisher/requirements.txt
 
-      - name: Sync, export, and push news
+      - name: Sync, enrich backlog, export, and push news
         env:
           SITE_URL: https://detailz.xyz
           NEWS_BASE_PATH: /news
@@ -52,7 +56,9 @@ jobs:
           GIT_REMOTE: origin
           GIT_BRANCH: main
           SYNC_INTERVAL_SECONDS: "300"
-          ENRICH_BATCH_SIZE: "12"
+          ENRICH_BATCH_SIZE: "20"
+          REENRICH_ROUNDS: "3"
+          REENRICH_BATCH: "15"
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |

@@ -9,7 +9,7 @@ import feedparser
 
 from app.config import SETTINGS
 from app.database import connect, init_db, upsert_story
-from app.enrich import enrich_pending
+from app.enrich import enrich_backlog
 
 TMZ_RSS_URL = SETTINGS.tmz_rss_url
 COPYRIGHT_NOTICE = (
@@ -90,9 +90,9 @@ def sync_tmz() -> dict:
     total = conn.execute("SELECT COUNT(*) AS n FROM stories").fetchone()["n"]
     conn.close()
 
-    enrich_stats = enrich_pending(
-        limit=max(SETTINGS.enrich_batch_size, len(new_ids) + 2)
-    )
+    first_batch = max(SETTINGS.enrich_batch_size, len(new_ids) + 4, 20)
+    enrich_stats = enrich_backlog(first_batch=first_batch)
+    enriched_slugs = [str(s) for s in (enrich_stats.get("slugs") or []) if s]
 
     conn = connect()
     published = conn.execute(
@@ -118,7 +118,9 @@ def sync_tmz() -> dict:
         "total_in_db": total,
         "published": published,
         "enriched_this_run": enrich_stats["enriched"],
+        "enriched_slugs": enriched_slugs,
         "enrich_failed": enrich_stats["failed"],
+        "enrich_rounds": enrich_stats.get("rounds_run", 0),
         "source": TMZ_RSS_URL,
         "notice": COPYRIGHT_NOTICE,
     }

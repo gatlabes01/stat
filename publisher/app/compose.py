@@ -8,6 +8,8 @@ def compose_tmz_html(
     paragraphs: list[str],
     images: list[dict],
     image_after_paragraph: list[tuple[int, int]],
+    why_it_matters: str | None = None,
+    source_url: str | None = None,
 ) -> str:
     img_by_index = {i: images[i] for i in range(len(images))}
     slots: dict[int, list[int]] = {}
@@ -39,6 +41,20 @@ def compose_tmz_html(
         parts.append(
             f'<figure class="wp-block-image size-large">'
             f'<img src="{html.escape(src, quote=True)}" alt="Story photo" loading="lazy"></figure>'
+        )
+
+    if why_it_matters:
+        parts.append(
+            '<section class="why-it-matters">'
+            "<h2>Why it matters</h2>"
+            f"<p>{html.escape(why_it_matters)}</p>"
+            "</section>"
+        )
+    if source_url:
+        parts.append(
+            '<p class="story-source">Facts in this write-up come from '
+            f'<a href="{html.escape(source_url, quote=True)}" rel="noopener noreferrer">the original report</a> '
+            "and outlets named in the story. Detailz is not the first publisher of the news.</p>"
         )
 
     return "\n".join(parts)

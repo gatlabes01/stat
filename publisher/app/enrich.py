@@ -8,6 +8,7 @@ from typing import Any
 import httpx
 
 from app.compose import compose_tmz_html
+from app.faq_util import faq_to_html, news_faq_fallback
 from app.htmltext import decode_html_text
 from app.config import SETTINGS
 from app.database import connect, get_story_by_id
@@ -18,20 +19,29 @@ from app.voice import voice_prompt_section
 
 logger = logging.getLogger(__name__)
 
-SYSTEM_PROMPT = f"""You rewrite TMZ article body text for Detailz using the site's personal voice.
+SYSTEM_PROMPT = f"""You write a Detailz news article from a TMZ source. The page must NOT read like TMZ.
 
 {voice_prompt_section()}
 
+Goal: a unique page Google can tell apart from TMZ — new headline, new lede, new structure.
+
 Rules:
-- Do NOT change the headline or description (they are set separately from TMZ).
-- Keep every fact, quote, name, date, and event; same paragraph count and order.
-- Rewrite for originality and Detailz voice — not a light word-swap.
-- Use 0–2 signature hooks from the voice bible where they fit naturally.
-- Do not invent quotes, events, or facts beyond the source.
-Return valid JSON only:
-- paragraphs: array of strings, one per input paragraph (same count)
+- Invent no quotes, numbers, dates, charges, or events. If the source does not say it, omit it.
+- Do not copy TMZ sentences, punchlines, or headline wording.
+- Open with a calm lede that states what happened, who, and when.
+- Then walk through the facts in your own order (not TMZ paragraph-for-paragraph).
+- End with why a reader should care, using only facts already in the source.
+- Name other outlets only if the source names them.
+- 6–10 short paragraphs. Voice: skeptical-but-fair, not TMZ slang.
+Return JSON:
+- h1: original headline, under 80 characters, factual, not the TMZ title
+- seo_title: under 60 characters, original, may end with | Detailz
+- meta_description: under 160 characters, original, no ellipsis spam
+- paragraphs: 6–10 original paragraphs
+- why_it_matters: 1–2 sentences of context from the facts
 - image_alts: optional short alts, one per image
-- keywords: optional 5-8 lowercase phrases from the story
+- keywords: 5–8 lowercase phrases
+- faq: 2–3 objects with "q" and "a"; answers only from source facts; conversational questions a reader might search
 """
 
 
@@ -72,18 +82,19 @@ def _light_touch(paragraphs: list[str]) -> list[str]:
     return out
 
 
-def _call_llm(paragraphs: list[str], image_count: int) -> dict[str, Any]:
+def _call_llm(paragraphs: list[str], image_count: int, tmz_title: str) -> dict[str, Any]:
     if not SETTINGS.openai_api_key:
         return {"paragraphs": _light_touch(paragraphs), "image_alts": [], "keywords": []}
 
     payload = {
-        "paragraphs": paragraphs,
+        "tmz_title": tmz_title,
+        "source_paragraphs": paragraphs,
         "image_count": image_count,
-        "instruction": "Detailz voice rewrite; preserve all facts and paragraph count.",
+        "instruction": "Write an original Detailz article. Do not reuse the TMZ title or sentences.",
     }
     body = {
         "model": SETTINGS.openai_model,
-        "temperature": 0.45,
+        "temperature": 0.55,
         "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
@@ -103,21 +114,36 @@ def _call_llm(paragraphs: list[str], image_count: int) -> dict[str, Any]:
         response.raise_for_status()
         content = response.json()["choices"][0]["message"]["content"]
     data = json.loads(content)
-    out = data.get("paragraphs") or []
-    if len(out) != len(paragraphs):
+    out = [p.strip() for p in (data.get("paragraphs") or []) if str(p).strip()]
+    if len(out) < 3:
         data["paragraphs"] = _light_touch(paragraphs)
+    else:
+        data["paragraphs"] = out
     return data
+
+
+def _body_plain_words(body: str) -> int:
+    text = re.sub(r"<[^>]+>", " ", body or "")
+    return len(re.findall(r"\w+", text))
 
 
 def _needs_reenrich(row) -> bool:
     body = row["article_body"] or ""
-    seo = row["seo_title"] or ""
-    if seo.endswith("| Detailz"):
-        return True
     if "Here's the latest:" in body or "Breaking it down:" in body:
         return True
-    if row["meta_description"] and seo != (row["source_title"] or row["title"]):
-        pass
+    if "why-it-matters" not in body or "news-faq" not in body:
+        return True
+    if row["faq_json"] is None and "news-faq" not in body:
+        return True
+    source = (row["source_title"] or "").strip().lower()
+    seo = (row["seo_title"] or "").strip().lower()
+    h1 = (row["title"] or "").strip().lower()
+    if source and seo and source == seo:
+        return True
+    if source and h1 and source == h1:
+        return True
+    if _body_plain_words(body) < 120:
+        return True
     return False
 
 
@@ -126,16 +152,14 @@ def _is_complete(row) -> bool:
         return False
     if row["images_json"] is None:
         return False
+    if _needs_reenrich(row):
+        return False
     try:
         imgs = json.loads(row["images_json"])
     except json.JSONDecodeError:
         return False
-    if imgs and "article-photo" not in (row["article_body"] or ""):
-        return False
-    if _needs_reenrich(row):
-        return False
-    tmz_title = row["source_title"] or row["title"]
-    if tmz_title and row["seo_title"] and row["seo_title"].strip() != tmz_title.strip():
+    body = row["article_body"] or ""
+    if imgs and "wp-block-image" not in body and "article-photo" not in body:
         return False
     return True
 
@@ -172,23 +196,54 @@ def enrich_story_record(story_id: int) -> str:
     slug = row["slug"] or unique_slug(conn, tmz_title)
 
     try:
-        result = _call_llm(parsed_paras, len(images_meta))
+        result = _call_llm(parsed_paras, len(images_meta), tmz_title)
         body_paras = result.get("paragraphs") or _light_touch(parsed_paras)
+        display_h1 = decode_html_text(result.get("h1") or tmz_title)
+        seo_title = decode_html_text(result.get("seo_title") or display_h1)
+        if seo_title.strip().lower() == tmz_title.strip().lower():
+            seo_title = _truncate(display_h1, 48).rstrip()
+            if not seo_title.lower().endswith("detailz"):
+                seo_title = f"{seo_title} | Detailz"
+        meta_description = decode_html_text(
+            result.get("meta_description") or meta_description
+        )
+        why = decode_html_text(result.get("why_it_matters") or "")
+
+        faq_raw = result.get("faq") or []
+        faq_list: list[dict[str, str]] = []
+        if isinstance(faq_raw, list):
+            for item in faq_raw:
+                if isinstance(item, dict) and item.get("q"):
+                    faq_list.append(
+                        {
+                            "q": decode_html_text(str(item["q"])),
+                            "a": decode_html_text(str(item.get("a") or "")),
+                        }
+                    )
+        if len(faq_list) < 2:
+            faq_list = news_faq_fallback(display_h1)
 
         for i, img in enumerate(images_meta):
             alts = result.get("image_alts") or []
-            img["alt"] = alts[i] if i < len(alts) else tmz_title
+            img["alt"] = alts[i] if i < len(alts) else display_h1
 
         cached = cache_story_images(slug, images_meta)
         if not cached and images_meta:
             cached = [{**img, "local_url": img["url"], "cached": False} for img in images_meta]
 
-        article_body = compose_tmz_html(body_paras, cached, layout)
+        article_body = compose_tmz_html(
+            body_paras,
+            cached,
+            layout,
+            why_it_matters=why or None,
+            source_url=row["link"],
+        )
+        article_body += faq_to_html(faq_list, section_class="news-faq")
         hero = (cached[0].get("local_url") if cached else None) or (
             images_meta[0]["url"] if images_meta else row["image_url"]
         )
 
-        words = re.findall(r"[a-z]{4,}", tmz_title.lower())
+        words = re.findall(r"[a-z]{4,}", display_h1.lower())
         keywords = ", ".join(
             result.get("keywords")
             or list(dict.fromkeys(words[:6] + ["celebrity news", "entertainment"]))
@@ -207,6 +262,7 @@ def enrich_story_record(story_id: int) -> str:
                 image_alt = ?,
                 image_url = COALESCE(?, image_url),
                 source_title = ?,
+                faq_json = ?,
                 status = 'published',
                 enriched_at = datetime('now'),
                 error_message = NULL
@@ -214,8 +270,8 @@ def enrich_story_record(story_id: int) -> str:
             """,
             (
                 slug,
-                tmz_title,
-                tmz_title,
+                display_h1,
+                seo_title,
                 meta_description,
                 keywords,
                 article_body,
@@ -223,6 +279,7 @@ def enrich_story_record(story_id: int) -> str:
                 tmz_title,
                 hero,
                 tmz_title,
+                json.dumps(faq_list, ensure_ascii=False),
                 story_id,
             ),
         )
@@ -243,8 +300,44 @@ def enrich_story_record(story_id: int) -> str:
         return "failed"
 
 
-def enrich_pending(limit: int | None = None) -> dict[str, int]:
-    from app.database import connect as db_connect, ids_needing_enrichment, init_db
+def enrich_backlog(
+    *,
+    first_batch: int | None = None,
+    rounds: int | None = None,
+    batch: int | None = None,
+) -> dict[str, int | list[str]]:
+    """Multiple enrich rounds per run so backlog clears without a separate job."""
+    rounds_n = max(1, rounds if rounds is not None else SETTINGS.reenrich_rounds)
+    follow_batch = batch if batch is not None else SETTINGS.reenrich_batch_size
+    totals: dict[str, int | list[str]] = {
+        "enriched": 0,
+        "failed": 0,
+        "attempted": 0,
+        "slugs": [],
+        "rounds_run": 0,
+    }
+    slugs: list[str] = []
+    for i in range(rounds_n):
+        if i == 0 and first_batch is not None:
+            limit = first_batch
+        else:
+            limit = follow_batch
+        stats = enrich_pending(limit=limit)
+        totals["rounds_run"] = int(totals["rounds_run"]) + 1
+        totals["enriched"] = int(totals["enriched"]) + int(stats.get("enriched", 0))
+        totals["failed"] = int(totals["failed"]) + int(stats.get("failed", 0))
+        totals["attempted"] = int(totals["attempted"]) + int(stats.get("attempted", 0))
+        for s in stats.get("slugs") or []:
+            if s and s not in slugs:
+                slugs.append(str(s))
+        if int(stats.get("attempted", 0)) == 0:
+            break
+    totals["slugs"] = slugs
+    return totals
+
+
+def enrich_pending(limit: int | None = None) -> dict[str, int | list[str]]:
+    from app.database import connect as db_connect, get_story_by_id, ids_needing_enrichment, init_db
 
     batch = limit if limit is not None else SETTINGS.enrich_batch_size
     conn = db_connect()
@@ -254,13 +347,19 @@ def enrich_pending(limit: int | None = None) -> dict[str, int]:
 
     ok = 0
     failed = 0
+    slugs: list[str] = []
     for story_id in story_ids:
         outcome = enrich_story_record(story_id)
         if outcome == "published":
             ok += 1
+            conn = db_connect()
+            row = get_story_by_id(conn, story_id)
+            if row and row["slug"]:
+                slugs.append(str(row["slug"]))
+            conn.close()
         elif outcome == "failed":
             failed += 1
-    return {"enriched": ok, "failed": failed, "attempted": len(story_ids)}
+    return {"enriched": ok, "failed": failed, "attempted": len(story_ids), "slugs": slugs}
 
 
 def mark_stories_for_reenrich(*, all_published: bool = False) -> int:

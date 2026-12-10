@@ -7,7 +7,14 @@ from pathlib import Path
 
 from app.config import SETTINGS
 from app.git_keep import git_add_keep
-from app.seo_ping import ensure_indexnow_key_file, ping_sitemap, submit_indexnow
+from app.seo_ping import (
+    ensure_indexnow_key_file,
+    merge_indexnow_urls,
+    parse_sitemap_locs,
+    ping_sitemap,
+    submit_indexnow,
+)
+from app.paths import project_root
 from app.static_export import _abs_url, news_root_dir
 
 
@@ -41,12 +48,22 @@ def publish_to_github(
     if key_file and key_file.exists():
         rel_paths.append(key_file.name)
 
+    db_path = project_root() / "data" / "stories.db"
+    db_rel: str | None = None
+    if db_path.is_file():
+        try:
+            db_rel = str(db_path.relative_to(root))
+        except ValueError:
+            db_rel = None
+    if db_rel:
+        rel_paths.append(db_rel)
+
     commit_msg = message or f"Publish news {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}"
 
     news_rel = str(rel_site).replace("\\", "/")
     for rel in rel_paths:
         extra = [f"{news_rel}/article"] if rel.replace("\\", "/") == news_rel else None
-        add = git_add_keep(root, rel, allow_delete=extra)
+        add = git_add_keep(root, rel, force=(rel == db_rel), allow_delete=extra)
         if add.returncode != 0:
             raise RuntimeError(add.stderr or add.stdout)
 
@@ -91,11 +108,17 @@ def publish_to_github(
         raise RuntimeError(last_err)
 
     ping = ping_sitemap(_abs_url("/sitemap.xml"))
+    ping.update(
+        {f"index_{k}": v for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()}
+    )
     indexnow: dict = {"skipped": True}
-    if SETTINGS.indexnow_key and new_slugs:
+    if SETTINGS.indexnow_key:
         host = SETTINGS.site_url.rstrip("/")
-        urls = [_abs_url(f"/{s}/") for s in new_slugs]
-        indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
+        fresh = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
+        from_sitemap = parse_sitemap_locs(news_dir / "sitemap.xml")
+        urls = merge_indexnow_urls([[_abs_url("/")], fresh, from_sitemap])
+        if urls:
+            indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
 
     return {
         "pushed": True,
