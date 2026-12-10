@@ -56,8 +56,20 @@ function isHomepageCanonical(canon, pathname) {
   return canon === "/" || canon === HOST || canon === `${HOST}/`;
 }
 
+function isSitemapOrFeed(pathname) {
+  return (
+    /\.(xml|xsl)$/i.test(pathname) ||
+    pathname === "/robots.txt" ||
+    pathname.endsWith("/feed.xml")
+  );
+}
+
 export async function onRequest(context) {
   const pathname = new URL(context.request.url).pathname;
+  if (isSitemapOrFeed(pathname)) {
+    const response = await context.next();
+    return absolutizeRedirect(response) || response;
+  }
   const early = earlyRedirect(pathname);
   if (early) return early;
 

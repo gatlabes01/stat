@@ -1,0 +1,27 @@
+/sitemap-priority.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/sitemap_index.xml
+  Content-Type: application/xml; charset=utf-8
+
+/*-sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/news/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/news/news-sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/trending/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/trending/sitemap-archive.xml
+  Content-Type: application/xml; charset=utf-8
+
+/gta6/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
