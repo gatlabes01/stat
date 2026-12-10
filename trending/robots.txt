@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: http://localhost:8000/trending/sitemap.xml
-Sitemap: http://localhost:8000/trending/sitemap-archive.xml
+Sitemap: https://detailz.xyz/trending/sitemap.xml
+Sitemap: https://detailz.xyz/trending/sitemap-archive.xml
