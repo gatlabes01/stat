@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/brandi-glanville-undergoes-laser-treatment-as-she-heals-from-health-problems/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:30:20+00:00</news:publication_date>
+      <news:title>Brandi Glanville Undergoes Laser Treatment as She Heals From Health Problems</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/meghan-markles-father-thomas-arraigned-on-child-porn-charges-pleads-not-guilty/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T16:20:50+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' Inside The Stunning Twist In The Luigi Mangione Murder Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/taylor-swift-fuels-pregnancy-rumors-with-latest-public-appearance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:32:05+00:00</news:publication_date>
-      <news:title>Taylor Swift Fuels Pregnancy Rumors With Latest Public Appearance</news:title>
     </news:news>
   </url>
 </urlset>
