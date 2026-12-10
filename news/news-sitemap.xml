@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/70-year-old-socialite-found-dead-after-going-missing-following-charity-gala/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:39:44+00:00</news:publication_date>
+      <news:title>70-Year-Old Socialite Found Dead After Going Missing Following Charity Gala</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/brandi-glanville-undergoes-laser-treatment-as-she-heals-from-health-problems/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T20:08:25+00:00</news:publication_date>
       <news:title>Ray J Gets in Physical Fight with Girlfriend on Stream</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nick-carter-fires-back-at-sexual-assault-accusers-claims-hes-dragging-feet-on/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:30:26+00:00</news:publication_date>
-      <news:title>Nick Carter Fires Back at Sexual Assault Accuser's Claims He's Dragging Feet On STI Questions</news:title>
     </news:news>
   </url>
   <url>
