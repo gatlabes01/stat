@@ -6,3 +6,4 @@ Disallow:
 Sitemap: https://detailz.xyz/sitemap_index.xml
 # ---------------------------
 # END YOAST BLOCK
+Sitemap: https://detailz.xyz/sitemap-priority.xml

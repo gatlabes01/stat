@@ -21,6 +21,11 @@ from app.format_dates import (
 )
 from app.faq_util import faq_to_schema, news_faq_fallback, parse_faq_json
 from app.htmltext import decode_html_text
+from app.crawl_priority import (
+    ensure_sitemap_index_priority,
+    refresh_root_priority_sitemap,
+    update_root_robots,
+)
 from app.seo_ping import ensure_indexnow_key_file, escape_xml_text
 from app.sync import COPYRIGHT_NOTICE
 
@@ -401,7 +406,11 @@ def export_static_site(export_dir: Path | None = None) -> dict:
     ensure_indexnow_key_file(repo_root, SETTINGS.indexnow_key)
 
     generated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    _ensure_news_sitemap_index(repo_root, generated[:10])
+    lastmod_day = generated[:10]
+    _ensure_news_sitemap_index(repo_root, lastmod_day)
+    refresh_root_priority_sitemap(repo_root)
+    update_root_robots(repo_root)
+    ensure_sitemap_index_priority(repo_root, lastmod_day)
     (news_out / "publish-meta.json").write_text(
         json.dumps(
             {

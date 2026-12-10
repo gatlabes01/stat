@@ -14,6 +14,7 @@ from app.seo_ping import (
     parse_sitemap_locs,
     submit_indexnow,
 )
+from app.crawl_priority import run_index_surge
 from app.paths import project_root
 from app.static_export import _abs_url, news_root_dir
 
@@ -45,6 +46,13 @@ def publish_to_github(
         raise RuntimeError(f"News export {news_dir} is not under repo root {root}") from exc
 
     rel_paths = [str(rel_site)]
+    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml"):
+        p = root / extra
+        if p.is_file():
+            try:
+                rel_paths.append(str(p.relative_to(root)))
+            except ValueError:
+                pass
     key_file = ensure_indexnow_key_file(root, SETTINGS.indexnow_key)
     if key_file and key_file.exists():
         rel_paths.append(key_file.name)
@@ -139,11 +147,14 @@ def publish_to_github(
                 "indexnow_full": submit_indexnow(SETTINGS.site_url, SETTINGS.indexnow_key, urls)
             }
 
+    surge = run_index_surge(root)
+
     return {
         "pushed": True,
         "branch": SETTINGS.git_branch,
         "remote": SETTINGS.git_remote,
         "commit_message": commit_msg,
         "instant_index": instant,
+        "index_surge": surge,
         "breaking_count": len(article_urls),
     }

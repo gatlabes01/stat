@@ -13,6 +13,13 @@ from app.paths import project_root
 from app.format_dates import format_story_date, to_iso8601
 from app import trending_db as tdb
 from app.htmltext import decode_html_text
+from app.crawl_priority import (
+    ensure_sitemap_index_priority,
+    refresh_root_priority_sitemap,
+    split_topics_recent,
+    update_root_robots,
+    write_trending_sitemap_files,
+)
 from app.seo_ping import ensure_indexnow_key_file
 from app.sync import COPYRIGHT_NOTICE
 from app.trending_enrich import _faq_fallback, _faq_to_schema
@@ -330,31 +337,25 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
         encoding="utf-8",
     )
 
-    lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    sitemap_lines = [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        f"  <url><loc>{_abs_url('/')}</loc><lastmod>{lastmod}</lastmod>"
-        f"<changefreq>hourly</changefreq><priority>1.0</priority></url>",
-    ]
     published_by_slug = {slug: published_at for slug, published_at in slugs}
-    for topic in stories_for_index:
-        slug = topic["slug"]
-        published_at = published_by_slug.get(slug) or topic.get("published_at") or ""
-        loc = _abs_url(f"/{slug}/")
-        lm = (published_at or lastmod)[:10]
-        sitemap_lines.append(
-            f"  <url><loc>{loc}</loc><lastmod>{lm}</lastmod>"
-            f"<changefreq>daily</changefreq><priority>0.85</priority></url>"
-        )
-    sitemap_lines.append("</urlset>")
-    (trend_out / "sitemap.xml").write_text("\n".join(sitemap_lines) + "\n", encoding="utf-8")
-
-    (trend_out / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\n"
-        f"Sitemap: {_abs_url('/sitemap.xml')}\n",
-        encoding="utf-8",
+    recent_topics, archive_topics = split_topics_recent(stories_for_index, published_by_slug)
+    write_trending_sitemap_files(
+        trend_out, recent_topics, archive_topics, published_by_slug, _abs_url
     )
+
+    robot_lines = [
+        "User-agent: *",
+        "Allow: /",
+        f"Sitemap: {_abs_url('/sitemap.xml')}",
+    ]
+    if archive_topics and (trend_out / "sitemap-archive.xml").is_file():
+        robot_lines.append(f"Sitemap: {SETTINGS.site_url.rstrip('/')}{_url_for('/sitemap-archive.xml')}")
+    (trend_out / "robots.txt").write_text("\n".join(robot_lines) + "\n", encoding="utf-8")
+
+    lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")[:10]
+    refresh_root_priority_sitemap(repo_root)
+    update_root_robots(repo_root)
+    ensure_sitemap_index_priority(repo_root, lastmod)
 
     ensure_indexnow_key_file(repo_root, SETTINGS.indexnow_key)
 

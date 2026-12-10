@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.config import SETTINGS
+from app.crawl_priority import run_index_surge
 from app.seo_ping import (
     ensure_indexnow_key_file,
     merge_indexnow_urls,
@@ -34,6 +35,10 @@ def publish_trending_to_github(
         raise RuntimeError(f"No git repo at {root}")
 
     rel_paths = [str(trend_dir.relative_to(root))]
+    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml"):
+        p = root / extra
+        if p.is_file():
+            rel_paths.append(str(p.relative_to(root)))
     key_file = ensure_indexnow_key_file(root, SETTINGS.indexnow_key)
     if key_file and key_file.exists():
         rel_paths.append(key_file.name)
@@ -112,6 +117,8 @@ def publish_trending_to_github(
         if urls:
             indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
 
+    surge = run_index_surge(root)
+
     return {
         "pushed": True,
         "branch": SETTINGS.git_branch,
@@ -119,4 +126,5 @@ def publish_trending_to_github(
         "commit_message": commit_msg,
         "sitemap_ping": ping,
         "indexnow": indexnow,
+        "index_surge": surge,
     }
