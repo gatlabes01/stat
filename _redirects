@@ -1,6 +1,9 @@
-# Cloudflare Pages — absolute 301s (Functions also handle these)
+# Cloudflare Pages — absolute 301s (middleware also rewrites relative 308s)
+/index.html https://detailz.xyz/ 301
 /trending https://detailz.xyz/trending/ 301
+/trending/index.html https://detailz.xyz/trending/ 301
 /news https://detailz.xyz/news/ 301
-/news/article/:slug https://detailz.xyz/news/:slug/ 301
-/news/article/:slug/ https://detailz.xyz/news/:slug/ 301
+/news/index.html https://detailz.xyz/news/ 301
+/gta6 https://detailz.xyz/gta6/ 301
+/gta6/index.html https://detailz.xyz/gta6/ 301
 /trending/archive/:year/:month/:day/:slug https://detailz.xyz/trending/:slug/ 301

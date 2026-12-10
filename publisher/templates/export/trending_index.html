@@ -19,7 +19,7 @@
       <div class="main-box-inside">
         <p class="entry-headline">What people in the United States are searching right now, with a Detailz write-up on each topic. Updated throughout the day.</p>
         <div class="vce-loop-wrap">
-          {% for t in topics %}
+          {% for t in topics[:48] %}
           {% set t_title = t.display_title or t.h1 or t.keyword %}
           {% set t_deck = t.list_deck or t.meta_description_short or t.meta_description %}
           <article class="vce-post vce-lay-b hentry">
@@ -44,6 +44,17 @@
           </article>
           {% if loop.index is divisibleby 4 %}{{ adsense_unit() }}{% endif %}
           {% endfor %}
+          {% if topics|length > 48 %}
+          <section class="trending-all-links" aria-label="All trending topics">
+            <h2>All trending topics</h2>
+            <ul>
+            {% for t in topics[48:] %}
+              {% set t_title = t.display_title or t.h1 or t.keyword %}
+              <li><a href="{{ url_for('/' ~ t.slug ~ '/') }}">{{ t_title }}</a></li>
+            {% endfor %}
+            </ul>
+          </section>
+          {% endif %}
         </div>
         <section class="news-trending-cross">
           <h2 class="main-box-title">Celebrity news</h2>
