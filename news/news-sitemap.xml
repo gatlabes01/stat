@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/meghan-markles-father-thomas-arraigned-on-child-porn-charges-pleads-not-guilty/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:59+00:00</news:publication_date>
+      <news:title>Meghan Markle's Father Thomas Arraigned on Child Porn Charges, Pleads Not Guilty</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-charged-with-attempted-murder-animal-cruelty/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T19:30:26+00:00</news:publication_date>
       <news:title>Nick Carter Fires Back at Sexual Assault Accuser's Claims He's Dragging Feet On STI Questions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/the-ivys-business-is-booming-after-nicky-hiltons-lobstergate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:21:40+00:00</news:publication_date>
-      <news:title>The Ivy's Business Is Booming After Nicky Hilton's Lobstergate</news:title>
     </news:news>
   </url>
   <url>
