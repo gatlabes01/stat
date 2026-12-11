@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ray-js-gf-shila-denies-being-on-cocaine-before-fight-says-hes-not-gay/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:25:36+00:00</news:publication_date>
+      <news:title>Ray J's GF Shila Denies Being on Cocaine Before Fight, Says He's Not Gay</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/man-detained-after-allegedly-stealing-car-going-over-100-mph-in-high-speed/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T09:00:39+00:00</news:publication_date>
       <news:title>Chi McBride's Former Manager Wants $105K Settlement From His Estate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tap-in-zendaya-alix-earle-kathy-hilton-barack-obama-sofia-franklyn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:45:44+00:00</news:publication_date>
-      <news:title>Tap-In: Zendaya, Alix Earle, Kathy Hilton, Barack Obama, Sofia Franklyn</news:title>
     </news:news>
   </url>
   <url>
