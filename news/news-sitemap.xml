@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/cowboys-legend-dez-bryant-calls-out-dak-prescotts-ex-fiancee-for-spilling-tea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:29:28+00:00</news:publication_date>
+      <news:title>Cowboys Legend Dez Bryant Calls Out Dak Prescott's Ex-Fiancée For Spilling Tea on Split</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/corey-feldman-sued-by-woman-over-alleged-car-crash/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:46:38+00:00</news:publication_date>
       <news:title>'Friends' Cast Didn't Snub 'NBC100' Special, Scheduling Conflicts Prevented Reunion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ariana-grande-throws-shade-at-nickelodeons-infamous-foot-scenes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:42:18+00:00</news:publication_date>
-      <news:title>Ariana Grande Throws Shade at Nickelodeon's Infamous Foot Scenes</news:title>
     </news:news>
   </url>
   <url>
