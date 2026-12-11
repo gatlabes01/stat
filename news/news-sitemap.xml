@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/rj-mittes-mom-shares-actors-final-video-message-before-his-death/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:36:16+00:00</news:publication_date>
+      <news:title>RJ Mitte's Mom Shares Actor's Final Video Message Before His Death</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kelsey-grammer-took-daughter-mason-to-lunch-after-birthday-snub/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T19:29:28+00:00</news:publication_date>
       <news:title>Cowboys Legend Dez Bryant Calls Out Dak Prescott's Ex-Fiancée For Spilling Tea on Split</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rep-ro-khanna-reveals-hes-a-huge-movie-buff-shares-his-favorite-films/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:59:12+00:00</news:publication_date>
-      <news:title>Rep. Ro Khanna Reveals He's a Huge Movie Buff, Shares His Favorite Films</news:title>
     </news:news>
   </url>
   <url>
