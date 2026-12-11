@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/rep-dan-meuser-says-drop-dead-remark-to-reporter-was-just-an-expression/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:27:25+00:00</news:publication_date>
+      <news:title>Rep. Dan Meuser Says 'Drop Dead' Remark to Reporter Was Just an Expression</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/travis-kelce-comments-on-ig-post-referencing-taylors-pregnancy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:25:13+00:00</news:publication_date>
+      <news:title>Travis Kelce Comments On IG Post Referencing 'Taylor's Pregnancy'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bill-cosby-snubbed-from-nbc100-cropped-out-of-the-cosby-show-photo/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T02:30:23+00:00</news:publication_date>
       <news:title>Justin Timberlake: Janet Jackson's Designer Claims He's Still Lying About Super Bowl</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-spills-about-britneys-betrayal-finding-her-handwritten-note/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:20:35+00:00</news:publication_date>
-      <news:title>Justin Timberlake Spills About Britney's 'Betrayal,' Finding Her Handwritten Note to Wade Robson</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/cindy-crawford-rande-gerber-abruptly-close-malibu-restaurant-after-15-years/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T01:15:16+00:00</news:publication_date>
-      <news:title>Cindy Crawford &amp; Rande Gerber Abruptly Close Malibu Restaurant After 15 Years</news:title>
     </news:news>
   </url>
   <url>
