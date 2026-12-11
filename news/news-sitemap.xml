@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ariana-grande-throws-shade-at-nickelodeons-infamous-foot-scenes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:42:18+00:00</news:publication_date>
+      <news:title>Ariana Grande Throws Shade at Nickelodeon's Infamous Foot Scenes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/rep-dan-meuser-says-drop-dead-remark-to-reporter-was-just-an-expression/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T22:46:18+00:00</news:publication_date>
       <news:title>Dwyane Wade's Son Zaire Charged With Attempted Murder, Animal Cruelty</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-j-gets-in-physical-fight-with-girlfriend-on-stream/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:08:25+00:00</news:publication_date>
-      <news:title>Ray J Gets in Physical Fight with Girlfriend on Stream</news:title>
     </news:news>
   </url>
 </urlset>
