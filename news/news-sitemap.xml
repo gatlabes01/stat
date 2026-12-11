@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/corey-feldman-sued-by-woman-over-alleged-car-crash/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:04+00:00</news:publication_date>
+      <news:title>Corey Feldman Sued By Woman Over Alleged Car Crash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/rep-ro-khanna-reveals-hes-a-huge-movie-buff-shares-his-favorite-films/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:59:12+00:00</news:publication_date>
+      <news:title>Rep. Ro Khanna Reveals He's a Huge Movie Buff, Shares His Favorite Films</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/the-office-cast-reunites-for-the-first-time-in-13-years/</loc>
     <news:news>
       <news:publication>
@@ -186,28 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
       <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/halle-berry-denies-bullying-son-maceo-during-thanksgiving-dinner-in-custody/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:00:18+00:00</news:publication_date>
-      <news:title>Halle Berry Denies Bullying Son Maceo During Thanksgiving Dinner in Custody Fight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/punch-the-viral-monkey-sensation-dead-at-1/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:20:40+00:00</news:publication_date>
-      <news:title>Punch The Viral Monkey Sensation Dead at 1</news:title>
     </news:news>
   </url>
   <url>
