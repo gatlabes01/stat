@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jelly-roll-says-hes-disgusted-with-how-hes-let-himself-go/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:40:13+00:00</news:publication_date>
+      <news:title>Jelly Roll Says He's Disgusted With How He's Let Himself Go</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ray-js-gf-shila-denies-being-on-cocaine-before-fight-says-hes-not-gay/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T13:20:40+00:00</news:publication_date>
       <news:title>Punch The Viral Monkey Sensation Dead at 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chi-mcbrides-former-manager-wants-105k-settlement-from-his-estate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:39+00:00</news:publication_date>
-      <news:title>Chi McBride's Former Manager Wants $105K Settlement From His Estate</news:title>
     </news:news>
   </url>
   <url>
