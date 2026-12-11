@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-is-justin-timberlakes-doc-one-big-ego-trip/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:02:39+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' Is Justin Timberlake's Doc One Big Ego Trip?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tiktoker-chad-comstock-known-as-stay-at-home-chad-dead-at-41/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:01:35+00:00</news:publication_date>
+      <news:title>TikToker Chad Comstock, Known as Stay at Home Chad, Dead at 41</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/friends-cast-didnt-snub-nbc100-special-scheduling-conflicts-prevented-reunion/</loc>
     <news:news>
       <news:publication>
@@ -186,28 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T08:01:43+00:00</news:publication_date>
       <news:title>Hailee Steinfeld's Celebrates Her Dirty 30 -- See Her Hot Shots</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/david-chokachi-says-climate-change-helped-with-shrinkage-on-baywatch-reboot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:34+00:00</news:publication_date>
-      <news:title>David Chokachi Says Climate Change Helped With Shrinkage on 'Baywatch' Reboot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/hayden-panettieres-ex-milo-ventimiglia-breaks-silence-on-her-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:33+00:00</news:publication_date>
-      <news:title>Hayden Panettiere's Ex Milo Ventimiglia Breaks Silence on Her Death</news:title>
     </news:news>
   </url>
   <url>
