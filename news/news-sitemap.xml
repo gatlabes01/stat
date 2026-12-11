@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ethan-klein-says-hes-single-no-longer-with-woman-he-had-affair-with/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:05:28+00:00</news:publication_date>
+      <news:title>Ethan Klein Says He's Single, No Longer With Woman He Had Affair With</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/ariana-grande-and-law-roach-are-on-good-terms-despite-candid-tour-criticism/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:57:17+00:00</news:publication_date>
+      <news:title>Ariana Grande and Law Roach Are on Good Terms, Despite Candid Tour Criticism</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-must-surrender-french-bulldogs-after-animal-cruelty/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:58:08+00:00</news:publication_date>
       <news:title>Hulk Hogan's Widow Sky Daily Charged With Serving Alcohol to Underage Person</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/today-show-intruder-andrew-truelove-pleads-guilty-to-misdemeanor-hate-crime/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:31:18+00:00</news:publication_date>
-      <news:title>'Today' Show Intruder Andrew Truelove Pleads Guilty to Misdemeanor Hate Crime Charge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ethan-klein-says-he-has-some-deep-insecurity-after-cheating-on-his-wife-hila/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:30:23+00:00</news:publication_date>
-      <news:title>Ethan Klein Says He Has 'Some Deep Insecurity' After Cheating on His Wife Hila</news:title>
     </news:news>
   </url>
   <url>
