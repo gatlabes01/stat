@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/punch-the-monkeys-death-couldve-been-result-of-stress-primate-expert-weighs-in/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:48:40+00:00</news:publication_date>
+      <news:title>Punch The Monkey's Death Could've Been Result of Stress, Primate Expert Weighs In</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/cowboys-legend-dez-bryant-calls-out-dak-prescotts-ex-fiancee-for-spilling-tea/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
       <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-charged-with-attempted-murder-animal-cruelty/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:46:18+00:00</news:publication_date>
-      <news:title>Dwyane Wade's Son Zaire Charged With Attempted Murder, Animal Cruelty</news:title>
     </news:news>
   </url>
 </urlset>
