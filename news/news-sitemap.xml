@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/halle-berry-denies-bullying-son-maceo-during-thanksgiving-dinner-in-custody/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:18+00:00</news:publication_date>
+      <news:title>Halle Berry Denies Bullying Son Maceo During Thanksgiving Dinner in Custody Fight</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/hulk-hogans-widow-sky-daily-charged-with-serving-alcohol-to-underage-person/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T14:58:08+00:00</news:publication_date>
+      <news:title>Hulk Hogan's Widow Sky Daily Charged With Serving Alcohol to Underage Person</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/today-show-intruder-andrew-truelove-pleads-guilty-to-misdemeanor-hate-crime/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T00:55:51+00:00</news:publication_date>
       <news:title>Ray J's Girlfriend Shila Says They're Not on Good Terms After Physical Fight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dr-fauci-offered-to-share-prescription-drugs-with-aide-private-emails-reveal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:45:43+00:00</news:publication_date>
-      <news:title>Dr. Fauci Offered to Share Prescription Drugs With Aide, Private Emails Reveal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/fyre-festivals-andy-king-ready-for-fiji-redemption-without-billy-mcfarland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:10:35+00:00</news:publication_date>
-      <news:title>Fyre Festival's Andy King Ready for Fiji Redemption Without Billy McFarland</news:title>
     </news:news>
   </url>
   <url>
