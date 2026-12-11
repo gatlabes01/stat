@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/cindy-crawford-rande-gerber-abruptly-close-malibu-restaurant-after-15-years/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:15:16+00:00</news:publication_date>
+      <news:title>Cindy Crawford &amp; Rande Gerber Abruptly Close Malibu Restaurant After 15 Years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ray-js-girlfriend-shila-says-theyre-not-on-good-terms-after-physical-fight/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:32:17+00:00</news:publication_date>
       <news:title>Luigi Mangione Reportedly Lands in Solitary for Smuggling USB Flash Drive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/heath-ledger-costume-worn-days-before-death-sold-to-paranormal-investigator-zak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:30:37+00:00</news:publication_date>
-      <news:title>Heath Ledger: Costume Worn Days Before Death Sold to Paranormal Investigator Zak Bagans</news:title>
     </news:news>
   </url>
   <url>
