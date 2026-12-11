@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/justin-timberlake-janet-jacksons-designer-claims-hes-still-lying-about-super/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:30:23+00:00</news:publication_date>
+      <news:title>Justin Timberlake: Janet Jackson's Designer Claims He's Still Lying About Super Bowl</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/justin-timberlake-spills-about-britneys-betrayal-finding-her-handwritten-note/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:45:00+00:00</news:publication_date>
       <news:title>Ray J's Girlfriend Shila Accuses Him of Being Gay After Fight, Which He Previously Denied</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/whoopi-goldberg-slams-nicky-hilton-for-raking-ex-nanny-over-the-coals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:41:25+00:00</news:publication_date>
-      <news:title>Whoopi Goldberg Slams Nicky Hilton For Raking Ex-Nanny Over the Coals</news:title>
     </news:news>
   </url>
   <url>
