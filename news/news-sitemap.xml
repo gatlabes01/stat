@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ariana-grandes-ex-dalton-gomez-gets-engaged-to-maika-monroe-as-singers-tour-doc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:05:51+00:00</news:publication_date>
+      <news:title>Ariana Grande's Ex Dalton Gomez Gets Engaged to Maika Monroe as Singer's Tour Doc Drops</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/halle-berry-denies-bullying-son-maceo-during-thanksgiving-dinner-in-custody/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T01:15:16+00:00</news:publication_date>
       <news:title>Cindy Crawford &amp; Rande Gerber Abruptly Close Malibu Restaurant After 15 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-js-girlfriend-shila-says-theyre-not-on-good-terms-after-physical-fight/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:55:51+00:00</news:publication_date>
-      <news:title>Ray J's Girlfriend Shila Says They're Not on Good Terms After Physical Fight</news:title>
     </news:news>
   </url>
   <url>
