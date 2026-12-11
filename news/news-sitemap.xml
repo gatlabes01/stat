@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/blake-lively-steps-out-with-anna-wintour-for-lunch-date-in-nyc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:48:03+00:00</news:publication_date>
+      <news:title>Blake Lively Steps Out With Anna Wintour for Lunch Date in NYC</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/britney-spears-inner-circle-claims-justin-timberlake-cheated-on-her-throughout/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T18:29:01+00:00</news:publication_date>
       <news:title>Lindsay Lohan Whips Up Lobster Dinner Amid Nicky Hilton Controversy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ethan-klein-says-hes-single-no-longer-with-woman-he-had-affair-with/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:05:28+00:00</news:publication_date>
-      <news:title>Ethan Klein Says He's Single, No Longer With Woman He Had Affair With</news:title>
     </news:news>
   </url>
   <url>
