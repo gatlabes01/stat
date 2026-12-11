@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/elon-musk-looks-pissed-in-court-next-to-baby-mama-ashley-st-clair-in-nasty/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
+      <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/sen-john-fetterman-spars-with-tmz-dc-over-israel-and-palestine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:44:59+00:00</news:publication_date>
+      <news:title>Sen. John Fetterman Spars With TMZ DC Over Israel and Palestine</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ariana-grandes-ex-dalton-gomez-gets-engaged-to-maika-monroe-as-singers-tour-doc/</loc>
     <news:news>
       <news:publication>
@@ -164,28 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T02:01:23+00:00</news:publication_date>
       <news:title>Sophie Cunningham Shares Her Dad's Reaction to Her Topless Photo Shoot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-admits-janet-jacksons-super-bowl-wardrobe-mishap-was-planned/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:00:37+00:00</news:publication_date>
-      <news:title>Justin Timberlake Admits Janet Jackson's Super Bowl Wardrobe Mishap Was Planned</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/deenthegreat-slams-ray-j-for-physical-fight-with-girlfriend-offers-to-pay-her/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T01:25:32+00:00</news:publication_date>
-      <news:title>DeenTheGreat Slams Ray J for Physical Fight with Girlfriend, Offers to Pay Her Legal Fees</news:title>
     </news:news>
   </url>
   <url>
