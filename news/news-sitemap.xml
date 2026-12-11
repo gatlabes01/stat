@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/stolen-car-goes-over-100-mph-in-high-speed-pursuit-watch-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:09:16+00:00</news:publication_date>
+      <news:title>Stolen Car Goes Over 100 MPH in High-Speed Pursuit, Watch Live</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-is-justin-timberlakes-doc-one-big-ego-trip/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T08:45:44+00:00</news:publication_date>
       <news:title>Tap-In: Zendaya, Alix Earle, Kathy Hilton, Barack Obama, Sofia Franklyn</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/hailee-steinfelds-celebrates-her-dirty-30-see-her-hot-shots/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:01:43+00:00</news:publication_date>
-      <news:title>Hailee Steinfeld's Celebrates Her Dirty 30 -- See Her Hot Shots</news:title>
     </news:news>
   </url>
   <url>
