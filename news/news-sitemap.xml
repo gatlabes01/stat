@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/britney-spears-inner-circle-claims-justin-timberlake-cheated-on-her-throughout/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:22:45+00:00</news:publication_date>
+      <news:title>Britney Spears' Inner Circle Claims Justin Timberlake Cheated On Her Throughout Relationship</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/linda-beall-police-reveal-what-led-to-husbands-arrest-for-murder/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:01:35+00:00</news:publication_date>
       <news:title>TikToker Chad Comstock, Known as Stay at Home Chad, Dead at 41</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/friends-cast-didnt-snub-nbc100-special-scheduling-conflicts-prevented-reunion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:46:38+00:00</news:publication_date>
-      <news:title>'Friends' Cast Didn't Snub 'NBC100' Special, Scheduling Conflicts Prevented Reunion</news:title>
     </news:news>
   </url>
   <url>
