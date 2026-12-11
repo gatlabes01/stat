@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/dr-fauci-offered-to-share-prescription-drugs-with-aide-private-emails-reveal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:45:43+00:00</news:publication_date>
+      <news:title>Dr. Fauci Offered to Share Prescription Drugs With Aide, Private Emails Reveal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/fyre-festivals-andy-king-ready-for-fiji-redemption-without-billy-mcfarland/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T20:32:14+00:00</news:publication_date>
       <news:title>Inmate Kills Nurse at Tennessee Correctional Facility</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/murdered-fitness-instructors-cause-of-death-revealed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:15:47+00:00</news:publication_date>
-      <news:title>Murdered Fitness Instructor's Cause Of Death Revealed</news:title>
     </news:news>
   </url>
   <url>
