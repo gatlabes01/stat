@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jimmy-kimmel-could-score-new-abc-deal-as-disney-looks-to-slash-costs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:48:30+00:00</news:publication_date>
+      <news:title>Jimmy Kimmel Could Score New ABC Deal as Disney Looks to Slash Costs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/taylor-swift-attends-brittany-mahomes-wag-christmas-party-amid-pregnancy-rumors/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:45:40+00:00</news:publication_date>
+      <news:title>Taylor Swift Attends Brittany Mahomes' WAG Christmas Party Amid Pregnancy Rumors</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/mass-shooting-at-milwaukee-islamic-center-multiple-victims/</loc>
     <news:news>
       <news:publication>
@@ -131,28 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:40:13+00:00</news:publication_date>
       <news:title>Jelly Roll Says He's Disgusted With How He's Let Himself Go</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-js-gf-shila-denies-being-on-cocaine-before-fight-says-hes-not-gay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:25:36+00:00</news:publication_date>
-      <news:title>Ray J's GF Shila Denies Being on Cocaine Before Fight, Says He's Not Gay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/man-detained-after-allegedly-stealing-car-going-over-100-mph-in-high-speed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:09:16+00:00</news:publication_date>
-      <news:title>Man Detained After Allegedly Stealing Car, Going Over 100 MPH in High-Speed Pursuit</news:title>
     </news:news>
   </url>
   <url>
