@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:30:27+00:00</news:publication_date>
+      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/alleged-camgirl-empire-boss-nikita-tyukalo-indicted-for-sex-trafficking/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:30:01+00:00</news:publication_date>
+      <news:title>Alleged Camgirl Empire Boss Nikita Tyukalo Indicted for Sex Trafficking</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/lindsay-lohan-whips-up-lobster-dinner-amid-nicky-hilton-controversy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:29:01+00:00</news:publication_date>
+      <news:title>Lindsay Lohan Whips Up Lobster Dinner Amid Nicky Hilton Controversy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ethan-klein-says-hes-single-no-longer-with-woman-he-had-affair-with/</loc>
     <news:news>
       <news:publication>
@@ -156,28 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/sen-john-fetterman-spars-with-tmz-dc-over-israel-and-palestine/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:44:59+00:00</news:publication_date>
-      <news:title>Sen. John Fetterman Spars With TMZ DC Over Israel and Palestine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ariana-grandes-ex-dalton-gomez-gets-engaged-to-maika-monroe-as-singers-tour-doc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:05:51+00:00</news:publication_date>
-      <news:title>Ariana Grande's Ex Dalton Gomez Gets Engaged to Maika Monroe as Singer's Tour Doc Drops</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/halle-berry-denies-bullying-son-maceo-during-thanksgiving-dinner-in-custody/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:00:18+00:00</news:publication_date>
       <news:title>Halle Berry Denies Bullying Son Maceo During Thanksgiving Dinner in Custody Fight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/hulk-hogans-widow-sky-daily-charged-with-serving-alcohol-to-underage-person/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:58:08+00:00</news:publication_date>
-      <news:title>Hulk Hogan's Widow Sky Daily Charged With Serving Alcohol to Underage Person</news:title>
     </news:news>
   </url>
   <url>
