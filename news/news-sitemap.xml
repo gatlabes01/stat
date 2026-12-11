@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/david-chokachi-says-climate-change-helped-with-shrinkage-on-baywatch-reboot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:00:34+00:00</news:publication_date>
+      <news:title>David Chokachi Says Climate Change Helped With Shrinkage on 'Baywatch' Reboot</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/hayden-panettieres-ex-milo-ventimiglia-breaks-silence-on-her-death/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:23:45+00:00</news:publication_date>
       <news:title>'American Pie' Singer Don McLean Dead at 81</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/bhad-bhabies-inner-circle-wants-her-to-dump-le-vaughn-after-domestic-violence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:08+00:00</news:publication_date>
-      <news:title>Bhad Bhabie's Inner Circle Wants Her to Dump Le Vaughn After Domestic Violence Arrest</news:title>
     </news:news>
   </url>
   <url>
