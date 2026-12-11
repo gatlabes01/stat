@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ray-js-girlfriend-shila-says-theyre-not-on-good-terms-after-physical-fight/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:55:51+00:00</news:publication_date>
+      <news:title>Ray J's Girlfriend Shila Says They're Not on Good Terms After Physical Fight</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dr-fauci-offered-to-share-prescription-drugs-with-aide-private-emails-reveal/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:23:45+00:00</news:publication_date>
       <news:title>'American Pie' Singer Don McLean Dead at 81</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/james-taylor-house-fire-not-suspicious-investigators-looking-at-accidental/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:12:38+00:00</news:publication_date>
-      <news:title>James Taylor House Fire Not Suspicious, Investigators Looking at Accidental Causes</news:title>
     </news:news>
   </url>
   <url>
