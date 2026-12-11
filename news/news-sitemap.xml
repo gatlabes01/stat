@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-must-surrender-french-bulldogs-after-animal-cruelty/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:52:15+00:00</news:publication_date>
+      <news:title>Dwyane Wade's Son Zaire Must Surrender French Bulldogs After Animal Cruelty, Attempted Murder Charges</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jelly-roll-says-hes-disgusted-with-how-hes-let-himself-go/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:30:23+00:00</news:publication_date>
       <news:title>Ethan Klein Says He Has 'Some Deep Insecurity' After Cheating on His Wife Hila</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/linda-beall-arkansas-husband-charged-with-murder-in-socialite-wifes-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:22:07+00:00</news:publication_date>
-      <news:title>Linda Beall: Arkansas Husband Charged With Murder In Socialite Wife's Death</news:title>
     </news:news>
   </url>
   <url>
