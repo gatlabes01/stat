@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/mass-shooting-at-milwaukee-islamic-center-multiple-victims/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:36:23+00:00</news:publication_date>
+      <news:title>Mass Shooting At Milwaukee Islamic Center, Multiple Victims</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/punch-the-monkeys-death-couldve-been-result-of-stress-primate-expert-weighs-in/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
       <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-charged-with-attempted-murder-animal-cruelty/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:46:18+00:00</news:publication_date>
-      <news:title>Dwyane Wade's Son Zaire Charged With Attempted Murder, Animal Cruelty</news:title>
     </news:news>
   </url>
 </urlset>
