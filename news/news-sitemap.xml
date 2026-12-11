@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/linda-beall-police-reveal-what-led-to-husbands-arrest-for-murder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:54:42+00:00</news:publication_date>
+      <news:title>Linda Beall: Police Reveal What Led to Husband's Arrest for Murder</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/gotye-suing-doechii-for-10-million-over-sampling-somebody-that-i-used-to-know/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:25:13+00:00</news:publication_date>
       <news:title>Travis Kelce Comments On IG Post Referencing 'Taylor's Pregnancy'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/elon-musk-looks-pissed-in-court-next-to-baby-mama-ashley-st-clair-in-nasty/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
-      <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
     </news:news>
   </url>
 </urlset>
