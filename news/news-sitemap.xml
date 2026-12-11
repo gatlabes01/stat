@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/deenthegreat-slams-ray-j-for-physical-fight-with-girlfriend-offers-to-pay-her/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:25:32+00:00</news:publication_date>
+      <news:title>DeenTheGreat Slams Ray J for Physical Fight with Girlfriend, Offers to Pay Her Legal Fees</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/cindy-crawford-rande-gerber-abruptly-close-malibu-restaurant-after-15-years/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:00:08+00:00</news:publication_date>
       <news:title>Bhad Bhabie's Inner Circle Wants Her to Dump Le Vaughn After Domestic Violence Arrest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/reality-tv-superfans-cause-of-death-revealed-after-celebrity-weekend-tragedy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:53:10+00:00</news:publication_date>
-      <news:title>Reality TV Superfan's Cause of Death Revealed After Celebrity Weekend Tragedy</news:title>
     </news:news>
   </url>
   <url>
