@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sophie-cunningham-shares-her-dads-reaction-to-her-topless-photo-shoot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:01:23+00:00</news:publication_date>
+      <news:title>Sophie Cunningham Shares Her Dad's Reaction to Her Topless Photo Shoot</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/justin-timberlake-admits-janet-jacksons-super-bowl-wardrobe-mishap-was-planned/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T21:41:25+00:00</news:publication_date>
       <news:title>Whoopi Goldberg Slams Nicky Hilton For Raking Ex-Nanny Over the Coals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/luigi-mangione-reportedly-lands-in-solitary-for-smuggling-usb-flash-drive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:32:17+00:00</news:publication_date>
-      <news:title>Luigi Mangione Reportedly Lands in Solitary for Smuggling USB Flash Drive</news:title>
     </news:news>
   </url>
   <url>
