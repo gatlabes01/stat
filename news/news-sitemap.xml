@@ -57,17 +57,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:30:27+00:00</news:publication_date>
-      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/alleged-camgirl-empire-boss-nikita-tyukalo-indicted-for-sex-trafficking/</loc>
     <news:news>
       <news:publication>
@@ -219,6 +208,17 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:50:19+00:00</news:publication_date>
       <news:title>Elon Musk Looks Pissed In Court Next To Baby Mama Ashley St. Clair In Nasty Custody Battle</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-charged-with-attempted-murder-animal-cruelty/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:46:18+00:00</news:publication_date>
+      <news:title>Dwyane Wade's Son Zaire Charged With Attempted Murder, Animal Cruelty</news:title>
     </news:news>
   </url>
 </urlset>
