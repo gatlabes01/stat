@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/gotye-suing-doechii-for-10-million-over-sampling-somebody-that-i-used-to-know/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:36:48+00:00</news:publication_date>
+      <news:title>Gotye Suing Doechii For $10 Million Over Sampling 'Somebody That I Used to Know'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jimmy-kimmel-could-score-new-abc-deal-as-disney-looks-to-slash-costs/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:46:38+00:00</news:publication_date>
       <news:title>'Friends' Cast Didn't Snub 'NBC100' Special, Scheduling Conflicts Prevented Reunion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rep-dan-meuser-says-drop-dead-remark-to-reporter-was-just-an-expression/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:27:25+00:00</news:publication_date>
-      <news:title>Rep. Dan Meuser Says 'Drop Dead' Remark to Reporter Was Just an Expression</news:title>
     </news:news>
   </url>
   <url>
