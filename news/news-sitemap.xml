@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/serena-williams-alexis-ohanian-sued-by-swim-instructor-over-alleged-dog-attack/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:23:39+00:00</news:publication_date>
+      <news:title>Serena Williams &amp; Alexis Ohanian Sued by Swim Instructor Over Alleged Dog Attack</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/emma-watsons-mystery-man-revealed-to-be-26-year-old-luxury-real-estate-agent/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T01:00:51+00:00</news:publication_date>
       <news:title>Janet Jackson's Designer Says We'll Never Get Full Truth About Super Bowl Stunt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ti-doesnt-want-his-kids-making-trap-music-embraces-son-buddy-reds-sound/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:48+00:00</news:publication_date>
-      <news:title>T.I. Doesn't Want His Kids Making Trap Music, Embraces Son Buddy Red's Sound</news:title>
     </news:news>
   </url>
 </urlset>
