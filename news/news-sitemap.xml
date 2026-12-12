@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/insane-footage-shows-explosives-factory-blast-killed-11-injured-1600/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:14:46+00:00</news:publication_date>
+      <news:title>Insane Footage Shows Explosives Factory Blast Killed 11, Injured 1,600</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ray-j-apologizes-to-gf-shila-hasanoff-claims-they-do-choking-in-bed/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T23:36:16+00:00</news:publication_date>
       <news:title>RJ Mitte's Mom Shares Actor's Final Video Message Before His Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kelsey-grammer-took-daughter-mason-to-lunch-after-birthday-snub/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T23:30:19+00:00</news:publication_date>
-      <news:title>Kelsey Grammer Took Daughter Mason to Lunch After Birthday Snub</news:title>
     </news:news>
   </url>
 </urlset>
