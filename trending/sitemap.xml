@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/robin-williams/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/jake-lang/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/martin-short/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/bergen-reilly/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/emily-blunt/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/austin-butler/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/nep-vs-jer/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/frank-martin/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/deaaron-fox/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/cher/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/fcs-playoff-bracket/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/conor-mcgregor/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/jake-lang/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/nep-vs-jer/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/austin-butler/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/keldon-johnson/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/andi-jackson/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/rangers/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/where-to-watch-cruz-azul-vs-chivas-de-guadalajara/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/usmint/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/nico-williams/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -232,7 +232,6 @@
   <url><loc>https://detailz.xyz/trending/meghan-mccain/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/toulouse-vs-psg/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/nebraska-cornhuskers-football/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
-  <url><loc>https://detailz.xyz/trending/rangers/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/sarov/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ucla-head-coach/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ryan-grubb-fired/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
@@ -251,4 +250,5 @@
   <url><loc>https://detailz.xyz/trending/panthers-vs-capitals/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/riley-thompson/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://detailz.xyz/trending/ufc-fights/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://detailz.xyz/trending/walter-payton/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
 </urlset>
