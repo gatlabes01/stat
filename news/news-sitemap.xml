@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/the-killers-guitarists-los-angeles-home-burglarized-while-baby-at-home-report/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:35:28+00:00</news:publication_date>
+      <news:title>The Killers Guitarist's Los Angeles Home Burglarized While Baby at Home: Report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/teen-accused-of-murdering-chef-in-subway-allegedly-beats-girl-in-shocking-video/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T13:20:26+00:00</news:publication_date>
       <news:title>Milwaukee Islamic Center Shooter Reportedly Wrote 14-Page Manifesto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/milwaukee-mosque-shooter-hero-security-guard-victim-identified/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:20:00+00:00</news:publication_date>
-      <news:title>Milwaukee Mosque Shooter, Hero Security Guard Victim Identified</news:title>
     </news:news>
   </url>
   <url>
