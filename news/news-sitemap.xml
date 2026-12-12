@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/disney-sued-by-devil-wears-prada-2-crew-member-over-on-set-injuries/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:15:18+00:00</news:publication_date>
+      <news:title>Disney Sued by 'Devil Wears Prada 2' Crew Member Over On Set Injuries</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/janet-jacksons-designer-says-well-never-get-full-truth-about-super-bowl-stunt/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:40:13+00:00</news:publication_date>
       <news:title>Jelly Roll Says He's Disgusted With How He's Let Himself Go</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-is-justin-timberlakes-doc-one-big-ego-trip/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:02:39+00:00</news:publication_date>
-      <news:title>TMZ, NYP 'The Low Down:' Is Justin Timberlake's Doc One Big Ego Trip?</news:title>
     </news:news>
   </url>
   <url>
