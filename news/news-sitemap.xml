@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/rosie-odonnell-announces-return-to-usa-after-fleeing-to-ireland-over-trumps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:10:09+00:00</news:publication_date>
+      <news:title>Rosie O'Donnell Announces Return to U.S.A. After Fleeing to Ireland Over Trump's Reelection</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/president-donald-trump-reveals-jacky-liangs-family-has-arrived-from-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:09:24+00:00</news:publication_date>
+      <news:title>President Donald Trump Reveals Jacky Liang’s Family Has Arrived From China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dwyane-wade-breaks-silence-after-son-zaires-attempted-murder-animal-cruelty/</loc>
     <news:news>
       <news:publication>
@@ -153,28 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T14:32:06+00:00</news:publication_date>
       <news:title>Mother of Christa Pike’s Victim Colleen Slemmer Dead at 73</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/don-mcleans-gf-goes-scorched-earth-on-his-ex-wife-patrisha/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:53:51+00:00</news:publication_date>
-      <news:title>Don McLean's GF Goes Scorched Earth on His Ex-Wife Patrisha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/milwaukee-islamic-center-shooter-reportedly-wrote-14-page-manifesto/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:20:26+00:00</news:publication_date>
-      <news:title>Milwaukee Islamic Center Shooter Reportedly Wrote 14-Page Manifesto</news:title>
     </news:news>
   </url>
   <url>
