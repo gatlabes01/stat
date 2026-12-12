@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/paris-hiltons-old-tweet-about-giving-dog-steak-resurfaces-amid-nickys/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:57:30+00:00</news:publication_date>
+      <news:title>Paris Hilton’s Old Tweet About Giving Dog Steak Resurfaces Amid Nicky's Lobstergate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/frankie-valli-hospitalized-taken-to-cedars-sinai-by-ambulance/</loc>
     <news:news>
       <news:publication>
@@ -131,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T18:25:28+00:00</news:publication_date>
       <news:title>Luigi Mangione: Brian Thompson's Family Submits Victim Impact Statements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/pnut-the-squirrel-owners-wife-released-by-ice/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:35:48+00:00</news:publication_date>
-      <news:title>P'nut the Squirrel Owner's Wife Released by ICE</news:title>
     </news:news>
   </url>
   <url>
