@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/dwyane-wade-breaks-silence-after-son-zaires-attempted-murder-animal-cruelty/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:03:19+00:00</news:publication_date>
+      <news:title>Dwyane Wade Breaks Silence After Son Zaire’s Attempted Murder, Animal Cruelty Charges</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/the-killers-guitarists-los-angeles-home-burglarized-while-baby-at-home-report/</loc>
     <news:news>
       <news:publication>
@@ -120,17 +131,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:14:46+00:00</news:publication_date>
       <news:title>Insane Footage Shows Explosives Factory Blast That Killed 11, Injured 1,600</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-j-apologizes-to-gf-shila-hasanoff-claims-they-do-choking-in-bed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:57:07+00:00</news:publication_date>
-      <news:title>Ray J Apologizes to GF Shila Hasanoff, Claims They Do Choking in Bed</news:title>
     </news:news>
   </url>
   <url>
