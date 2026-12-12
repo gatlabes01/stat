@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/janet-jacksons-designer-says-well-never-get-full-truth-about-super-bowl-stunt/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:51+00:00</news:publication_date>
+      <news:title>Janet Jackson's Designer Says We'll Never Get Full Truth About Super Bowl Stunt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/ti-doesnt-want-his-kids-making-trap-music-embraces-son-buddy-reds-sound/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:48+00:00</news:publication_date>
+      <news:title>T.I. Doesn't Want His Kids Making Trap Music, Embraces Son Buddy Red's Sound</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jacky-liangs-alleged-13-year-old-killer-avoids-stricter-detention-facility/</loc>
     <news:news>
       <news:publication>
@@ -156,17 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/punch-the-monkeys-death-couldve-been-result-of-stress-primate-expert-weighs-in/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:48:40+00:00</news:publication_date>
-      <news:title>Punch The Monkey's Death Could've Been Result of Stress, Primate Expert Weighs In</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/dwyane-wades-son-zaire-must-surrender-french-bulldogs-after-animal-cruelty/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:01:35+00:00</news:publication_date>
       <news:title>TikToker Chad Comstock, Known as Stay at Home Chad, Dead at 41</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/travis-kelce-comments-on-ig-post-referencing-taylors-pregnancy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:25:13+00:00</news:publication_date>
-      <news:title>Travis Kelce Comments On IG Post Referencing 'Taylor's Pregnancy'</news:title>
     </news:news>
   </url>
 </urlset>
