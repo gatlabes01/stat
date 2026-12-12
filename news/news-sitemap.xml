@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/milwaukee-islamic-center-shooter-reportedly-wrote-14-page-manifesto/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:20:26+00:00</news:publication_date>
+      <news:title>Milwaukee Islamic Center Shooter Reportedly Wrote 14-Page Manifesto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/milwaukee-mosque-shooter-hero-security-guard-victim-identified/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:20:00+00:00</news:publication_date>
+      <news:title>Milwaukee Mosque Shooter, Hero Security Guard Victim Identified</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/presley-gerber-was-alarmingly-high-with-no-one-in-sight-in-hours-before-death/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T23:03:21+00:00</news:publication_date>
       <news:title>Britney Spears Revisits Justin Timberlake Heartbreak After Documentary Release</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dance-group-shen-yuns-compound-raided-by-dhs-after-yearslong-investigation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:56:54+00:00</news:publication_date>
-      <news:title>Dance Group Shen Yun's Compound Raided by DHS After Yearslong Investigation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/lindsay-clancys-attorney-wants-surveillance-videos-smartphone-data-before/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:56:23+00:00</news:publication_date>
-      <news:title>Lindsay Clancy's Attorney Wants Surveillance Videos, Smartphone Data Before Retrial</news:title>
     </news:news>
   </url>
   <url>
