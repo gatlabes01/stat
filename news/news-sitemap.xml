@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/teen-accused-of-murdering-chef-in-subway-allegedly-beats-girl-in-shocking-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:03:18+00:00</news:publication_date>
+      <news:title>Teen Accused of Murdering Chef in Subway Allegedly Beats Girl in Shocking Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/azealia-banks-claims-nyc-concert-postponed-after-racist-jacky-liang-tweets/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T13:20:00+00:00</news:publication_date>
       <news:title>Milwaukee Mosque Shooter, Hero Security Guard Victim Identified</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/presley-gerber-was-alarmingly-high-with-no-one-in-sight-in-hours-before-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:54+00:00</news:publication_date>
-      <news:title>Presley Gerber Was Alarmingly High With No One In Sight In Hours Before Death</news:title>
     </news:news>
   </url>
   <url>
