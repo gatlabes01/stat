@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/don-mcleans-gf-goes-scorched-earth-on-his-ex-wife-patrisha/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:53:51+00:00</news:publication_date>
+      <news:title>Don McLean's GF Goes Scorched Earth on His Ex-Wife Patrisha</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/milwaukee-islamic-center-shooter-reportedly-wrote-14-page-manifesto/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T23:15:57+00:00</news:publication_date>
       <news:title>Bhad Bhabie's Boyfriend Le Vaughn Sued For Allegedly Firing Gun at L.A. Strip Club</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/britney-spears-revisits-justin-timberlake-heartbreak-after-documentary-release/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T23:03:21+00:00</news:publication_date>
-      <news:title>Britney Spears Revisits Justin Timberlake Heartbreak After Documentary Release</news:title>
     </news:news>
   </url>
   <url>
