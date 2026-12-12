@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ti-reveals-he-doesnt-believe-in-christmas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:56:29+00:00</news:publication_date>
+      <news:title>T.I. Reveals He Doesn't Believe in Christmas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/pete-davidson-heads-to-ex-elsie-hewitts-home-to-celebrate-baby-daughters-1st/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:55:20+00:00</news:publication_date>
+      <news:title>Pete Davidson Heads to Ex Elsie Hewitt’s Home to Celebrate Baby Daughter’s 1st Birthday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/rosie-odonnell-announces-return-to-usa-after-fleeing-to-ireland-over-trumps/</loc>
     <news:news>
       <news:publication>
@@ -134,17 +156,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/ryan-adams-fiancee-kate-farr-reveal-when-theyre-getting-married/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:42:05+00:00</news:publication_date>
-      <news:title>Ryan Adams &amp; Fiancée Kate Farr Reveal When They're Getting Married</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/insane-footage-shows-explosives-factory-blast-that-killed-11-injured-1600/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:14:46+00:00</news:publication_date>
       <news:title>Insane Footage Shows Explosives Factory Blast That Killed 11, Injured 1,600</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chicago-med-star-marlyne-barrett-was-in-the-middle-of-a-divorce-before-death-at/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:54:52+00:00</news:publication_date>
-      <news:title>'Chicago Med' Star Marlyne Barrett Was in the Middle of a Divorce Before Death at 48</news:title>
     </news:news>
   </url>
   <url>
