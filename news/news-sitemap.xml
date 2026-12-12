@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/the-killers-guitarists-wife-describes-terrifying-escape-with-baby-during/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:04:54+00:00</news:publication_date>
+      <news:title>The Killers Guitarist's Wife Describes Terrifying Escape With Baby During Burglary</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/brandi-glanville-jokes-about-cooking-cocaine-with-lamar-odom-in-candy-cane/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:03:53+00:00</news:publication_date>
+      <news:title>Brandi Glanville Jokes About ‘Cooking Cocaine’ With Lamar Odom in Candy Cane Making Sesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ti-reveals-he-doesnt-believe-in-christmas/</loc>
     <news:news>
       <news:publication>
@@ -112,17 +134,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/angelina-jolies-daughter-shiloh-shows-off-her-dance-moves-in-new-show/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:48:04+00:00</news:publication_date>
-      <news:title>Angelina Jolie’s Daughter Shiloh Shows Off Her Dance Moves in New Show</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/die-hard-actor-al-leong-dead-at-74-from-stroke-complications/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:14:46+00:00</news:publication_date>
       <news:title>Insane Footage Shows Explosives Factory Blast That Killed 11, Injured 1,600</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/mother-of-christa-pikes-victim-colleen-slemmer-dead-at-73/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:32:06+00:00</news:publication_date>
-      <news:title>Mother of Christa Pike’s Victim Colleen Slemmer Dead at 73</news:title>
     </news:news>
   </url>
   <url>
