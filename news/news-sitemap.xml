@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/austin-butler-shows-off-massive-biceps-on-miami-vice-85-set/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:42:20+00:00</news:publication_date>
+      <news:title>Austin Butler Shows Off Massive Biceps on 'Miami Vice '85' Set</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/disney-sued-by-devil-wears-prada-2-crew-member-over-on-set-injuries/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:52:15+00:00</news:publication_date>
       <news:title>Dwyane Wade's Son Zaire Must Surrender French Bulldogs After Animal Cruelty, Attempted Murder Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jelly-roll-says-hes-disgusted-with-how-hes-let-himself-go/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:40:13+00:00</news:publication_date>
-      <news:title>Jelly Roll Says He's Disgusted With How He's Let Himself Go</news:title>
     </news:news>
   </url>
   <url>
