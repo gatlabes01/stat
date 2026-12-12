@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/angelina-jolies-daughter-shiloh-shows-off-her-dance-moves-in-new-show/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:48:04+00:00</news:publication_date>
+      <news:title>Angelina Jolie’s Daughter Shiloh Shows Off Her Dance Moves in New Show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/die-hard-actor-al-leong-dead-at-74-from-stroke-complications/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T01:58:31+00:00</news:publication_date>
       <news:title>Michael B. Jordan Goes Shirtless, Shows Off Ripped Physique on 'Miami Vice '85' Set</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/austin-butler-shows-off-massive-biceps-on-miami-vice-85-set/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:42:20+00:00</news:publication_date>
-      <news:title>Austin Butler Shows Off Massive Biceps on 'Miami Vice '85' Set</news:title>
     </news:news>
   </url>
   <url>
