@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/pnut-the-squirrel-owners-wife-released-by-ice/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:35:48+00:00</news:publication_date>
+      <news:title>P'nut the Squirrel Owner's Wife Released by ICE</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/angelina-jolies-daughter-shiloh-shows-off-her-dance-moves-in-new-show/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T01:58:31+00:00</news:publication_date>
       <news:title>Michael B. Jordan Goes Shirtless, Shows Off Ripped Physique on 'Miami Vice '85' Set</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/disney-sued-by-devil-wears-prada-2-crew-member-over-on-set-injuries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:15:18+00:00</news:publication_date>
-      <news:title>Disney Sued by 'Devil Wears Prada 2' Crew Member Over On Set Injuries</news:title>
     </news:news>
   </url>
 </urlset>
