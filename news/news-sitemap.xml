@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/nicky-hilton-returns-to-social-media-after-lobstergate/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:02:47+00:00</news:publication_date>
+      <news:title>Nicky Hilton Returns to Social Media After Lobstergate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-dead-at-62/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:03:19+00:00</news:publication_date>
       <news:title>Dwyane Wade Breaks Silence After Son Zaire’s Attempted Murder, Animal Cruelty Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/luigi-mangione-brian-thompsons-family-submits-victim-impact-statements/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:25:28+00:00</news:publication_date>
-      <news:title>Luigi Mangione: Brian Thompson's Family Submits Victim Impact Statements</news:title>
     </news:news>
   </url>
   <url>
