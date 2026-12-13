@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/shane-gillis-reveals-new-girlfriend-fires-back-at-exs-cleaning-claims/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:17:30+00:00</news:publication_date>
+      <news:title>Shane Gillis Reveals New Girlfriend, Fires Back at Ex’s Cleaning Claims</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/usher-feeds-cherries-to-very-handsy-fan-at-last-tour-concert-with-chris-brown/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T22:04:54+00:00</news:publication_date>
       <news:title>The Killers Guitarist's Wife Describes Terrifying Escape With Baby During Burglary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ti-reveals-he-doesnt-believe-in-christmas/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:56:29+00:00</news:publication_date>
-      <news:title>T.I. Reveals He Doesn't Believe in Christmas</news:title>
     </news:news>
   </url>
   <url>
