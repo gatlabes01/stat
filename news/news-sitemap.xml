@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/bill-belichick-and-ex-gf-jordon-hudson-reunite-for-nyc-gala-after-split/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:11:52+00:00</news:publication_date>
+      <news:title>Bill Belichick and Ex-GF Jordon Hudson Reunite for NYC Gala After Split</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/the-six-million-dollar-man-star-lee-majors-dead-at-87/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:55:20+00:00</news:publication_date>
       <news:title>Pete Davidson Heads to Ex Elsie Hewitt’s Home to Celebrate Baby Daughter’s 1st Birthday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rosie-odonnell-announces-return-to-usa-after-fleeing-to-ireland-over-trumps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:10:09+00:00</news:publication_date>
-      <news:title>Rosie O'Donnell Announces Return to U.S.A. After Fleeing to Ireland Over Trump's Reelection</news:title>
     </news:news>
   </url>
   <url>
