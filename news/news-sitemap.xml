@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-dead-at-62/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:28:55+00:00</news:publication_date>
+      <news:title>Journey Drummer Deen Castronovo Dead at 62</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/shane-gillis-reveals-new-girlfriend-fires-back-at-exs-cleaning-claims/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T22:04:54+00:00</news:publication_date>
       <news:title>The Killers Guitarist's Wife Describes Terrifying Escape With Baby During Burglary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/pete-davidson-heads-to-ex-elsie-hewitts-home-to-celebrate-baby-daughters-1st/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:55:20+00:00</news:publication_date>
-      <news:title>Pete Davidson Heads to Ex Elsie Hewitt’s Home to Celebrate Baby Daughter’s 1st Birthday</news:title>
     </news:news>
   </url>
   <url>
