@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/porn-star-chantal-danielle-dead-at-31-report/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:04:51+00:00</news:publication_date>
+      <news:title>Porn Star Chantal Danielle Dead at 31: Report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jason-bateman-labeled-a-bully-for-allegedly-throwing-trash-at-child-actor/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T18:25:28+00:00</news:publication_date>
       <news:title>Luigi Mangione: Brian Thompson's Family Submits Victim Impact Statements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/die-hard-actor-al-leong-dead-at-74-from-stroke-complications/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:38:18+00:00</news:publication_date>
-      <news:title>'Die Hard' Actor Al Leong Dead at 74 From Stroke Complications</news:title>
     </news:news>
   </url>
   <url>
