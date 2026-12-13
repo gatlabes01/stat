@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/90-day-fiance-leida-margaretha-faced-harassment-claims-before-daughters-death/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:40+00:00</news:publication_date>
+      <news:title>'90 Day Fiancé' Leida Margaretha Faced Harassment Claims Before Daughter's Death</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/jana-craig-hot-shots-to-celebrate-her-dirty-30-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:28+00:00</news:publication_date>
+      <news:title>JaNa Craig Hot Shots To Celebrate Her Dirty 30 Birthday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sunday-slay-mckinli-hatch-is-bringing-the-holiday-heat/</loc>
     <news:news>
       <news:publication>
@@ -178,17 +200,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/emma-watsons-mystery-man-revealed-to-be-26-year-old-luxury-real-estate-agent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:52:21+00:00</news:publication_date>
-      <news:title>Emma Watson’s Mystery Man Revealed to Be 26-Year-Old Luxury Real Estate Agent</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/insane-footage-shows-explosives-factory-blast-that-killed-11-injured-1600/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:14:46+00:00</news:publication_date>
       <news:title>Insane Footage Shows Explosives Factory Blast That Killed 11, Injured 1,600</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/celebrities-decorate-gingerbread-houses-during-the-holidays/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:24+00:00</news:publication_date>
-      <news:title>Celebrities Decorate Gingerbread Houses During the Holidays</news:title>
     </news:news>
   </url>
   <url>
