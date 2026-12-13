@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/plane-carrying-father-and-son-flips-while-making-emergency-landing-on-florida/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:04:53+00:00</news:publication_date>
+      <news:title>Plane Carrying Father and Son Flips While Making Emergency Landing on Florida Beach</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/stars-hunt-down-their-perfect-christmas-tree/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:39+00:00</news:publication_date>
+      <news:title>Stars Hunt Down Their Perfect Christmas Tree</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/lindsey-vonn-reveals-gnarly-eyelid-surgery-to-remove-cancerous-cells/</loc>
     <news:news>
       <news:publication>
@@ -164,28 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T12:56:10+00:00</news:publication_date>
       <news:title>Jason Bateman Labeled a 'Bully' For Allegedly Throwing Trash at Child Actor Patrick Labyorteaux</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/90-day-fiance-leida-margaretha-faced-harassment-claims-before-daughters-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:40+00:00</news:publication_date>
-      <news:title>'90 Day Fiancé' Leida Margaretha Faced Harassment Claims Before Daughter's Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jana-craig-hot-shots-to-celebrate-her-dirty-30-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:00:28+00:00</news:publication_date>
-      <news:title>JaNa Craig Hot Shots To Celebrate Her Dirty 30 Birthday</news:title>
     </news:news>
   </url>
   <url>
