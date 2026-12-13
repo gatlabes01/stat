@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/virginia-giuffre-describes-allegedly-graphic-sex-acts-with-former-prince-andrew/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:55:34+00:00</news:publication_date>
+      <news:title>Virginia Giuffre Describes Allegedly Graphic Sex Acts With Former Prince Andrew in Unearthed Tapes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bill-belichick-and-ex-gf-jordon-hudson-reunite-for-nyc-gala-after-split/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:03:19+00:00</news:publication_date>
       <news:title>Dwyane Wade Breaks Silence After Son Zaire’s Attempted Murder, Animal Cruelty Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/the-killers-guitarists-los-angeles-home-burglarized-while-baby-at-home-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:35:28+00:00</news:publication_date>
-      <news:title>The Killers Guitarist's Los Angeles Home Burglarized While Baby at Home: Report</news:title>
     </news:news>
   </url>
   <url>
