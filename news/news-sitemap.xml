@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/book-of-mormon-crew-member-dead-after-medical-emergency-in-broadway-theater/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:48:15+00:00</news:publication_date>
+      <news:title>'Book of Mormon' Crew Member Dead After Medical Emergency in Broadway Theater</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/teen-mom-star-briana-dejesus-reveals-major-career-change/</loc>
     <news:news>
       <news:publication>
@@ -120,17 +131,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T17:57:17+00:00</news:publication_date>
       <news:title>Russell Brand's Wife Laura Slams Claims She's His 'Mouthpiece' From Prison</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nicky-hilton-returns-to-social-media-after-lobstergate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:02:47+00:00</news:publication_date>
-      <news:title>Nicky Hilton Returns to Social Media After Lobstergate</news:title>
     </news:news>
   </url>
   <url>
