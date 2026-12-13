@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/detroit-lions-chuck-clark-punches-helmetless-titan-jc-latham-is-ejected/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:04:49+00:00</news:publication_date>
+      <news:title>Detroit Lions' Chuck Clark Punches Helmetless Titan JC Latham, Is Ejected</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/travis-kelce-scores-touchdown-on-taylor-swifts-birthday/</loc>
     <news:news>
       <news:publication>
@@ -131,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T16:17:30+00:00</news:publication_date>
       <news:title>Shane Gillis Reveals New Girlfriend, Fires Back at Ex’s Cleaning Claims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/usher-feeds-cherries-to-very-handsy-fan-at-last-tour-concert-with-chris-brown/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:57:52+00:00</news:publication_date>
-      <news:title>Usher Feeds Cherries to Very Handsy Fan at Last Tour Concert With Chris Brown</news:title>
     </news:news>
   </url>
   <url>
