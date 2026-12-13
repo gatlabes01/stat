@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/travis-kelce-scores-touchdown-on-taylor-swifts-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:59+00:00</news:publication_date>
+      <news:title>Travis Kelce Scores Touchdown on Taylor Swift’s Birthday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/camille-grammer-shockingly-defends-ex-kelsey-grammer-over-doomsday-rumor/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:55:34+00:00</news:publication_date>
       <news:title>Virginia Giuffre Describes Allegedly Graphic Sex Acts With Former Prince Andrew in Unearthed Tapes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/bill-belichick-and-ex-gf-jordon-hudson-reunite-for-nyc-gala-after-split/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:11:52+00:00</news:publication_date>
-      <news:title>Bill Belichick and Ex-GF Jordon Hudson Reunite for NYC Gala After Split</news:title>
     </news:news>
   </url>
   <url>
