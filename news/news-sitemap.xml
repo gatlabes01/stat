@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/teen-mom-star-briana-dejesus-reveals-major-career-change/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:32:01+00:00</news:publication_date>
+      <news:title>'Teen Mom’ Star Briana DeJesus Reveals Major Career Change</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-seen-in-final-performance-moments-before/</loc>
     <news:news>
       <news:publication>
@@ -109,17 +120,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T17:57:17+00:00</news:publication_date>
       <news:title>Russell Brand's Wife Laura Slams Claims She's His 'Mouthpiece' From Prison</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nyc-mayor-zohran-mamdani-insists-nyc-subway-attack-wasnt-a-hate-crime/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:24:55+00:00</news:publication_date>
-      <news:title>NYC Mayor Zohran Mamdani Insists NYC Subway Attack Wasn't a Hate Crime</news:title>
     </news:news>
   </url>
   <url>
