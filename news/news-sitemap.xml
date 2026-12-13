@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/nyc-mayor-zohran-mamdani-insists-nyc-subway-attack-wasnt-a-hate-crime/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:24:55+00:00</news:publication_date>
+      <news:title>NYC Mayor Zohran Mamdani Insists NYC Subway Attack Wasn't a Hate Crime</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/nicky-hilton-returns-to-social-media-after-lobstergate/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:09:24+00:00</news:publication_date>
       <news:title>President Donald Trump Reveals Jacky Liang’s Family Has Arrived From China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dwyane-wade-breaks-silence-after-son-zaires-attempted-murder-animal-cruelty/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:03:19+00:00</news:publication_date>
-      <news:title>Dwyane Wade Breaks Silence After Son Zaire’s Attempted Murder, Animal Cruelty Charges</news:title>
     </news:news>
   </url>
   <url>
