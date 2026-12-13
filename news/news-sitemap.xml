@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/camille-grammer-shockingly-defends-ex-kelsey-grammer-over-doomsday-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:24:02+00:00</news:publication_date>
+      <news:title>Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/plane-carrying-father-and-son-flips-while-making-emergency-landing-on-florida/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:11:52+00:00</news:publication_date>
       <news:title>Bill Belichick and Ex-GF Jordon Hudson Reunite for NYC Gala After Split</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/the-six-million-dollar-man-star-lee-majors-dead-at-87/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:18:48+00:00</news:publication_date>
-      <news:title>'The Six Million Dollar Man' Star Lee Majors Dead at 87</news:title>
     </news:news>
   </url>
   <url>
