@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/oklahoma-cop-who-tasered-elderly-woman-was-honored-for-heroism-weeks-earlier/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:45:57+00:00</news:publication_date>
+      <news:title>Oklahoma Cop Who Tasered Elderly Woman Was Honored for Heroism Weeks Earlier</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/brandi-glanville-reveals-mystery-bump-on-her-belly/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:32:55+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' New Questions in Reiner Murder Case One Year Later</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kanye-west-building-golf-ball-shaped-dome-at-beverly-hills-house/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:25:19+00:00</news:publication_date>
-      <news:title>Kanye West Building Golf Ball-Shaped Dome at Beverly Hills House</news:title>
     </news:news>
   </url>
   <url>
