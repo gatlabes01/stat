@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovos-death-no-drugs-found-at-scene/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:36:29+00:00</news:publication_date>
+      <news:title>Journey Drummer Deen Castronovo's Death: No Drugs Found at Scene</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/britney-spears-posts-about-manipulation-in-relationship-amid-timberlake-drama/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:35:35+00:00</news:publication_date>
+      <news:title>Britney Spears Posts About Manipulation in Relationship Amid 'Timberlake' Drama</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/jacky-liangs-death-17-year-old-suspect-pleads-not-guilty-to-murder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:33:10+00:00</news:publication_date>
+      <news:title>Jacky Liang's Death: 17-Year-Old Suspect Pleads Not Guilty to Murder</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-new-questions-in-reiner-murder-case-one-year-later/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:32:55+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' New Questions in Reiner Murder Case One Year Later</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kanye-west-building-golf-ball-shaped-dome-at-beverly-hills-house/</loc>
     <news:news>
       <news:publication>
@@ -134,28 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/book-of-mormon-crew-member-dead-after-medical-emergency-in-broadway-theater/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:48:15+00:00</news:publication_date>
-      <news:title>'Book of Mormon' Crew Member Dead After Medical Emergency in Broadway Theater</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/teen-mom-star-briana-dejesus-reveals-major-career-change/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:32:01+00:00</news:publication_date>
-      <news:title>'Teen Mom’ Star Briana DeJesus Reveals Major Career Change</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-seen-in-final-performance-moments-before/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T22:17:07+00:00</news:publication_date>
       <news:title>Journey Drummer Deen Castronovo Seen in Final Performance Moments Before Collapse, Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/detroit-lions-chuck-clark-punches-helmetless-titan-jc-latham-is-ejected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:04:49+00:00</news:publication_date>
-      <news:title>Detroit Lions' Chuck Clark Punches Helmetless Titan JC Latham, Is Ejected</news:title>
     </news:news>
   </url>
   <url>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T20:00:39+00:00</news:publication_date>
       <news:title>Stars Hunt Down Their Perfect Christmas Tree</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovos-family-speaks-out-about-tragic-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:06:56+00:00</news:publication_date>
-      <news:title>Journey Drummer Deen Castronovo’s Family Speaks Out About Tragic Death</news:title>
     </news:news>
   </url>
   <url>
