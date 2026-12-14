@@ -131,48 +131,92 @@ def refresh_root_priority_sitemap(repo_root: Path) -> Path:
     return out
 
 
+def _public_site() -> str | None:
+    site = SETTINGS.site_url.rstrip("/")
+    if not site.startswith("https://"):
+        return None
+    return site
+
+
 def update_root_robots(repo_root: Path) -> None:
+    site = _public_site()
+    if not site:
+        return
     path = repo_root / "robots.txt"
-    extra = "Sitemap: https://detailz.xyz/sitemap-priority.xml"
+    extras = [
+        f"Sitemap: {site}/sitemap-priority.xml",
+        f"Sitemap: {site}/trending/sitemap-archive.xml",
+    ]
     if not path.is_file():
-        path.write_text(f"User-agent: *\nAllow: /\n{extra}\n", encoding="utf-8")
+        path.write_text("User-agent: *\nAllow: /\n" + "\n".join(extras) + "\n", encoding="utf-8")
         return
     text = path.read_text(encoding="utf-8")
-    if extra in text:
+    missing = [line for line in extras if line not in text]
+    if not missing:
         return
-    if "Sitemap:" in text:
-        text = text.rstrip() + f"\n{extra}\n"
-    else:
-        text = text.rstrip() + f"\n\n{extra}\n"
-    path.write_text(text, encoding="utf-8")
+    path.write_text(text.rstrip() + "\n" + "\n".join(missing) + "\n", encoding="utf-8")
 
 
-def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
-    loc = f"{SETTINGS.site_url.rstrip('/')}/sitemap-priority.xml"
+def _ensure_sitemap_loc(repo_root: Path, loc: str, lastmod: str) -> None:
     path = repo_root / "sitemap_index.xml"
     if not path.is_file():
         return
     text = path.read_text(encoding="utf-8")
-    if "sitemap-priority.xml" in text:
+    if loc in text:
         return
     entry = (
         f"\t<sitemap>\n\t\t<loc>{loc}</loc>\n\t\t<lastmod>{lastmod}</lastmod>\n\t</sitemap>\n"
     )
-    if "</sitemapindex>" in text:
-        text = text.replace("</sitemapindex>", entry + "</sitemapindex>")
-        path.write_text(text, encoding="utf-8")
+    if "</sitemapindex>" not in text:
+        return
+    path.write_text(text.replace("</sitemapindex>", entry + "</sitemapindex>", 1), encoding="utf-8")
+
+
+def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
+    site = _public_site()
+    if not site:
+        return
+    _ensure_sitemap_loc(repo_root, f"{site}/sitemap-priority.xml", lastmod)
+    archive = repo_root / "trending" / "sitemap-archive.xml"
+    if archive.is_file():
+        _ensure_sitemap_loc(repo_root, f"{site}/trending/sitemap-archive.xml", lastmod)
+
+
+def collect_indexable_urls(repo_root: Path) -> list[str]:
+    """Every live post URL: priority list first, then the full archive."""
+    groups: list[list[str]] = []
+    for rel in (
+        "sitemap-priority.xml",
+        "news/sitemap.xml",
+        "news/news-sitemap.xml",
+        "gta6/sitemap.xml",
+        "trending/sitemap.xml",
+        "trending/sitemap-archive.xml",
+    ):
+        path = repo_root / rel
+        if path.is_file():
+            groups.append(parse_sitemap_locs(path))
+    return merge_indexnow_urls(*groups)
 
 
 def run_index_surge(repo_root: Path) -> dict:
-    """IndexNow + sitemap ping for every URL on the priority list."""
+    """IndexNow + sitemap ping for every published post, priority URLs first."""
     refresh_root_priority_sitemap(repo_root)
-    priority_path = repo_root / "sitemap-priority.xml"
-    urls = parse_sitemap_locs(priority_path)
+    urls = collect_indexable_urls(repo_root)
     site = SETTINGS.site_url.rstrip("/")
     report: dict = {"url_count": len(urls), "indexnow": {"skipped": True}, "sitemap_ping": {}}
     if SETTINGS.indexnow_key and urls:
-        report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, urls)
-    ping_targets = [f"{site}/sitemap-priority.xml", f"{site}/news/sitemap.xml", f"{site}/trending/sitemap.xml", f"{site}/sitemap_index.xml"]
+        batches = []
+        for start in range(0, len(urls), 2000):
+            batches.append(submit_indexnow(site, SETTINGS.indexnow_key, urls[start : start + 2000]))
+        report["indexnow"] = {"batches": len(batches), "results": batches}
+    ping_targets = [
+        f"{site}/sitemap-priority.xml",
+        f"{site}/news/sitemap.xml",
+        f"{site}/trending/sitemap.xml",
+        f"{site}/trending/sitemap-archive.xml",
+        f"{site}/sitemap_index.xml",
+    ]
     if (repo_root / "news" / "news-sitemap.xml").is_file():
         ping_targets.insert(2, f"{site}/news/news-sitemap.xml")
     report["sitemap_ping"] = ping_sitemaps(ping_targets)

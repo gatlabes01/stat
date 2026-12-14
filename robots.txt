@@ -7,3 +7,4 @@ Sitemap: https://detailz.xyz/sitemap_index.xml
 # ---------------------------
 # END YOAST BLOCK
 Sitemap: https://detailz.xyz/sitemap-priority.xml
+Sitemap: https://detailz.xyz/trending/sitemap-archive.xml
