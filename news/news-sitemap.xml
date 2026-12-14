@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/justin-timberlake-prepares-fans-for-heavy-childhood-talk-in-docuseries/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:41:06+00:00</news:publication_date>
+      <news:title>Justin Timberlake Prepares Fans For 'Heavy' Childhood Talk in Docuseries</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-collapsed-while-walking-off-stage-before/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T18:06:56+00:00</news:publication_date>
       <news:title>Journey Drummer Deen Castronovo’s Family Speaks Out About Tragic Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovo-dead-at-62/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T16:28:55+00:00</news:publication_date>
-      <news:title>Journey Drummer Deen Castronovo Dead at 62</news:title>
     </news:news>
   </url>
   <url>
