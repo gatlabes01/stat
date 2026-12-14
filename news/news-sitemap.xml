@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/james-talarico-says-ice-would-detain-jesus-mary-and-joseph-in-america-today/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:00:36+00:00</news:publication_date>
+      <news:title>James Talarico Says ICE Would Detain Jesus, Mary and Joseph in America Today</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/12-foot-python-crashes-through-glass-enclosure-scaring-caretaker-on-video/</loc>
     <news:news>
       <news:publication>
@@ -131,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T20:24:02+00:00</news:publication_date>
       <news:title>Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/plane-carrying-father-and-son-flips-while-making-emergency-landing-on-florida/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:04:53+00:00</news:publication_date>
-      <news:title>Plane Carrying Father and Son Flips While Making Emergency Landing on Florida Beach</news:title>
     </news:news>
   </url>
   <url>
