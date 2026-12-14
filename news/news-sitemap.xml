@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/the-view-hosts-invite-charles-barkley-onto-show-after-bitter-women-comment/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:40:49+00:00</news:publication_date>
+      <news:title>'The View' Hosts Invite Charles Barkley Onto Show After 'Bitter Women' Comment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ex-nfl-star-brandon-marshall-claims-rover-dog-sitter-severely-neglected-his/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T13:48:31+00:00</news:publication_date>
       <news:title>Taylor Swift Wears Baby Blue Dress For Her 37th Birthday Amid Pregnancy Rumors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rob-michele-reiners-son-jake-says-nick-didnt-fight-with-dad-at-conan-obrien/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:55:49+00:00</news:publication_date>
-      <news:title>Rob &amp; Michele Reiner's Son Jake Says Nick Didn't Fight With Dad at Conan O'Brien Party</news:title>
     </news:news>
   </url>
 </urlset>
