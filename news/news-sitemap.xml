@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/12-foot-python-crashes-through-glass-enclosure-scaring-caretaker-on-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:31:12+00:00</news:publication_date>
+      <news:title>12-Foot Python Crashes Through Glass Enclosure, Scaring Caretaker on Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/book-of-mormon-worker-fell-unconscious-as-paramedics-tried-to-save-him-before/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:55:34+00:00</news:publication_date>
       <news:title>Virginia Giuffre Describes Allegedly Graphic Sex Acts With Former Prince Andrew in Unearthed Tapes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/porn-star-chantal-danielle-dead-at-31-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:04:51+00:00</news:publication_date>
-      <news:title>Porn Star Chantal Danielle Dead at 31: Report</news:title>
     </news:news>
   </url>
 </urlset>
