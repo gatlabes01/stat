@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/vanessa-hudgens-hot-shots-to-slay-her-38th-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:54+00:00</news:publication_date>
+      <news:title>Vanessa Hudgens Hot Shots To Slay Her 38th Birthday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/oksana-baiuls-divorce-final-about-a-year-after-giving-up-custody-of-11-year-old/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:35+00:00</news:publication_date>
+      <news:title>Oksana Baiul's Divorce Final About a Year After Giving Up Custody of 11-Year-Old Kid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/austin-butler-goes-shirtless-on-set-of-miami-vice-85/</loc>
     <news:news>
       <news:publication>
@@ -164,28 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T18:32:07+00:00</news:publication_date>
       <news:title>Ex-NFL Star Brandon Marshall Claims Rover Dog Sitter Severely Neglected His Puppy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/terrence-howard-regrets-blaming-parents-of-teens-accused-in-jacky-liangs-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:19:38+00:00</news:publication_date>
-      <news:title>Terrence Howard Regrets Blaming Parents of Teens Accused in Jacky Liang's Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/vince-mcmahon-sex-trafficking-accuser-to-detail-alleged-abuse-in-new-docuseries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:15:11+00:00</news:publication_date>
-      <news:title>Vince McMahon Sex Trafficking Accuser to Detail Alleged Abuse in New Docuseries</news:title>
     </news:news>
   </url>
   <url>
