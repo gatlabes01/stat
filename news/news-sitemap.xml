@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/knicks-star-josh-harts-wife-shannon-defends-him-after-podcast-controversy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:50:58+00:00</news:publication_date>
+      <news:title>Knicks Star Josh Hart's Wife Shannon Defends Him After Podcast Controversy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/70-year-old-tased-by-cops-choctaw-nation-officials-refer-case-to-fbi/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:47:45+00:00</news:publication_date>
+      <news:title>70-Year-Old Tased By Cops: Choctaw Nation Officials Refer Case to FBI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/milwaukee-mosque-shooters-father-faced-prior-felony-theft-charge/</loc>
     <news:news>
       <news:publication>
@@ -178,17 +200,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/britney-spears-posts-about-manipulation-in-relationship-amid-timberlake-drama/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:35:35+00:00</news:publication_date>
-      <news:title>Britney Spears Posts About Manipulation in Relationship Amid 'Timberlake' Drama</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/jacky-liangs-death-17-year-old-suspect-pleads-not-guilty-to-murder/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:32:55+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' New Questions in Reiner Murder Case One Year Later</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/12-foot-python-crashes-through-glass-enclosure-scaring-caretaker-on-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:31:12+00:00</news:publication_date>
-      <news:title>12-Foot Python Crashes Through Glass Enclosure, Scaring Caretaker on Video</news:title>
     </news:news>
   </url>
 </urlset>
