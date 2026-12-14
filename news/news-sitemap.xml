@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/helicopter-carrying-santa-claus-crashes-in-philippines-injuring-5-on-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:07:55+00:00</news:publication_date>
+      <news:title>Helicopter Carrying Santa Claus Crashes in Philippines, Injuring 5 on Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jonbenet-ramseys-dad-insists-wife-patsy-didnt-write-infamous-ransom-note/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T21:00:59+00:00</news:publication_date>
       <news:title>Travis Kelce Scores Touchdown on Taylor Swift’s Birthday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/camille-grammer-shockingly-defends-ex-kelsey-grammer-over-doomsday-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:24:02+00:00</news:publication_date>
-      <news:title>Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor</news:title>
     </news:news>
   </url>
   <url>
