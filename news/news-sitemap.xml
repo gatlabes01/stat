@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/warren-buffetts-will-revealed-left-behind-money-for-longtime-employees/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:11:40+00:00</news:publication_date>
+      <news:title>Warren Buffett's Will Revealed, Left Behind Money For Longtime Employees</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/timothee-chalamet-fan-account-club-chalamet-shuts-down-creator-has-moved-on/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:10:49+00:00</news:publication_date>
+      <news:title>Timothee Chalamet Fan Account 'Club Chalamet' Shuts Down, Creator has 'Moved On'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/oklahoma-cop-who-tasered-elderly-woman-was-honored-for-heroism-weeks-earlier/</loc>
     <news:news>
       <news:publication>
@@ -65,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T18:32:07+00:00</news:publication_date>
       <news:title>Ex-NFL Star Brandon Marshall Claims Rover Dog Sitter Severely Neglected His Puppy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:30:35+00:00</news:publication_date>
-      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
     </news:news>
   </url>
   <url>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:32:55+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' New Questions in Reiner Murder Case One Year Later</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jonbenet-ramseys-dad-insists-wife-patsy-didnt-write-infamous-ransom-note/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:59:28+00:00</news:publication_date>
-      <news:title>JonBenét Ramsey's Dad Insists Wife Patsy Didn't Write Infamous Ransom Note</news:title>
     </news:news>
   </url>
   <url>
