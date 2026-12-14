@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/taylor-swift-wears-baby-blue-dress-for-her-37th-birthday-amid-pregnancy-rumors/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:48:31+00:00</news:publication_date>
+      <news:title>Taylor Swift Wears Baby Blue Dress For Her 37th Birthday Amid Pregnancy Rumors</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/guess-the-singer-this-cute-kid-turned-into/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T18:06:56+00:00</news:publication_date>
       <news:title>Journey Drummer Deen Castronovo’s Family Speaks Out About Tragic Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/russell-brands-wife-laura-slams-claims-shes-his-mouthpiece-from-prison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:57:17+00:00</news:publication_date>
-      <news:title>Russell Brand's Wife Laura Slams Claims She's His 'Mouthpiece' From Prison</news:title>
     </news:news>
   </url>
   <url>
