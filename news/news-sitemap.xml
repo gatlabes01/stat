@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ex-nfl-star-brandon-marshall-claims-rover-dog-sitter-severely-neglected-his/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:32:07+00:00</news:publication_date>
+      <news:title>Ex-NFL Star Brandon Marshall Claims Rover Dog Sitter Severely Neglected His Puppy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:30:35+00:00</news:publication_date>
+      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/terrence-howard-regrets-blaming-parents-of-teens-accused-in-jacky-liangs-death/</loc>
     <news:news>
       <news:publication>
@@ -156,17 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/james-talarico-says-ice-would-detain-jesus-mary-and-joseph-in-america-today/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:00:36+00:00</news:publication_date>
-      <news:title>James Talarico Says ICE Would Detain Jesus, Mary and Joseph in America Today</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/12-foot-python-crashes-through-glass-enclosure-scaring-caretaker-on-video/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:31:12+00:00</news:publication_date>
       <news:title>12-Foot Python Crashes Through Glass Enclosure, Scaring Caretaker on Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/book-of-mormon-worker-fell-unconscious-as-paramedics-tried-to-save-him-before/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:25:55+00:00</news:publication_date>
-      <news:title>'Book of Mormon' Worker Fell Unconscious as Paramedics Tried to Save Him Before Death</news:title>
     </news:news>
   </url>
   <url>
