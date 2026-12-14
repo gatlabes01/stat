@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/azealia-banks-unapologetic-over-jacky-liang-rant-despite-nyc-concert/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:07:51+00:00</news:publication_date>
+      <news:title>Azealia Banks Unapologetic Over Jacky Liang Rant Despite NYC Concert Cancellation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/70-year-old-womans-lawyer-slams-oklahoma-police-over-horrendous-traffic-stop/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T22:17:07+00:00</news:publication_date>
       <news:title>Journey Drummer Deen Castronovo Seen in Final Performance Moments Before Collapse, Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/travis-kelce-scores-touchdown-on-taylor-swifts-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:00:59+00:00</news:publication_date>
-      <news:title>Travis Kelce Scores Touchdown on Taylor Swift’s Birthday</news:title>
     </news:news>
   </url>
 </urlset>
