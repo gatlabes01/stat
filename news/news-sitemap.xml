@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kanye-west-building-golf-ball-shaped-dome-at-beverly-hills-house/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:25:19+00:00</news:publication_date>
+      <news:title>Kanye West Building Golf Ball-Shaped Dome at Beverly Hills House</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/helicopter-carrying-santa-claus-crashes-in-philippines-injuring-5-on-video/</loc>
     <news:news>
       <news:publication>
