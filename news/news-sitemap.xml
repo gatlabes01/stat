@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jonbenet-ramseys-dad-insists-wife-patsy-didnt-write-infamous-ransom-note/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:59:28+00:00</news:publication_date>
+      <news:title>JonBenét Ramsey's Dad Insists Wife Patsy Didn't Write Infamous Ransom Note</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/justin-timberlake-prepares-fans-for-heavy-childhood-talk-in-docuseries/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T16:17:30+00:00</news:publication_date>
       <news:title>Shane Gillis Reveals New Girlfriend, Fires Back at Ex’s Cleaning Claims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/virginia-giuffre-describes-allegedly-graphic-sex-acts-with-former-prince-andrew/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:55:34+00:00</news:publication_date>
-      <news:title>Virginia Giuffre Describes Allegedly Graphic Sex Acts With Former Prince Andrew in Unearthed Tapes</news:title>
     </news:news>
   </url>
 </urlset>
