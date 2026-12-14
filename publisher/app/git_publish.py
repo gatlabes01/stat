@@ -46,7 +46,7 @@ def publish_to_github(
         raise RuntimeError(f"News export {news_dir} is not under repo root {root}") from exc
 
     rel_paths = [str(rel_site)]
-    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml"):
+    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml", "index.html"):
         p = root / extra
         if p.is_file():
             try:

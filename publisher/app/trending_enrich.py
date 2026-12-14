@@ -129,8 +129,8 @@ def _fallback_paragraphs(item: TrendItem) -> list[str]:
             label = n.source or "Another outlet"
             paras.append(f"{label}: “{_strip_google_jargon(n.title).rstrip('.')}.”")
         paras.append(
-            f"Taken together, the reporting on {name} is the headlines above — "
-            "same facts, named sources, no extra claims."
+            f"Those are the named reports on {name}, led by "
+            f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
         )
     else:
         paras.append(
@@ -144,17 +144,26 @@ def _fallback_paragraphs(item: TrendItem) -> list[str]:
     return enforce_keyword_density(paras, item.keyword)
 
 
-def _faq_fallback(keyword: str, _traffic: str = "") -> list[dict[str, str]]:
+def _faq_fallback(keyword: str, news=None) -> list[dict[str, str]]:
+    """Answers quote the stored headlines so pages are not copies of each other."""
     name = _keyword_label(keyword)
+    titles: list[str] = []
+    if isinstance(news, list):
+        for item in news[:4]:
+            if isinstance(item, dict):
+                title = (item.get("title") or "").strip()
+                source = (item.get("source") or "").strip()
+            else:
+                title = (getattr(item, "title", "") or "").strip()
+                source = (getattr(item, "source", "") or "").strip()
+            title = _strip_google_jargon(title).strip()
+            if title:
+                titles.append(f"{source}: {title}" if source else title)
+    lead = titles[0] if titles else f"No outlet has filed a clear headline for {name} yet."
+    rest = " ".join(titles[1:]) if len(titles) > 1 else lead
     return [
-        {
-            "q": f"What is the latest on {name}?",
-            "a": f"The lead paragraphs quote the outlet headlines that mention {name}.",
-        },
-        {
-            "q": f"Where can I read more about {name}?",
-            "a": "Use the source links at the bottom of this page for the original reports.",
-        },
+        {"q": f"What is the latest on {name}?", "a": lead[:500]},
+        {"q": f"What else is being reported about {name}?", "a": rest[:500]},
     ]
 
 
@@ -225,16 +234,16 @@ def compose_article_html(item: TrendItem, image_url: str | None) -> tuple[str, l
         try:
             data = _call_llm(item)
             paragraphs = data.get("paragraphs") or _fallback_paragraphs(item)
-            faq = data.get("faq") or _faq_fallback(item.keyword)
+            faq = data.get("faq") or _faq_fallback(item.keyword, item.news)
             kw_list = data.get("keywords") or []
         except Exception as exc:
             logger.warning("LLM trending enrich failed: %s", exc)
             paragraphs = _fallback_paragraphs(item)
-            faq = _faq_fallback(item.keyword)
+            faq = _faq_fallback(item.keyword, item.news)
             kw_list = []
     else:
         paragraphs = _fallback_paragraphs(item)
-        faq = _faq_fallback(item.keyword)
+        faq = _faq_fallback(item.keyword, item.news)
         kw_list = []
 
     paragraphs = enforce_keyword_density(paragraphs, item.keyword)

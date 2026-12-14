@@ -12,7 +12,6 @@ function notFound() {
 <meta charset="utf-8">
 <title>Page not found | Detailz</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="${HOST}/">
 </head>
 <body>
 <h1>Page not found</h1>

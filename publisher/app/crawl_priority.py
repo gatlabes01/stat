@@ -2,14 +2,15 @@
 
 from __future__ import annotations
 
+import html
 import os
-from datetime import datetime, timedelta, timezone
+import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 from app.config import SETTINGS
 from app.format_dates import parse_utc
 from app.seo_ping import (
-    merge_indexnow_urls,
     parse_sitemap_locs,
     ping_sitemaps,
     submit_indexnow,
@@ -182,34 +183,79 @@ def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
         _ensure_sitemap_loc(repo_root, f"{site}/trending/sitemap-archive.xml", lastmod)
 
 
-def collect_indexable_urls(repo_root: Path) -> list[str]:
-    """Every live post URL: priority list first, then the full archive."""
-    groups: list[list[str]] = []
-    for rel in (
-        "sitemap-priority.xml",
-        "news/sitemap.xml",
-        "news/news-sitemap.xml",
-        "gta6/sitemap.xml",
-        "trending/sitemap.xml",
-        "trending/sitemap-archive.xml",
-    ):
+def refresh_homepage_latest(repo_root: Path) -> None:
+    """Put fresh post links on the indexed homepage so Google has a referring page."""
+    site = _public_site()
+    index = repo_root / "index.html"
+    if not site or not index.is_file():
+        return
+    text = index.read_text(encoding="utf-8")
+    if 'href="/news/"' not in text:
+        text = text.replace(
+            '<a href="/trending/">Trending</a></li>',
+            '<a href="/trending/">Trending</a></li><li class="menu-item"><a href="/news/">News</a></li>',
+        )
+    links: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    hubs = {site, f"{site}/news", f"{site}/trending", f"{site}/gta6"}
+
+    def add(loc: str) -> bool:
+        clean = loc.split("?", 1)[0].rstrip("/")
+        if clean in seen or clean in hubs:
+            return False
+        seen.add(clean)
+        label = clean.rsplit("/", 1)[-1].replace("-", " ").strip()
+        if not label:
+            return False
+        links.append((clean + "/", label[:90]))
+        return True
+
+    for rel, limit in (("news/sitemap.xml", 12), ("trending/sitemap.xml", 12)):
         path = repo_root / rel
-        if path.is_file():
-            groups.append(parse_sitemap_locs(path))
-    return merge_indexnow_urls(*groups)
+        if not path.is_file():
+            continue
+        kept = 0
+        for loc in parse_sitemap_locs(path):
+            if not loc.startswith(site + "/"):
+                continue
+            if add(loc):
+                kept += 1
+            if kept >= limit:
+                break
+    if links:
+        items = "\n".join(
+            f'<li><a href="{html.escape(url, quote=True)}">{html.escape(label)}</a></li>'
+            for url, label in links
+        )
+        block = (
+            "<!-- detailz-latest:start -->\n"
+            '<section class="detailz-latest" aria-label="Latest on Detailz">\n'
+            "<h2>Latest on Detailz</h2>\n"
+            f"<ul>\n{items}\n</ul>\n"
+            '<p><a href="/news/">All news</a> · <a href="/trending/">All trending</a></p>\n'
+            "</section>\n"
+            "<!-- detailz-latest:end -->"
+        )
+        start, end = "<!-- detailz-latest:start -->", "<!-- detailz-latest:end -->"
+        if start in text and end in text:
+            text = re.sub(re.escape(start) + r".*?" + re.escape(end), block, text, count=1, flags=re.S)
+        else:
+            needle = '<div id="primary" class="vce-main-content">'
+            if needle in text:
+                text = text.replace(needle, needle + "\n" + block, 1)
+    index.write_text(text, encoding="utf-8")
 
 
 def run_index_surge(repo_root: Path) -> dict:
-    """IndexNow + sitemap ping for every published post, priority URLs first."""
+    """IndexNow the priority list only. The archive stays in the sitemap index for Google."""
     refresh_root_priority_sitemap(repo_root)
-    urls = collect_indexable_urls(repo_root)
+    refresh_homepage_latest(repo_root)
+    priority_path = repo_root / "sitemap-priority.xml"
+    urls = parse_sitemap_locs(priority_path)
     site = SETTINGS.site_url.rstrip("/")
     report: dict = {"url_count": len(urls), "indexnow": {"skipped": True}, "sitemap_ping": {}}
     if SETTINGS.indexnow_key and urls:
-        batches = []
-        for start in range(0, len(urls), 2000):
-            batches.append(submit_indexnow(site, SETTINGS.indexnow_key, urls[start : start + 2000]))
-        report["indexnow"] = {"batches": len(batches), "results": batches}
+        report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, urls)
     ping_targets = [
         f"{site}/sitemap-priority.xml",
         f"{site}/news/sitemap.xml",

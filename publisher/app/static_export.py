@@ -23,6 +23,7 @@ from app.faq_util import faq_to_schema, news_faq_fallback, parse_faq_json
 from app.htmltext import decode_html_text
 from app.crawl_priority import (
     ensure_sitemap_index_priority,
+    refresh_homepage_latest,
     refresh_root_priority_sitemap,
     update_root_robots,
 )
@@ -411,6 +412,7 @@ def export_static_site(export_dir: Path | None = None) -> dict:
     refresh_root_priority_sitemap(repo_root)
     update_root_robots(repo_root)
     ensure_sitemap_index_priority(repo_root, lastmod_day)
+    refresh_homepage_latest(repo_root)
     (news_out / "publish-meta.json").write_text(
         json.dumps(
             {

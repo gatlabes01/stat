@@ -35,7 +35,7 @@ def publish_trending_to_github(
         raise RuntimeError(f"No git repo at {root}")
 
     rel_paths = [str(trend_dir.relative_to(root))]
-    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml"):
+    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml", "index.html"):
         p = root / extra
         if p.is_file():
             rel_paths.append(str(p.relative_to(root)))
@@ -116,6 +116,9 @@ def publish_trending_to_github(
         urls = merge_indexnow_urls([[_abs_url("/")], fresh, from_sitemap])
         if urls:
             indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
+            if fresh:
+                time.sleep(max(0.0, float(SETTINGS.instant_index_deploy_wait_seconds)))
+                indexnow["retry"] = submit_indexnow(host, SETTINGS.indexnow_key, fresh)
 
     surge = run_index_surge(root)
 

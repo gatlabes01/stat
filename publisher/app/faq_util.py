@@ -57,8 +57,7 @@ def news_faq_fallback(headline: str) -> list[dict]:
     return [
         {
             "q": f"What is the latest on {h[:80]}?",
-            "a": "This Detailz page summarizes publicly reported facts from named sources. "
-            "Read the full write-up above for context and why it matters.",
+            "a": f"{h} This page stays on that report and the named sources linked in the story.",
         },
         {
             "q": "Where do these facts come from?",
