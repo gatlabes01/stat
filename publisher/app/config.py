@@ -75,7 +75,7 @@ def load_settings() -> Settings:
         repo_root=os.environ.get("REPO_ROOT", os.getcwd()),
         google_site_verification=os.environ.get("GOOGLE_SITE_VERIFICATION") or None,
         deploy_target=os.environ.get("DEPLOY_TARGET", "github").lower(),
-        cloudflare_pages_project=os.environ.get("CLOUDFLARE_PAGES_PROJECT", "detailz"),
+        cloudflare_pages_project=os.environ.get("CLOUDFLARE_PAGES_PROJECT", "stat"),
         cloudflare_account_id=os.environ.get("CLOUDFLARE_ACCOUNT_ID") or None,
     )
 

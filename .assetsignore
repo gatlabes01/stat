@@ -1,0 +1,14 @@
+# Stay under the Cloudflare Pages 20,000 file limit.
+# These paths are not requested by the live pages.
+publisher/
+workers/
+.github/
+wp-includes/blocks/
+wp-includes/images/
+wp-includes/css/
+wp-includes/fonts/
+*.py
+*.ps1
+*.db
+*.md
+_count_unused.py
