@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/new-video-shows-jacky-liang-in-subway-car-with-murder-suspects-before-fatal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:06:56+00:00</news:publication_date>
+      <news:title>New Video Shows Jacky Liang In Subway Car With Murder Suspects Before Fatal Beating</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/knicks-star-josh-harts-wife-shannon-defends-him-after-podcast-controversy/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T17:51:04+00:00</news:publication_date>
       <news:title>70-Year-Old Woman's Lawyer Slams Oklahoma Police Over 'Horrendous' Traffic Stop Body Cam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/liangelo-ball-reunites-with-ex-rashida-nicole-for-daughters-first-birthday-amid/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:45:09+00:00</news:publication_date>
-      <news:title>LiAngelo Ball Reunites With Ex Rashida Nicole For Daughter’s First Birthday Amid Divorce</news:title>
     </news:news>
   </url>
   <url>
