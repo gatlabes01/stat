@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/elon-musk-brings-shivon-zilis-to-trumps-g20-dinner-after-ashley-st-clair-drama/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:12:42+00:00</news:publication_date>
+      <news:title>Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/mexican-influencer-shot-and-killed-during-facebook-live-stream/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T01:40:03+00:00</news:publication_date>
       <news:title>Bill Cosby Ordered to Appear for Deposition</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jpmorgan-banker-suing-exec-once-made-similar-accusations-of-male-boss/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:37:01+00:00</news:publication_date>
-      <news:title>JPMorgan Banker Suing Exec Once Made Similar Accusations of Male Boss</news:title>
     </news:news>
   </url>
   <url>
