@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/las-vegas-strip-club-to-roll-out-ai-robots-for-tech-week/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:52+00:00</news:publication_date>
+      <news:title>Las Vegas Strip Club to Roll Out A.I. Robots For Tech Week</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/shay-mitchell-vs-carmen-electra-who-wore-it-better/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
       <news:title>'Love Island USA' Stars Zach and Kayda Get in Heated Street Argument, On Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jacky-liang-death-medical-examiners-report-details-horrific-injuries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:37:48+00:00</news:publication_date>
-      <news:title>Jacky Liang Death: Medical Examiner's Report Details Horrific Injuries</news:title>
     </news:news>
   </url>
   <url>
