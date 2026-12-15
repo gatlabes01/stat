@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/50-cent-trolls-floyd-mayweather-over-alleged-15-million-debt/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:31:41+00:00</news:publication_date>
+      <news:title>50 Cent Trolls Floyd Mayweather Over Alleged $15 Million Debt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kourtney-kardashians-lemme-being-acquired-in-billion-dollar-deal/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T00:30:22+00:00</news:publication_date>
       <news:title>Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kanye-west-and-bianca-censori-to-renew-vows-in-backyard-dome-this-weekend/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:30:06+00:00</news:publication_date>
-      <news:title>Kanye West and Bianca Censori to Renew Vows in Backyard Dome This Weekend</news:title>
     </news:news>
   </url>
   <url>
