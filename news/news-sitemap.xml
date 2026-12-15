@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kevin-hart-says-druskis-netflix-megachurch-parody-is-all-in-good-fun/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T00:30:22+00:00</news:publication_date>
+      <news:title>Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/kanye-west-and-bianca-censori-to-renew-vows-in-backyard-dome-this-weekend/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T00:30:06+00:00</news:publication_date>
+      <news:title>Kanye West and Bianca Censori to Renew Vows in Backyard Dome This Weekend</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/former-onlyfans-model-adva-lavie-sentenced-to-4-years-in-prison/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T00:23:40+00:00</news:publication_date>
+      <news:title>Former OnlyFans Model Adva Lavie Sentenced to 4 Years in Prison</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/floyd-mayweather-creditors-seeking-to-force-boxing-legend-into-bankruptcy/</loc>
     <news:news>
       <news:publication>
@@ -145,17 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/knicks-star-josh-harts-wife-shannon-defends-him-after-podcast-controversy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:50:58+00:00</news:publication_date>
-      <news:title>Knicks Star Josh Hart's Wife Shannon Defends Him After Podcast Controversy</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/70-year-old-tased-by-cops-choctaw-nation-officials-refer-case-to-fbi/</loc>
     <news:news>
       <news:publication>
@@ -167,17 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/rod-wave-avoids-jail-time-over-alleged-battery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:30:08+00:00</news:publication_date>
-      <news:title>Rod Wave Avoids Jail Time Over Alleged Battery</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/warren-buffetts-will-revealed-left-behind-money-for-longtime-employees/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T20:11:40+00:00</news:publication_date>
       <news:title>Warren Buffett's Will Revealed, Left Behind Money For Longtime Employees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/brandi-glanville-reveals-mystery-bump-on-her-belly/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:14:16+00:00</news:publication_date>
-      <news:title>Brandi Glanville Reveals Mystery Bump on Her Belly</news:title>
     </news:news>
   </url>
   <url>
