@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/the-killers-dave-keuning-shares-video-of-thieves-who-terrorized-his-family/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:15:08+00:00</news:publication_date>
+      <news:title>The Killers' Dave Keuning Shares Video of Thieves Who Terrorized His Family</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/journey-drummer-deen-castronovos-sister-said-he-was-doing-well-before-death/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T22:00:54+00:00</news:publication_date>
       <news:title>Vanessa Hudgens Hot Shots To Slay Her 38th Birthday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/austin-butler-goes-shirtless-on-set-of-miami-vice-85/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:45:36+00:00</news:publication_date>
-      <news:title>Austin Butler Goes Shirtless On Set of 'Miami Vice '85'</news:title>
     </news:news>
   </url>
   <url>
