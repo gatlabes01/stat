@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/florida-daycare-shut-down-after-pet-raccoon-fatally-mauls-baby-girl/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:13:03+00:00</news:publication_date>
+      <news:title>Florida Daycare Shut Down After Pet Raccoon Fatally Mauls Baby Girl</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/jason-momoa-hopes-to-never-have-to-transform-his-body-for-a-role-again/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:05:16+00:00</news:publication_date>
+      <news:title>Jason Momoa Hopes to Never Have to Transform His Body for a Role Again</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/avengers-doomsday-star-simu-liu-gives-condolences-to-jacky-liangs-family/</loc>
     <news:news>
       <news:publication>
@@ -145,17 +167,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/guess-the-rapper-in-leather/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:43+00:00</news:publication_date>
-      <news:title>Guess The Rapper In Leather</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/britney-spears-finds-justin-timberlake-documentary-coverage-painful/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T16:35:07+00:00</news:publication_date>
       <news:title>4-Month-Old Baby Mauled to Death by Pet Raccoon at Florida Daycare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-says-britney-spears-abortion-was-mutual-decision/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:56:02+00:00</news:publication_date>
-      <news:title>Justin Timberlake Says Britney Spears' Abortion Was Mutual Decision</news:title>
     </news:news>
   </url>
   <url>
