@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sam-asghari-tells-justin-timberlake-to-man-up-and-apologize-to-britney-spears/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:18+00:00</news:publication_date>
+      <news:title>Sam Asghari Tells Justin Timberlake to Man Up and Apologize to Britney Spears</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/4-month-old-mauled-by-raccoon-woman-arrested-for-manslaughter-cries-in-court/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T16:56:28+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' Was Jacky Liang's Killing a Preventable Tragedy?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/4-month-old-baby-mauled-to-death-by-pet-raccoon-at-florida-daycare/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:35:07+00:00</news:publication_date>
-      <news:title>4-Month-Old Baby Mauled to Death by Pet Raccoon at Florida Daycare</news:title>
     </news:news>
   </url>
 </urlset>
