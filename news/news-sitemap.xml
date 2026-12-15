@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/avengers-doomsday-star-simu-liu-gives-condolences-to-jacky-liangs-family/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:04:57+00:00</news:publication_date>
+      <news:title>'Avengers: Doomsday' Star Simu Liu Gives Condolences to Jacky Liang's Family</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/celeb-snow-bunnies-take-over-the-french-alps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:12+00:00</news:publication_date>
+      <news:title>Celeb Snow Bunnies Take Over the French Alps</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sam-altman-says-government-should-have-a-say-in-what-ai-is-released-to-public/</loc>
     <news:news>
       <news:publication>
@@ -153,28 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:53:32+00:00</news:publication_date>
       <news:title>Christa Pike's Lawyer Claims She's a Victim of 'Medical Gaslighting'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/woman-and-child-almost-run-over-by-train-in-shocking-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:40:27+00:00</news:publication_date>
-      <news:title>Woman and Child Almost Run Over By Train in Shocking Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/inside-16-pregnant-star-whitney-purvis-new-life-behind-bars/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:30:36+00:00</news:publication_date>
-      <news:title>Inside '16 &amp; Pregnant' Star Whitney Purvis' New Life Behind Bars</news:title>
     </news:news>
   </url>
   <url>
