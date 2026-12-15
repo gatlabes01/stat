@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jc-chasez-wows-fans-with-surprise-voice-performance-amid-nsync-drama/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:53:39+00:00</news:publication_date>
+      <news:title>JC Chasez Wows Fans With Surprise 'Voice' Performance Amid *NSYNC Drama</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jelly-rolls-daughter-reveals-rare-diagnosis-after-nearly-15-hospital-visits/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
       <news:title>'Love Island USA' Stars Zach and Kayda Get in Heated Street Argument, On Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jacky-liang-blamed-for-escalating-subway-clash-by-15-year-old-suspects-lawyer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:55:30+00:00</news:publication_date>
-      <news:title>Jacky Liang Blamed for Escalating Subway Clash by 15-Year-Old Suspect's Lawyer</news:title>
     </news:news>
   </url>
   <url>
