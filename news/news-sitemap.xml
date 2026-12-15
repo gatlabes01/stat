@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/4-month-old-mauled-by-raccoon-woman-arrested-for-manslaughter-cries-in-court/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:43:08+00:00</news:publication_date>
+      <news:title>4-Month-Old Mauled By Raccoon: Woman Arrested For Manslaughter Cries in Court</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/king-bach-brings-a-violent-night-to-la/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:38:59+00:00</news:publication_date>
+      <news:title>King Bach Brings a 'Violent Night' to L.A.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/florida-daycare-shut-down-after-pet-raccoon-fatally-mauls-baby-girl/</loc>
     <news:news>
       <news:publication>
@@ -156,17 +178,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/70-year-old-tased-by-oklahoma-cop-county-sheriff-says-he-wont-hire-officers-who/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:20:29+00:00</news:publication_date>
-      <news:title>70-Year-Old Tased By Oklahoma Cop: County Sheriff Says He Won't Hire Officers Who Resigned</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/britney-spears-finds-justin-timberlake-documentary-coverage-painful/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T16:35:07+00:00</news:publication_date>
       <news:title>4-Month-Old Baby Mauled to Death by Pet Raccoon at Florida Daycare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/georgia-couple-goes-viral-over-gofundme-for-disney-world-vacation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:30:07+00:00</news:publication_date>
-      <news:title>Georgia Couple Goes Viral Over GoFundMe For Disney World Vacation</news:title>
     </news:news>
   </url>
 </urlset>
