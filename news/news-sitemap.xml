@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/below-deck-med-star-nathan-gallagher-still-wanted-by-australian-police/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:30:48+00:00</news:publication_date>
+      <news:title>'Below Deck Med' Star Nathan Gallagher Still Wanted by Australian Police</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/70-year-old-tased-by-oklahoma-cop-county-sheriff-says-he-wont-hire-officers-who/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T16:53:55+00:00</news:publication_date>
       <news:title>Billy Joel Performs in Florida, First Concert in Nearly Two Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/read-letters-from-brian-thompsons-loved-ones-ahead-of-luigi-mangione-sentencing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:41:37+00:00</news:publication_date>
-      <news:title>Read Letters From Brian Thompson's Loved Ones Ahead of Luigi Mangione Sentencing</news:title>
     </news:news>
   </url>
   <url>
