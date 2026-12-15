@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/guess-the-rapper-in-leather/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:43+00:00</news:publication_date>
+      <news:title>Guess The Rapper In Leather</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/britney-spears-finds-justin-timberlake-documentary-coverage-painful/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:43+00:00</news:publication_date>
+      <news:title>Britney Spears Finds Justin Timberlake Documentary Coverage Painful</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/christa-pike-argues-for-independent-test-of-execution-drugs-watch-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:53:32+00:00</news:publication_date>
+      <news:title>Christa Pike Argues For Independent Test of Execution Drugs, Watch Live</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/woman-and-child-almost-run-over-by-train-in-shocking-video/</loc>
     <news:news>
       <news:publication>
@@ -123,17 +156,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/conan-obrien-scraps-christmas-party-one-year-after-rob-and-michele-reiner-deaths/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:35:13+00:00</news:publication_date>
-      <news:title>Conan O'Brien Scraps Christmas Party, One Year After Rob and Michele Reiner Deaths</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/4-month-old-baby-mauled-to-death-by-pet-raccoon-at-florida-daycare/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T15:30:55+00:00</news:publication_date>
       <news:title>Alanis Morissette's Ex-Tour Manager Claims Singer Made Her Take Fall for Drugs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/john-gottis-grandson-caught-with-vape-in-new-jersey-prison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:28:38+00:00</news:publication_date>
-      <news:title>John Gotti's Grandson Caught with Vape in New Jersey Prison</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/elon-musk-brings-shivon-zilis-to-trumps-g20-dinner-after-ashley-st-clair-drama/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:12:42+00:00</news:publication_date>
-      <news:title>Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama</news:title>
     </news:news>
   </url>
   <url>
