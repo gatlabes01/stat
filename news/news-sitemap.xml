@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/axl-rose-curses-at-a-fan-as-things-get-physical-during-photo-op-in-australia/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:02:51+00:00</news:publication_date>
+      <news:title>Axl Rose Curses At a Fan As Things Get Physical During Photo Op in Australia: Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/50-cent-trolls-floyd-mayweather-over-alleged-15-million-debt/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T01:00:40+00:00</news:publication_date>
       <news:title>World's Smallest Penis Owner Undergoing Another Round of Injections</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kevin-hart-says-druskis-netflix-megachurch-parody-is-all-in-good-fun/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:30:22+00:00</news:publication_date>
-      <news:title>Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun</news:title>
     </news:news>
   </url>
   <url>
