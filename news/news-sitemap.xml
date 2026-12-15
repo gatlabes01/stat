@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jelly-rolls-daughter-reveals-rare-diagnosis-after-nearly-15-hospital-visits/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:45:19+00:00</news:publication_date>
+      <news:title>Jelly Roll's Daughter Reveals Rare Diagnosis After Nearly 15 Hospital Visits</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/the-killers-dave-keuning-shares-video-of-thieves-who-terrorized-his-family/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:12:57+00:00</news:publication_date>
       <news:title>'Avengers: Doomsday' Cast Had a Blast on Kai Cenat's Stream, Despite Backlash</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/eagles-team-doctor-on-leave-amid-jalen-hurts-blood-clot-investigation-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:12:31+00:00</news:publication_date>
-      <news:title>Eagles Team Doctor On Leave Amid Jalen Hurts Blood Clot Investigation, Report</news:title>
     </news:news>
   </url>
   <url>
