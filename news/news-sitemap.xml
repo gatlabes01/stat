@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/alanis-morissettes-ex-tour-manager-claims-singer-made-her-take-fall-for-drugs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:30:55+00:00</news:publication_date>
+      <news:title>Alanis Morissette's Ex-Tour Manager Claims Singer Made Her Take Fall for Drugs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/john-gottis-grandson-caught-with-vape-in-new-jersey-prison/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:28:38+00:00</news:publication_date>
+      <news:title>John Gotti's Grandson Caught with Vape in New Jersey Prison</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/elon-musk-brings-shivon-zilis-to-trumps-g20-dinner-after-ashley-st-clair-drama/</loc>
     <news:news>
       <news:publication>
@@ -153,28 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T01:40:03+00:00</news:publication_date>
       <news:title>Bill Cosby Ordered to Appear for Deposition</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rep-brandon-gill-calls-james-talarico-insane-over-jesus-parents-border/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:36:05+00:00</news:publication_date>
-      <news:title>Rep. Brandon Gill Calls James Talarico Insane Over Jesus' Parents Border Detention Claim</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jd-vance-jokes-kitchen-staff-fled-holiday-party-over-stephen-miller/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:21:10+00:00</news:publication_date>
-      <news:title>JD Vance Jokes Kitchen Staff Fled Holiday Party Over Stephen Miller</news:title>
     </news:news>
   </url>
   <url>
