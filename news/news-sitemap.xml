@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/woman-and-child-almost-run-over-by-train-in-shocking-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:40:27+00:00</news:publication_date>
+      <news:title>Woman and Child Almost Run Over By Train in Shocking Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/inside-16-pregnant-star-whitney-purvis-new-life-behind-bars/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T14:30:07+00:00</news:publication_date>
       <news:title>Georgia Couple Goes Viral Over GoFundMe For Disney World Vacation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kanye-west-fawns-over-bianca-censoris-giant-robot-doing-gymnastics-at-new-york/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:10:27+00:00</news:publication_date>
-      <news:title>Kanye West Fawns Over Bianca Censori's Giant Robot Doing Gymnastics at New York Art Show</news:title>
     </news:news>
   </url>
 </urlset>
