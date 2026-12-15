@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/alex-pretti-shooting-federal-agent-charged-with-murder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:11:38+00:00</news:publication_date>
+      <news:title>Alex Pretti Shooting: Federal Agent Charged With Murder</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/georgia-couple-deletes-disney-world-gofundme-after-backlash-over-vacation/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:09:16+00:00</news:publication_date>
+      <news:title>Georgia Couple Deletes Disney World GoFundMe After Backlash Over Vacation Fundraiser</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/aaron-carters-ex-moves-to-keep-evidence-of-alleged-drug-use-abuse-allegations/</loc>
     <news:news>
       <news:publication>
@@ -101,17 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:30:15+00:00</news:publication_date>
-      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/oprah-says-she-doesnt-like-her-bunions/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T15:56:02+00:00</news:publication_date>
       <news:title>Justin Timberlake Says Britney Spears' Abortion Was Mutual Decision</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/70-year-old-tased-by-cops-fbi-launches-investigation-into-oklahoma-traffic-stop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:48:50+00:00</news:publication_date>
-      <news:title>70-Year-Old Tased By Cops: FBI Launches Investigation Into Oklahoma Traffic Stop</news:title>
     </news:news>
   </url>
   <url>
