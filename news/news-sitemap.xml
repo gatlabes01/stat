@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/read-letters-from-brian-thompsons-loved-ones-ahead-of-luigi-mangione-sentencing/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:41:37+00:00</news:publication_date>
+      <news:title>Read Letters From Brian Thompson's Loved Ones Ahead of Luigi Mangione Sentencing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/conan-obrien-scraps-christmas-party-one-year-after-rob-and-michele-reiner-deaths/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T04:53:39+00:00</news:publication_date>
       <news:title>JC Chasez Wows Fans With Surprise 'Voice' Performance Amid *NSYNC Drama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovos-sister-said-he-was-doing-well-before-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:48:29+00:00</news:publication_date>
-      <news:title>Journey Drummer Deen Castronovo's Sister Said He Was Doing Well Before Death</news:title>
     </news:news>
   </url>
   <url>
