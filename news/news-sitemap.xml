@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/bunnie-xo-packs-on-pda-with-dylan-wolf-at-malibu-ranch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:41:40+00:00</news:publication_date>
+      <news:title>Bunnie XO Packs On PDA With Dylan Wolf at Malibu Ranch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/christina-applegate-keeps-delaying-painful-nerve-test/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T08:45:21+00:00</news:publication_date>
       <news:title>Shay Mitchell vs. Carmen Electra Who Wore It Better?!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/a-list-models-with-shredded-bods-guess-who/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:01:27+00:00</news:publication_date>
-      <news:title>A-List Models With Shredded Bods -- Guess Who!</news:title>
     </news:news>
   </url>
 </urlset>
