@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kanye-west-fawns-over-bianca-censoris-giant-robot-doing-gymnastics-at-new-york/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:10:27+00:00</news:publication_date>
+      <news:title>Kanye West Fawns Over Bianca Censori's Giant Robot Doing Gymnastics at New York Art Show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/axl-rose-curses-at-a-fan-as-things-get-physical-during-photo-op-in-australia/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
       <news:title>'Love Island USA' Stars Zach and Kayda Get in Heated Street Argument, On Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/vanessa-hudgens-hot-shots-to-slay-her-38th-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:00:54+00:00</news:publication_date>
-      <news:title>Vanessa Hudgens Hot Shots To Slay Her 38th Birthday</news:title>
     </news:news>
   </url>
   <url>
