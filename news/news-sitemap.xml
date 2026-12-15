@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-was-jacky-liangs-killing-a-preventable-tragedy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:56:28+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' Was Jacky Liang's Killing a Preventable Tragedy?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/billy-joel-performs-in-florida-first-concert-in-nearly-two-years/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:53:55+00:00</news:publication_date>
+      <news:title>Billy Joel Performs in Florida, First Concert in Nearly Two Years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/read-letters-from-brian-thompsons-loved-ones-ahead-of-luigi-mangione-sentencing/</loc>
     <news:news>
       <news:publication>
@@ -197,28 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T04:53:39+00:00</news:publication_date>
       <news:title>JC Chasez Wows Fans With Surprise 'Voice' Performance Amid *NSYNC Drama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/floyd-mayweather-creditors-seeking-to-force-boxing-legend-into-bankruptcy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:13:10+00:00</news:publication_date>
-      <news:title>Floyd Mayweather Creditors Seeking to Force Boxing Legend Into Bankruptcy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/love-island-usa-stars-zach-and-kayda-get-in-heated-street-argument-on-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
-      <news:title>'Love Island USA' Stars Zach and Kayda Get in Heated Street Argument, On Video</news:title>
     </news:news>
   </url>
 </urlset>
