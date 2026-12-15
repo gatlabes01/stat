@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/love-island-usa-stars-kayda-bosse-and-zach-georgiou-split-before-blowup-fight/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:15:15+00:00</news:publication_date>
+      <news:title>'Love Island USA' Stars Kayda Bosse and Zach Georgiou Split Before Blowup Fight</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/alex-pretti-shooting-federal-agent-charged-with-murder/</loc>
     <news:news>
       <news:publication>
@@ -131,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:27:29+00:00</news:publication_date>
       <news:title>Oprah Says She Doesn't Like Her Bunions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/good-good-golf-fights-1-million-defamation-lawsuit-over-controversial-ad/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:15:21+00:00</news:publication_date>
-      <news:title>Good Good Golf Fights $1 Million Defamation Lawsuit Over Controversial Ad</news:title>
     </news:news>
   </url>
   <url>
