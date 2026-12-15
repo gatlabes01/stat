@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/shay-mitchell-vs-carmen-electra-who-wore-it-better/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:45:21+00:00</news:publication_date>
+      <news:title>Shay Mitchell vs. Carmen Electra Who Wore It Better?!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/a-list-models-with-shredded-bods-guess-who/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T00:13:10+00:00</news:publication_date>
       <news:title>Floyd Mayweather Creditors Seeking to Force Boxing Legend Into Bankruptcy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/porn-star-chantal-danielles-death-gofundme-launched-for-daughter/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:40:20+00:00</news:publication_date>
-      <news:title>Porn Star Chantal Danielle's Death: GoFundMe Launched For Daughter</news:title>
     </news:news>
   </url>
   <url>
