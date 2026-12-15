@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/justin-timberlake-says-britney-spears-abortion-was-mutual-decision/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:56:02+00:00</news:publication_date>
+      <news:title>Justin Timberlake Says Britney Spears' Abortion Was Mutual Decision</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/70-year-old-tased-by-cops-fbi-launches-investigation-into-oklahoma-traffic-stop/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:48:50+00:00</news:publication_date>
+      <news:title>70-Year-Old Tased By Cops: FBI Launches Investigation Into Oklahoma Traffic Stop</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/alanis-morissettes-ex-tour-manager-claims-singer-made-her-take-fall-for-drugs/</loc>
     <news:news>
       <news:publication>
@@ -167,17 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/bill-cosby-ordered-to-appear-for-deposition/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T01:40:03+00:00</news:publication_date>
-      <news:title>Bill Cosby Ordered to Appear for Deposition</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/floyd-mayweather-creditors-seeking-to-force-boxing-legend-into-bankruptcy/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
       <news:title>'Love Island USA' Stars Zach and Kayda Get in Heated Street Argument, On Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/new-video-shows-jacky-liang-in-subway-car-with-murder-suspects-before-fatal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:06:56+00:00</news:publication_date>
-      <news:title>New Video Shows Jacky Liang In Subway Car With Murder Suspects Before Fatal Beating</news:title>
     </news:news>
   </url>
   <url>
