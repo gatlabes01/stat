@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/inside-16-pregnant-star-whitney-purvis-new-life-behind-bars/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:30:36+00:00</news:publication_date>
+      <news:title>Inside '16 &amp; Pregnant' Star Whitney Purvis' New Life Behind Bars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:30:15+00:00</news:publication_date>
+      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/oprah-says-she-doesnt-like-her-bunions/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:27:29+00:00</news:publication_date>
+      <news:title>Oprah Says She Doesn't Like Her Bunions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/good-good-golf-fights-1-million-defamation-lawsuit-over-controversial-ad/</loc>
     <news:news>
       <news:publication>
@@ -186,39 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T14:10:27+00:00</news:publication_date>
       <news:title>Kanye West Fawns Over Bianca Censori's Giant Robot Doing Gymnastics at New York Art Show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/axl-rose-curses-at-a-fan-as-things-get-physical-during-photo-op-in-australia/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:02:51+00:00</news:publication_date>
-      <news:title>Axl Rose Curses At a Fan As Things Get Physical During Photo Op in Australia: Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/50-cent-trolls-floyd-mayweather-over-alleged-15-million-debt/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:31:41+00:00</news:publication_date>
-      <news:title>50 Cent Trolls Floyd Mayweather Over Alleged $15 Million Debt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kourtney-kardashians-lemme-being-acquired-in-billion-dollar-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:00:44+00:00</news:publication_date>
-      <news:title>Kourtney Kardashian's Lemme Being Acquired in Billion-Dollar Deal</news:title>
     </news:news>
   </url>
 </urlset>
