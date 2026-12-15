@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sam-altman-says-government-should-have-a-say-in-what-ai-is-released-to-public/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:47:15+00:00</news:publication_date>
+      <news:title>Sam Altman Says Government Should Have a Say in What A.I. Is Released to Public</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/4-month-old-baby-mauled-by-pet-raccoon-had-nose-ripped-off-cops-say/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:30:36+00:00</news:publication_date>
       <news:title>Inside '16 &amp; Pregnant' Star Whitney Purvis' New Life Behind Bars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/porn-star-chantal-danielles-death-possible-overdose-reported-in-911-call/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:08:44+00:00</news:publication_date>
-      <news:title>Porn Star Chantal Danielle's Death: Possible Overdose Reported in 911 Call</news:title>
     </news:news>
   </url>
   <url>
