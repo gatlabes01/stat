@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/70-year-old-tased-by-oklahoma-cop-county-sheriff-says-he-wont-hire-officers-who/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:20:29+00:00</news:publication_date>
+      <news:title>70-Year-Old Tased By Oklahoma Cop: County Sheriff Says He Won't Hire Officers Who Resigned</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/guess-the-rapper-in-leather/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T15:30:55+00:00</news:publication_date>
       <news:title>Alanis Morissette's Ex-Tour Manager Claims Singer Made Her Take Fall for Drugs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/mexican-influencer-shot-and-killed-during-facebook-live-stream/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:51:52+00:00</news:publication_date>
-      <news:title>Mexican Influencer Shot and Killed During Facebook Live Stream</news:title>
     </news:news>
   </url>
   <url>
