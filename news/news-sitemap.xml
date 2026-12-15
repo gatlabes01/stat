@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/journey-drummer-deen-castronovos-sister-said-he-was-doing-well-before-death/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T01:48:29+00:00</news:publication_date>
+      <news:title>Journey Drummer Deen Castronovo's Sister Said He Was Doing Well Before Death</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bill-cosby-ordered-to-appear-for-deposition/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T22:00:54+00:00</news:publication_date>
       <news:title>Vanessa Hudgens Hot Shots To Slay Her 38th Birthday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/oksana-baiuls-divorce-final-about-a-year-after-giving-up-custody-of-11-year-old/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:00:35+00:00</news:publication_date>
-      <news:title>Oksana Baiul's Divorce Final About a Year After Giving Up Custody of 11-Year-Old Kid</news:title>
     </news:news>
   </url>
   <url>
