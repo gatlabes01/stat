@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/janet-jackson-and-mustapha-farrakhan-spotted-after-she-defended-justin/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:04+00:00</news:publication_date>
+      <news:title>Janet Jackson and Mustapha Farrakhan Spotted After She Defended Justin Timberlake</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/love-island-usa-stars-kayda-bosse-and-zach-georgiou-split-before-blowup-fight/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T17:41:40+00:00</news:publication_date>
       <news:title>Bunnie XO Packs On PDA With Dylan Wolf at Malibu Ranch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/christina-applegate-keeps-delaying-painful-nerve-test/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:22:14+00:00</news:publication_date>
-      <news:title>Christina Applegate Keeps Delaying Painful Nerve Test</news:title>
     </news:news>
   </url>
   <url>
