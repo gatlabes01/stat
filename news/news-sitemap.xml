@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/bill-cosby-ordered-to-appear-for-deposition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T01:40:03+00:00</news:publication_date>
+      <news:title>Bill Cosby Ordered to Appear for Deposition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/jpmorgan-banker-suing-exec-once-made-similar-accusations-of-male-boss/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T01:37:01+00:00</news:publication_date>
+      <news:title>JPMorgan Banker Suing Exec Once Made Similar Accusations of Male Boss</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/rep-brandon-gill-calls-james-talarico-insane-for-saying-jesus-parents-would-be/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T01:36:05+00:00</news:publication_date>
+      <news:title>Rep. Brandon Gill Calls James Talarico Insane for Saying Jesus' Parents Would Be Detained at the U.S. Border</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jd-vance-jokes-kitchen-staff-fled-holiday-party-over-stephen-miller/</loc>
     <news:news>
       <news:publication>
@@ -167,28 +200,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/ex-nfl-star-brandon-marshall-wife-detail-frustrations-over-alleged-dog-neglect/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:43:12+00:00</news:publication_date>
-      <news:title>Ex-NFL Star Brandon Marshall, Wife Detail Frustrations Over Alleged Dog Neglect</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ynw-melly-wont-face-death-penalty-at-murder-trial/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:20:27+00:00</news:publication_date>
-      <news:title>YNW Melly Won't Face Death Penalty at Murder Trial</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/new-video-shows-jacky-liang-in-subway-car-with-murder-suspects-before-fatal/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T21:06:56+00:00</news:publication_date>
       <news:title>New Video Shows Jacky Liang In Subway Car With Murder Suspects Before Fatal Beating</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/warren-buffetts-will-revealed-left-behind-money-for-longtime-employees/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:11:40+00:00</news:publication_date>
-      <news:title>Warren Buffett's Will Revealed, Left Behind Money For Longtime Employees</news:title>
     </news:news>
   </url>
   <url>
