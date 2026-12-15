@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kourtney-kardashians-lemme-being-acquired-in-billion-dollar-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:44+00:00</news:publication_date>
+      <news:title>Kourtney Kardashian's Lemme Being Acquired in Billion-Dollar Deal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/las-vegas-strip-club-to-roll-out-ai-robots-for-tech-week/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T00:30:06+00:00</news:publication_date>
       <news:title>Kanye West and Bianca Censori to Renew Vows in Backyard Dome This Weekend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/former-onlyfans-model-adva-lavie-sentenced-to-4-years-in-prison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:23:40+00:00</news:publication_date>
-      <news:title>Former OnlyFans Model Adva Lavie Sentenced to 4 Years in Prison</news:title>
     </news:news>
   </url>
   <url>
