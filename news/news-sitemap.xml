@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/nfl-star-bucky-irving-goes-live-amid-retirement-speculation-addresses-concerns/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:49:08+00:00</news:publication_date>
+      <news:title>NFL Star Bucky Irving Goes Live Amid Retirement Speculation, Addresses Concerns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/4-month-old-baby-mauled-by-raccoon-daycare-owners-emotional-arrest-on-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:48:26+00:00</news:publication_date>
+      <news:title>4-Month-Old Baby Mauled By Raccoon: Daycare Owner's Emotional Arrest on Video</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/menendez-brothers-aunt-in-hospice-family-fears-she-may-never-see-them-free/</loc>
     <news:news>
       <news:publication>
@@ -112,17 +134,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/jk-rowling-targeted-at-harry-potter-premiere-protesters-chant-blood-on-her-hands/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:49:14+00:00</news:publication_date>
-      <news:title>J.K. Rowling Targeted at 'Harry Potter' Premiere, Protesters Chant 'Blood on Her Hands'</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/college-football-players-cause-of-death-revealed-died-minutes-after-scoring-td/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:39:05+00:00</news:publication_date>
       <news:title>New Video Shows Customs and Border Patrol Officer Fatally Shooting Driver in San Francisco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kylie-kelce-flips-out-after-jason-buys-ar-15-laser-tag-guns-for-kids-christmas/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:26:38+00:00</news:publication_date>
-      <news:title>Kylie Kelce Flips Out After Jason Buys AR-15 Laser Tag Guns for Kids' Christmas Gifts</news:title>
     </news:news>
   </url>
   <url>
