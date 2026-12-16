@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/200-million-in-stolen-nvidia-chips-recovered-in-california-two-men-arrested/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:54:47+00:00</news:publication_date>
+      <news:title>$200 Million in Stolen Nvidia Chips Recovered In California, Two Men Arrested</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/hakeem-jeffries-meets-with-haley-stevens-before-her-exit-from-congress/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T02:04:14+00:00</news:publication_date>
       <news:title>Jensen Huang Had Sex With Multiple Foreign Nationals, Report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/beast-games-contestant-al-walser-defends-mrbeast-over-colosseum-controversy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T01:44:54+00:00</news:publication_date>
-      <news:title>'Beast Games' Contestant Al Walser Defends MrBeast Over Colosseum Controversy</news:title>
     </news:news>
   </url>
   <url>
