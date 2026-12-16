@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kylie-kelce-flips-out-after-jason-buys-ar-15-laser-tag-guns-for-kids-christmas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:26:38+00:00</news:publication_date>
+      <news:title>Kylie Kelce Flips Out After Jason Buys AR-15 Laser Tag Guns for Kids' Christmas Gifts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/shawn-mendes-and-gf-bruna-marquezine-all-over-each-other-in-rio-after-sparking/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T03:15:10+00:00</news:publication_date>
       <news:title>Ethan Klein's 'H3 Podcast' Co-Host Tamara Joseph Claims She's His Mistress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jensen-huang-had-sex-with-multiple-foreign-nationals-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:04:14+00:00</news:publication_date>
-      <news:title>Jensen Huang Had Sex With Multiple Foreign Nationals, Report</news:title>
     </news:news>
   </url>
   <url>
