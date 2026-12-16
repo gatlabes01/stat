@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/love-island-guess-the-christmas-kiddo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:15+00:00</news:publication_date>
+      <news:title>'Love Island' Guess The Christmas Kiddo!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/diddys-yucky-prison-meals-revealed-for-christmas-day/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T18:05:44+00:00</news:publication_date>
       <news:title>Sen. John Kennedy Won't Rule Out Presidential Bid if 'Goobers' Are Running</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/elderly-woman-and-19-year-old-situationship-charged-with-murdering-her-husband/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:35:19+00:00</news:publication_date>
-      <news:title>Elderly Woman and 19-Year-Old 'Situationship' Charged With Murdering Her Husband</news:title>
     </news:news>
   </url>
   <url>
