@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/celina-powell-apologizes-for-falsely-claiming-she-had-sex-with-travis-scott/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:45:59+00:00</news:publication_date>
+      <news:title>Celina Powell Apologizes for Falsely Claiming She Had Sex With Travis Scott</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/princes-family-wants-estate-managers-removed-1-million-returned/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T19:15:39+00:00</news:publication_date>
       <news:title>Ethan Klein and 'H3 Podcast' Co-Host Tamara Joseph's Alleged Affair Texts Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alix-earle-and-stassie-karanikolaou-lock-lips-in-turks-caicos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:08:59+00:00</news:publication_date>
-      <news:title>Alix Earle and Stassie Karanikolaou Lock Lips In Turks &amp; Caicos</news:title>
     </news:news>
   </url>
   <url>
