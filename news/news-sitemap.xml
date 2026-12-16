@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/66-year-old-womans-teen-situationship-said-on-video-hed-changed-before-murder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:22+00:00</news:publication_date>
+      <news:title>66-Year-Old Woman's Teen 'Situationship' Said on Video He'd Changed Before Murder Charge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/michelle-obama-gets-schooled-on-sex-toys-by-daughters-malia-and-sasha/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T18:05:44+00:00</news:publication_date>
       <news:title>Sen. John Kennedy Won't Rule Out Presidential Bid if 'Goobers' Are Running</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/college-football-players-cause-of-death-revealed-died-minutes-after-scoring-td/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:43:43+00:00</news:publication_date>
-      <news:title>College Football Player's Cause Of Death Revealed, Died Minutes After Scoring TD</news:title>
     </news:news>
   </url>
   <url>
