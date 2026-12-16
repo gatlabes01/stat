@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/floyd-mayweather-sues-50-cent-after-rapper-trolls-him-over-money-troubles/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:01:24+00:00</news:publication_date>
+      <news:title>Floyd Mayweather Sues 50 Cent After Rapper Trolls Him Over Money Troubles</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/love-island-guess-the-christmas-kiddo/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T18:50:41+00:00</news:publication_date>
       <news:title>Shane Gillis Mystery Girlfriend Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/sen-john-kennedy-wont-rule-out-presidential-bid-if-goobers-are-running/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:05:44+00:00</news:publication_date>
-      <news:title>Sen. John Kennedy Won't Rule Out Presidential Bid if 'Goobers' Are Running</news:title>
     </news:news>
   </url>
   <url>
