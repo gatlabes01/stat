@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/oklahoma-cop-who-tasered-elderly-woman-was-violent-during-his-marriage-ex-wife/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:30:11+00:00</news:publication_date>
+      <news:title>Oklahoma Cop Who Tasered Elderly Woman Was Violent During His Marriage, Ex-Wife Claims</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/yankees-star-ben-rice-pops-question-engaged-to-longtime-gf-sara-falkson/</loc>
     <news:news>
       <news:publication>
@@ -98,17 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T22:43:08+00:00</news:publication_date>
       <news:title>4-Month-Old Mauled By Raccoon: Woman Arrested For Manslaughter Cries in Court</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/king-bach-brings-a-violent-night-to-la/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:38:59+00:00</news:publication_date>
-      <news:title>King Bach Brings a 'Violent Night' to L.A.</news:title>
     </news:news>
   </url>
   <url>
