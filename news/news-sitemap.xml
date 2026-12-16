@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tmz-streaming-live-come-into-our-newsroom-and-watch-things-happen/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:30:56+00:00</news:publication_date>
+      <news:title>TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sen-john-kennedy-wont-rule-out-presidential-bid-if-goobers-are-running/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T14:41:52+00:00</news:publication_date>
       <news:title>Guns Stolen From Oklahoma Police Department After Mass Resignations Over Taser Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/disneyland-suffers-power-outage-as-guests-share-videos-of-rides-in-darkness/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:23:22+00:00</news:publication_date>
-      <news:title>Disneyland Suffers Power Outage As Guests Share Videos of Rides in Darkness</news:title>
     </news:news>
   </url>
 </urlset>
