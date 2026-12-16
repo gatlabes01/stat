@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ethan-kleins-alleged-mistress-tamara-joseph-spotted-out-after-making-explosive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:16:18+00:00</news:publication_date>
+      <news:title>Ethan Klein's Alleged Mistress Tamara Joseph Spotted Out After Making Explosive Claims</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/beyonce-to-perform-with-jay-z-at-super-bowl-halftime-show-report/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:13:22+00:00</news:publication_date>
+      <news:title>Beyoncé to Perform With Jay-Z at Super Bowl Halftime Show, Report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/66-year-old-womans-teen-situationship-said-on-video-hed-changed-before-murder/</loc>
     <news:news>
       <news:publication>
@@ -189,17 +211,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/robert-downey-jr-pokes-fun-at-criminal-past-while-posing-with-cops/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:21:24+00:00</news:publication_date>
-      <news:title>Robert Downey Jr. Pokes Fun at Criminal Past While Posing With Cops</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-why-justice-for-alex-pretti-could-be-years-away/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T17:02:42+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' Why Justice for Alex Pretti Could Be Years Away</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/new-video-shows-customs-and-border-patrol-officer-fatally-shooting-driver-in/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:39:05+00:00</news:publication_date>
-      <news:title>New Video Shows Customs and Border Patrol Officer Fatally Shooting Driver in San Francisco</news:title>
     </news:news>
   </url>
 </urlset>
