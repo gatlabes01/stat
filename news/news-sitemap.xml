@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/4-month-old-baby-mauled-by-raccoon-florida-daycare-owners-in-isolation-in-jail/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:16+00:00</news:publication_date>
+      <news:title>4-Month-Old Baby Mauled By Raccoon: Florida Daycare Owners in Isolation in Jail</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/naked-man-who-cops-say-touched-himself-outside-womans-home-identified/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T00:05:30+00:00</news:publication_date>
       <news:title>'Ghost Adventures' Aaron Goodwin Reveals Seven-Figure Earnings, Show on Hold</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/timothy-busfield-charged-again-after-judge-previously-dismissed-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:53:31+00:00</news:publication_date>
-      <news:title>Timothy Busfield Charged Again After Judge Previously Dismissed Case</news:title>
     </news:news>
   </url>
   <url>
