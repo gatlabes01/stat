@@ -189,17 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/4-month-old-mauled-by-raccoon-woman-arrested-for-manslaughter-cries-in-court/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:43:08+00:00</news:publication_date>
-      <news:title>4-Month-Old Mauled By Raccoon: Woman Arrested For Manslaughter Cries in Court</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/celeb-snow-bunnies-take-over-the-french-alps/</loc>
     <news:news>
       <news:publication>
@@ -208,6 +197,17 @@
       </news:publication>
       <news:publication_date>2026-12-15T22:00:12+00:00</news:publication_date>
       <news:title>Celeb Snow Bunnies Take Over the French Alps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/steve-mcqueens-grandkids-ask-judge-to-confirm-ownership-of-rare-car-collection/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:30:33+00:00</news:publication_date>
+      <news:title>Steve McQueen's Grandkids Ask Judge To Confirm Ownership of Rare Car Collection</news:title>
     </news:news>
   </url>
   <url>
