@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/disneyland-suffers-power-outage-as-guests-share-videos-of-rides-in-darkness/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:23:22+00:00</news:publication_date>
+      <news:title>Disneyland Suffers Power Outage As Guests Share Videos of Rides in Darkness</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dog-the-bounty-hunter-in-talks-with-tv-networks-to-reboot-original-show/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T23:46:50+00:00</news:publication_date>
       <news:title>Rep. Randy Fine Slams Murder Charges Against Immigration Agent in Alex Pretti Shooting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alabama-barker-settles-her-bill-with-lash-tech-over-unpaid-work/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:38:34+00:00</news:publication_date>
-      <news:title>Alabama Barker Settles Her Bill with Lash Tech Over Unpaid Work</news:title>
     </news:news>
   </url>
   <url>
