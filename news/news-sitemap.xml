@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/diddys-yucky-prison-meals-revealed-for-christmas-day/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:30:59+00:00</news:publication_date>
+      <news:title>Diddy's Yucky Prison Meals Revealed For Christmas Day</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ethan-kleins-alleged-mistress-tamara-joseph-spotted-out-after-making-explosive/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T17:35:19+00:00</news:publication_date>
       <news:title>Elderly Woman and 19-Year-Old 'Situationship' Charged With Murdering Her Husband</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-j-claims-he-was-kicked-out-of-his-home-says-maybach-is-his-homeless-shelter/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:34:30+00:00</news:publication_date>
-      <news:title>Ray J Claims He Was Kicked Out of His Home, Says Maybach Is His 'Homeless Shelter'</news:title>
     </news:news>
   </url>
   <url>
