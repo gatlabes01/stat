@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/beast-games-contestant-al-walser-defends-mrbeast-over-colosseum-controversy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:44:54+00:00</news:publication_date>
+      <news:title>'Beast Games' Contestant Al Walser Defends MrBeast Over Colosseum Controversy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/alex-pretti-shooting-department-of-homeland-security-responds-to-murder-charges/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:44:14+00:00</news:publication_date>
+      <news:title>Alex Pretti Shooting: Department of Homeland Security Responds to Murder Charges</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/katy-perry-allegedly-dragging-feet-on-coughing-up-4-million-owed-on-home-sale/</loc>
     <news:news>
       <news:publication>
@@ -134,17 +156,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/jason-momoa-hopes-to-never-have-to-transform-his-body-for-a-role-again/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:05:16+00:00</news:publication_date>
-      <news:title>Jason Momoa Hopes to Never Have to Transform His Body for a Role Again</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/avengers-doomsday-star-simu-liu-gives-condolences-to-jacky-liangs-family/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T22:00:12+00:00</news:publication_date>
       <news:title>Celeb Snow Bunnies Take Over the French Alps</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/sam-altman-says-government-should-have-a-say-in-what-ai-is-released-to-public/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:47:15+00:00</news:publication_date>
-      <news:title>Sam Altman Says Government Should Have a Say in What A.I. Is Released to Public</news:title>
     </news:news>
   </url>
   <url>
