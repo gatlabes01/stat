@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/alix-earle-turns-26-celebrate-with-her-hottest-pics/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:45:41+00:00</news:publication_date>
+      <news:title>Alix Earle Turns 26 ... Celebrate With Her Hottest Pics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/chix-on-netflix-guess-the-celebrity-sex-pass-babe/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:09:16+00:00</news:publication_date>
       <news:title>Georgia Couple Deletes Disney World GoFundMe After Backlash Over Vacation Fundraiser</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-was-jacky-liangs-killing-a-preventable-tragedy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:56:28+00:00</news:publication_date>
-      <news:title>TMZ, NYP 'The Low Down:' Was Jacky Liang's Killing a Preventable Tragedy?</news:title>
     </news:news>
   </url>
 </urlset>
