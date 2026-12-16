@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ethan-klein-and-h3-podcast-co-host-tamara-josephs-alleged-affair-texts-revealed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:15:39+00:00</news:publication_date>
+      <news:title>Ethan Klein and 'H3 Podcast' Co-Host Tamara Joseph's Alleged Affair Texts Revealed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/chris-noth-fires-back-at-allegations-he-cheated-on-wife-with-20-year-old-student/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:15:10+00:00</news:publication_date>
+      <news:title>Chris Noth Fires Back at Allegations He Cheated on Wife With 20-Year-Old Student</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/alix-earle-and-stassie-karanikolaou-lock-lips-in-turks-caicos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:08:59+00:00</news:publication_date>
+      <news:title>Alix Earle and Stassie Karanikolaou Lock Lips In Turks &amp; Caicos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/66-year-old-womans-teen-situationship-from-alleged-murder-plot-accused-of/</loc>
     <news:news>
       <news:publication>
@@ -186,39 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:03:19+00:00</news:publication_date>
       <news:title>Doechii to Gotye: Don't Look At Me For Alleged Money Owed Over 'Anxiety'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/hakeem-jeffries-meets-with-haley-stevens-before-her-exit-from-congress/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:48:18+00:00</news:publication_date>
-      <news:title>Hakeem Jeffries Meets With Haley Stevens Before Her Exit From Congress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/timothy-busfields-wife-melissa-gilbert-still-standing-behind-him-despite-new/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:20:06+00:00</news:publication_date>
-      <news:title>Timothy Busfield's Wife Melissa Gilbert Still Standing Behind Him Despite New Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/guns-stolen-from-oklahoma-police-department-after-mass-resignations-over-taser/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:41:52+00:00</news:publication_date>
-      <news:title>Guns Stolen From Oklahoma Police Department After Mass Resignations Over Taser Video</news:title>
     </news:news>
   </url>
 </urlset>
