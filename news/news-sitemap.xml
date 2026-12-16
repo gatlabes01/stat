@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/yankees-star-ben-rice-pops-question-engaged-to-longtime-gf-sara-falkson/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:16:51+00:00</news:publication_date>
+      <news:title>Yankees Star Ben Rice Pops Question, Engaged To Longtime GF Sara Falkson</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ghost-adventures-aaron-goodwin-reveals-seven-figure-earnings-show-on-hold/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:09:16+00:00</news:publication_date>
       <news:title>Georgia Couple Deletes Disney World GoFundMe After Backlash Over Vacation Fundraiser</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/georgia-couple-behind-disney-world-gofundme-filed-for-bankruptcy-in-april/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:42:37+00:00</news:publication_date>
-      <news:title>Georgia Couple Behind Disney World GoFundMe Filed for Bankruptcy in April</news:title>
     </news:news>
   </url>
   <url>
