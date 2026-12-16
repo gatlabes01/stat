@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/kaia-gerber-splits-from-lewis-pullman-now-seeing-nhl-star-quinn-hughes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:30:47+00:00</news:publication_date>
+      <news:title>Kaia Gerber Splits From Lewis Pullman, Now Seeing NHL Star Quinn Hughes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ethan-klein-and-h3-podcast-co-host-tamara-josephs-alleged-affair-texts-revealed/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:04:39+00:00</news:publication_date>
       <news:title>Shawn Mendes And GF Bruna Marquezine All Over Each Other In Rio After Sparking Wedding Rumors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/doechii-to-gotye-dont-look-at-me-for-alleged-money-owed-over-anxiety/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:03:19+00:00</news:publication_date>
-      <news:title>Doechii to Gotye: Don't Look At Me For Alleged Money Owed Over 'Anxiety'</news:title>
     </news:news>
   </url>
 </urlset>
