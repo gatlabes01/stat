@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/blueface-ordered-to-pay-75k-in-las-vegas-strip-club-shooting-lawsuit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:44+00:00</news:publication_date>
+      <news:title>Blueface Ordered to Pay $75K in Las Vegas Strip Club Shooting Lawsuit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/alix-earle-turns-26-celebrate-with-her-hottest-pics/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T23:30:23+00:00</news:publication_date>
       <news:title>'Chicago Med' Star Marlyne Barrett's Estranged Husband Asked For Support Before Death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/sam-asghari-tells-justin-timberlake-to-man-up-and-apologize-to-britney-spears/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:00:18+00:00</news:publication_date>
-      <news:title>Sam Asghari Tells Justin Timberlake to Man Up and Apologize to Britney Spears</news:title>
     </news:news>
   </url>
   <url>
