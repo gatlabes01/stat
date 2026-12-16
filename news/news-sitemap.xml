@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/chix-on-netflix-guess-the-celebrity-sex-pass-babe/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:01:56+00:00</news:publication_date>
+      <news:title>Chix On Netflix -- Guess 'The Celebrity Sex Pass' Babe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ghost-adventures-aaron-goodwin-wife-says-he-had-ptsd-before-her-murder-for-hire/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T22:43:08+00:00</news:publication_date>
       <news:title>4-Month-Old Mauled By Raccoon: Woman Arrested For Manslaughter Cries in Court</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/avengers-doomsday-star-simu-liu-gives-condolences-to-jacky-liangs-family/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:04:57+00:00</news:publication_date>
-      <news:title>'Avengers: Doomsday' Star Simu Liu Gives Condolences to Jacky Liang's Family</news:title>
     </news:news>
   </url>
   <url>
