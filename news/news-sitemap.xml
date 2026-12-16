@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/college-football-players-cause-of-death-revealed-died-minutes-after-scoring-td/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:43:43+00:00</news:publication_date>
+      <news:title>College Football Player's Cause Of Death Revealed, Died Minutes After Scoring TD</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/elderly-woman-and-19-year-old-situationship-charged-with-murdering-her-husband/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:35:19+00:00</news:publication_date>
+      <news:title>Elderly Woman and 19-Year-Old 'Situationship' Charged With Murdering Her Husband</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ray-j-claims-he-was-kicked-out-of-his-home-says-maybach-is-his-homeless-shelter/</loc>
     <news:news>
       <news:publication>
@@ -197,28 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T14:00:28+00:00</news:publication_date>
       <news:title>Dog the Bounty Hunter in Talks With TV Networks to Reboot Original Show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/sex-pistols-guitarist-steve-jones-falls-ill-rushed-to-hospital/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:18:06+00:00</news:publication_date>
-      <news:title>Sex Pistols Guitarist Steve Jones Falls Ill, Rushed to Hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ethan-kleins-h3-podcast-co-host-tamara-joseph-claims-shes-his-mistress/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:15:10+00:00</news:publication_date>
-      <news:title>Ethan Klein's 'H3 Podcast' Co-Host Tamara Joseph Claims She's His Mistress</news:title>
     </news:news>
   </url>
 </urlset>
