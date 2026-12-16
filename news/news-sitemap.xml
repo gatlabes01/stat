@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/menendez-brothers-aunt-in-hospice-family-fears-she-may-never-see-them-free/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:45:27+00:00</news:publication_date>
+      <news:title>Menendez Brothers' Aunt in Hospice, Family Fears She May Never See Them Free</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kaia-gerber-splits-from-lewis-pullman-now-seeing-nhl-star-quinn-hughes/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T17:21:24+00:00</news:publication_date>
       <news:title>Robert Downey Jr. Pokes Fun at Criminal Past While Posing With Cops</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rihanna-enjoys-beverly-hills-shopping-spree-filled-with-champagne-outfit-changes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:17:37+00:00</news:publication_date>
-      <news:title>Rihanna Enjoys Beverly Hills Shopping Spree Filled With Champagne, Outfit Changes</news:title>
     </news:news>
   </url>
   <url>
