@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jk-rowling-targeted-at-harry-potter-premiere-protesters-chant-blood-on-her-hands/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:49:14+00:00</news:publication_date>
+      <news:title>J.K. Rowling Targeted at 'Harry Potter' Premiere, Protesters Chant 'Blood on Her Hands'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/college-football-players-cause-of-death-revealed-died-minutes-after-scoring-td/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T14:23:22+00:00</news:publication_date>
       <news:title>Disneyland Suffers Power Outage As Guests Share Videos of Rides in Darkness</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dog-the-bounty-hunter-in-talks-with-tv-networks-to-reboot-original-show/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:28+00:00</news:publication_date>
-      <news:title>Dog the Bounty Hunter in Talks With TV Networks to Reboot Original Show</news:title>
     </news:news>
   </url>
 </urlset>
