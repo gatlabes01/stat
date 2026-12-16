@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/timothy-busfields-wife-melissa-gilbert-still-standing-behind-him-despite-new/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:20:06+00:00</news:publication_date>
+      <news:title>Timothy Busfield's Wife Melissa Gilbert Still Standing Behind Him Despite New Charges</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/4-month-old-baby-mauled-by-raccoon-florida-daycare-owners-in-isolation-in-jail/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T00:16:51+00:00</news:publication_date>
       <news:title>Yankees Star Ben Rice Pops Question, Engaged To Longtime GF Sara Falkson</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ghost-adventures-aaron-goodwin-reveals-seven-figure-earnings-show-on-hold/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:05:30+00:00</news:publication_date>
-      <news:title>'Ghost Adventures' Aaron Goodwin Reveals Seven-Figure Earnings, Show on Hold</news:title>
     </news:news>
   </url>
   <url>
