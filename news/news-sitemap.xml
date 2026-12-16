@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/hakeem-jeffries-meets-with-haley-stevens-before-her-exit-from-congress/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:48:18+00:00</news:publication_date>
+      <news:title>Hakeem Jeffries Meets With Haley Stevens Before Her Exit From Congress</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/chuck-schumer-wont-let-president-trump-butter-him-up-with-rare-praise/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T00:45:33+00:00</news:publication_date>
       <news:title>Katy Perry Allegedly Dragging Feet On Coughing Up $4 Million Owed on Home Sale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/oklahoma-cop-who-tasered-elderly-woman-was-violent-during-his-marriage-ex-wife/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:30:11+00:00</news:publication_date>
-      <news:title>Oklahoma Cop Who Tasered Elderly Woman Was Violent During His Marriage, Ex-Wife Claims</news:title>
     </news:news>
   </url>
   <url>
