@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/shawn-mendes-and-gf-bruna-marquezine-all-over-each-other-in-rio-after-sparking/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:04:39+00:00</news:publication_date>
+      <news:title>Shawn Mendes And GF Bruna Marquezine All Over Each Other In Rio After Sparking Wedding Rumors</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/doechii-to-gotye-dont-look-at-me-for-alleged-money-owed-over-anxiety/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:03:19+00:00</news:publication_date>
+      <news:title>Doechii to Gotye: Don't Look At Me For Alleged Money Owed Over 'Anxiety'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/200-million-in-stolen-nvidia-chips-recovered-in-california-two-men-arrested/</loc>
     <news:news>
       <news:publication>
@@ -175,28 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T02:04:14+00:00</news:publication_date>
       <news:title>Jensen Huang Had Sex With Multiple Foreign Nationals, Report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alex-pretti-shooting-department-of-homeland-security-responds-to-murder-charges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T01:44:14+00:00</news:publication_date>
-      <news:title>Alex Pretti Shooting: Department of Homeland Security Responds to Murder Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/katy-perry-allegedly-dragging-feet-on-coughing-up-4-million-owed-on-home-sale/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:45:33+00:00</news:publication_date>
-      <news:title>Katy Perry Allegedly Dragging Feet On Coughing Up $4 Million Owed on Home Sale</news:title>
     </news:news>
   </url>
   <url>
