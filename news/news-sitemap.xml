@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/katy-perry-allegedly-dragging-feet-on-coughing-up-4-million-owed-on-home-sale/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:45:33+00:00</news:publication_date>
+      <news:title>Katy Perry Allegedly Dragging Feet On Coughing Up $4 Million Owed on Home Sale</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/oklahoma-cop-who-tasered-elderly-woman-was-violent-during-his-marriage-ex-wife/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T21:30:33+00:00</news:publication_date>
       <news:title>Steve McQueen's Grandkids Ask Judge To Confirm Ownership of Rare Car Collection</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alex-pretti-shooting-federal-agent-charged-with-murder/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:11:38+00:00</news:publication_date>
-      <news:title>Alex Pretti Shooting: Federal Agent Charged With Murder</news:title>
     </news:news>
   </url>
   <url>
