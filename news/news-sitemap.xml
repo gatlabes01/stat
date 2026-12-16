@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ray-j-claims-he-was-kicked-out-of-his-home-says-maybach-is-his-homeless-shelter/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:34:30+00:00</news:publication_date>
+      <news:title>Ray J Claims He Was Kicked Out of His Home, Says Maybach Is His 'Homeless Shelter'</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/5-dead-after-eating-hippo-carcass-infected-with-anthrax-in-kenya/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:31:49+00:00</news:publication_date>
+      <news:title>5 Dead After Eating Hippo Carcass Infected With Anthrax in Kenya</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/robert-downey-jr-pokes-fun-at-criminal-past-while-posing-with-cops/</loc>
     <news:news>
       <news:publication>
@@ -186,28 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T13:18:06+00:00</news:publication_date>
       <news:title>Sex Pistols Guitarist Steve Jones Falls Ill, Rushed to Hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/blueface-ordered-to-pay-75k-in-las-vegas-strip-club-shooting-lawsuit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:00:44+00:00</news:publication_date>
-      <news:title>Blueface Ordered to Pay $75K in Las Vegas Strip Club Shooting Lawsuit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chix-on-netflix-guess-the-celebrity-sex-pass-babe/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:01:56+00:00</news:publication_date>
-      <news:title>Chix On Netflix -- Guess 'The Celebrity Sex Pass' Babe</news:title>
     </news:news>
   </url>
   <url>
