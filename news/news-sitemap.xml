@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/chuck-schumer-wont-let-president-trump-butter-him-up-with-rare-praise/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:41:07+00:00</news:publication_date>
+      <news:title>Chuck Schumer Won't Let President Trump Butter Him Up With Rare Praise</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/timothy-busfields-wife-melissa-gilbert-still-standing-behind-him-despite-new/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T00:30:11+00:00</news:publication_date>
       <news:title>Oklahoma Cop Who Tasered Elderly Woman Was Violent During His Marriage, Ex-Wife Claims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/yankees-star-ben-rice-pops-question-engaged-to-longtime-gf-sara-falkson/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:16:51+00:00</news:publication_date>
-      <news:title>Yankees Star Ben Rice Pops Question, Engaged To Longtime GF Sara Falkson</news:title>
     </news:news>
   </url>
   <url>
