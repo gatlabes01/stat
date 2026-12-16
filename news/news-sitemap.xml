@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/dog-the-bounty-hunter-in-talks-with-tv-networks-to-reboot-original-show/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:28+00:00</news:publication_date>
+      <news:title>Dog the Bounty Hunter in Talks With TV Networks to Reboot Original Show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sex-pistols-guitarist-steve-jones-falls-ill-rushed-to-hospital/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T23:30:51+00:00</news:publication_date>
       <news:title>Former TLC Star Karen Derrico Reveals Dire Financial Situation Years After Show Ended</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chicago-med-star-marlyne-barretts-estranged-husband-asked-for-support-before/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:30:23+00:00</news:publication_date>
-      <news:title>'Chicago Med' Star Marlyne Barrett's Estranged Husband Asked For Support Before Death</news:title>
     </news:news>
   </url>
   <url>
