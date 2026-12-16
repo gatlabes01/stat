@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/michelle-obama-gets-schooled-on-sex-toys-by-daughters-malia-and-sasha/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:39:27+00:00</news:publication_date>
+      <news:title>Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/senator-elect-annie-andrews-adjusting-to-dc-move-no-furniture-or-transportation/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:34:44+00:00</news:publication_date>
+      <news:title>Senator-Elect Annie Andrews Adjusting to D.C. Move, No Furniture or Transportation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/elderly-womans-19-year-old-situationship-criminal-history-revealed/</loc>
     <news:news>
       <news:publication>
@@ -167,17 +189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/5-dead-after-eating-hippo-carcass-infected-with-anthrax-in-kenya/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:31:49+00:00</news:publication_date>
-      <news:title>5 Dead After Eating Hippo Carcass Infected With Anthrax in Kenya</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/robert-downey-jr-pokes-fun-at-criminal-past-while-posing-with-cops/</loc>
     <news:news>
       <news:publication>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:39:05+00:00</news:publication_date>
       <news:title>New Video Shows Customs and Border Patrol Officer Fatally Shooting Driver in San Francisco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/shawn-mendes-and-gf-bruna-marquezine-all-over-each-other-in-rio-after-sparking/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:04:39+00:00</news:publication_date>
-      <news:title>Shawn Mendes And GF Bruna Marquezine All Over Each Other In Rio After Sparking Wedding Rumors</news:title>
     </news:news>
   </url>
 </urlset>
