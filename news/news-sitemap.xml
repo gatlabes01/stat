@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sex-pistols-guitarist-steve-jones-falls-ill-rushed-to-hospital/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:18:06+00:00</news:publication_date>
+      <news:title>Sex Pistols Guitarist Steve Jones Falls Ill, Rushed to Hospital</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/blueface-ordered-to-pay-75k-in-las-vegas-strip-club-shooting-lawsuit/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T23:30:51+00:00</news:publication_date>
       <news:title>Former TLC Star Karen Derrico Reveals Dire Financial Situation Years After Show Ended</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chicago-med-star-marlyne-barretts-estranged-husband-asked-for-support-before/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:30:23+00:00</news:publication_date>
-      <news:title>'Chicago Med' Star Marlyne Barrett's Estranged Husband Asked For Support Before Death</news:title>
     </news:news>
   </url>
   <url>
