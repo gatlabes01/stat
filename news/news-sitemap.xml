@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sen-john-kennedy-wont-rule-out-presidential-bid-if-goobers-are-running/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:05:44+00:00</news:publication_date>
+      <news:title>Sen. John Kennedy Won't Rule Out Presidential Bid if 'Goobers' Are Running</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jk-rowling-targeted-at-harry-potter-premiere-protesters-chant-blood-on-her-hands/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T15:00:16+00:00</news:publication_date>
       <news:title>4-Month-Old Baby Mauled By Raccoon: Florida Daycare Owners in Isolation in Jail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/naked-man-who-cops-say-touched-himself-outside-womans-home-identified/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:42:50+00:00</news:publication_date>
-      <news:title>Naked Man Who Cops Say Touched Himself Outside Woman's Home Identified</news:title>
     </news:news>
   </url>
   <url>
