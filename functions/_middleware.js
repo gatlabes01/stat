@@ -55,6 +55,15 @@ function isHomepageCanonical(canon, pathname) {
   return canon === "/" || canon === HOST || canon === `${HOST}/`;
 }
 
+function absolutizeSeo(html) {
+  return html
+    .replace(/rel="canonical" href="\/(?!\/)/g, `rel="canonical" href="${HOST}/`)
+    .replace(/property="og:url" content="\/(?!\/)/g, `property="og:url" content="${HOST}/`)
+    .replace(/property="og:image" content="\/(?!\/)/g, `property="og:image" content="${HOST}/`)
+    .replace(/http:\/\/detailz\.xyz/g, HOST)
+    .replace(/http:\\\/\\\/detailz\.xyz/g, "https:\\/\\/detailz.xyz");
+}
+
 function isSitemapOrFeed(pathname) {
   return (
     /\.(xml|xsl)$/i.test(pathname) ||
@@ -80,7 +89,7 @@ export async function onRequest(context) {
   if (response.status === 404) return notFound();
   if (response.status !== 200 || !type.includes("text/html")) return response;
 
-  const html = await response.text();
+  const html = absolutizeSeo(await response.text());
   const match = html.match(/rel="canonical" href="([^"]+)"/);
   const canon = match ? match[1] : "";
   if (isHomepageCanonical(canon, pathname)) return notFound();
