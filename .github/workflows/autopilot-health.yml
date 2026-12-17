@@ -2,7 +2,7 @@ name: Autopilot health check
 
 on:
   schedule:
-    - cron: "25 * * * *"
+    - cron: "10,25,40,55 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -41,6 +41,9 @@ jobs:
           echo "$body"
           echo "$body" | grep -q '"ok":true'
           echo "$body" | grep -q '"has_pat":true'
+          st=$(curl -sS --max-time 20 "https://detailz-publish-trigger.anastasiyazhugn3d.workers.dev/status")
+          echo "$st"
+          echo "$st" | grep -q '"ok":true'
 
       - name: Latest publish-sequential not failed
         env:
@@ -68,6 +71,63 @@ jobs:
           fi
           echo "::error::Latest completed publish-sequential conclusion: $conclusion"
           exit 1
+
+  nudge:
+    needs: check
+    if: needs.check.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start sequential if pipeline stale (>22 min)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          json=$(gh run list -R "${{ github.repository }}" --workflow publish-sequential.yml -L 15 \
+            --json status,conclusion,createdAt,event)
+          active=$(echo "$json" | jq -r '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="pending" or .status=="waiting")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "Sequential active; no nudge"
+            exit 0
+          fi
+          latest=$(echo "$json" | jq -r '
+            [.[] | select((.event=="repository_dispatch" or .event=="workflow_dispatch" or .event=="schedule") and .conclusion=="success")]
+            | .[0].createdAt // empty')
+          if [ -z "$latest" ]; then
+            gh workflow run "Publish news then trending (sequential)" -R "${{ github.repository }}"
+            exit 0
+          fi
+          now=$(date -u +%s)
+          ts=$(date -u -d "$latest" +%s)
+          age=$((now - ts))
+          echo "Last successful sequential ${age}s ago"
+          if [ "$age" -gt 1320 ]; then
+            gh workflow run "Publish news then trending (sequential)" -R "${{ github.repository }}"
+          fi
+
+      - name: Start index-surge if IndexNow stale (>12 min)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          json=$(gh run list -R "${{ github.repository }}" --workflow index-surge.yml -L 8 \
+            --json status,conclusion,createdAt,event)
+          active=$(echo "$json" | jq -r '[.[] | select(.status=="in_progress" or .status=="queued")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "Index surge active; no nudge"
+            exit 0
+          fi
+          latest=$(echo "$json" | jq -r '[.[] | select(.conclusion=="success")] | .[0].createdAt // empty')
+          if [ -z "$latest" ]; then
+            gh workflow run "Index surge (priority sitemap)" -R "${{ github.repository }}"
+            exit 0
+          fi
+          now=$(date -u +%s)
+          ts=$(date -u -d "$latest" +%s)
+          age=$((now - ts))
+          echo "Last index surge ${age}s ago"
+          if [ "$age" -gt 720 ]; then
+            gh workflow run "Index surge (priority sitemap)" -R "${{ github.repository }}"
+          fi
 
   recover:
     needs: check
