@@ -1,0 +1,46 @@
+name: Detailz Pages deploy (fresh headline sitemaps)
+description: Regenerate sitemap-headlines.xml then wrangler deploy
+
+inputs:
+  cloudflare_api_token:
+    description: Cloudflare API token
+    required: true
+  cloudflare_account_id:
+    description: Cloudflare account ID
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+        cache: pip
+        cache-dependency-path: publisher/requirements.txt
+
+    - shell: bash
+      run: pip install -r publisher/requirements.txt
+
+    - name: Regenerate headline sitemaps
+      shell: bash
+      env:
+        SITE_URL: https://detailz.xyz
+        REPO_ROOT: ${{ github.workspace }}
+      run: python publisher/tools/refresh_deploy_sitemaps.py
+
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "20"
+
+    - name: Prune deploy tree
+      shell: bash
+      run: |
+        python publisher/scripts/prune_pages_deploy.py "${{ github.workspace }}" "${{ runner.temp }}/detailz-pages"
+        python -c "import os; n=sum(len(f) for _,_,f in os.walk('${{ runner.temp }}/detailz-pages')); print('files', n)"
+
+    - name: Publish to Cloudflare Pages
+      shell: bash
+      run: npx wrangler@4 pages deploy "${{ runner.temp }}/detailz-pages" --project-name=stat --branch=main --commit-dirty=true
+      env:
+        CLOUDFLARE_API_TOKEN: ${{ inputs.cloudflare_api_token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare_account_id }}

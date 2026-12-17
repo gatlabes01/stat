@@ -8,12 +8,10 @@ on:
     branches: [main]
     paths:
       - sitemap-priority.xml
+      - sitemap-headlines.xml
       - news/sitemap.xml
       - trending/sitemap.xml
       - publisher/app/crawl_priority.py
-
-permissions:
-  contents: read
 
 concurrency:
   group: index-surge
@@ -44,3 +42,19 @@ jobs:
           PRIORITY_SITEMAP_CAP: "800"
           NEWS_SITEMAP_HOURS: "168"
         run: python publisher/tools/index_surge.py
+
+  deploy-live:
+    needs: surge
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: ./.github/actions/detailz-pages-deploy
+        with:
+          cloudflare_api_token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare_account_id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
