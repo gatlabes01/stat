@@ -1,11 +1,10 @@
 name: Deploy Cloudflare Pages
 
 on:
+  # Deploys are driven by publish-sequential and index-surge (avoids duplicate/cancelled runs).
   workflow_dispatch:
   repository_dispatch:
     types: [deploy-pages]
-  schedule:
-    - cron: "5,20,35,50 * * * *"
   push:
     branches: [main]
     paths:

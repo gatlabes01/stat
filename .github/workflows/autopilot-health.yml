@@ -1,0 +1,58 @@
+name: Autopilot health check
+
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Live detailz.xyz (sitemaps + robots)
+        run: |
+          set -e
+          for url in \
+            https://detailz.xyz/robots.txt \
+            https://detailz.xyz/sitemap_index.xml \
+            https://detailz.xyz/sitemap-headlines.xml; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 30 "$url")
+            echo "$url -> $code"
+            test "$code" = "200"
+          done
+
+      - name: Publish trigger Worker
+        run: |
+          set -e
+          body=$(curl -sS --max-time 20 "https://detailz-publish-trigger.anastasiyazhugn3d.workers.dev/ping")
+          echo "$body"
+          echo "$body" | grep -q '"ok":true'
+          echo "$body" | grep -q '"has_pat":true'
+
+      - name: Latest publish-sequential not failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          json=$(gh run list -R "${{ github.repository }}" --workflow publish-sequential.yml -L 3 --json status,conclusion,createdAt)
+          echo "$json"
+          active=$(echo "$json" | jq -r '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="pending" or .status=="waiting")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "Sequential run in flight; OK"
+            exit 0
+          fi
+          conclusion=$(echo "$json" | jq -r '.[0].conclusion // empty')
+          if [ "$conclusion" = "success" ]; then
+            echo "Last sequential run succeeded"
+            exit 0
+          fi
+          if [ -z "$conclusion" ] || [ "$conclusion" = "null" ]; then
+            echo "::warning::No recent sequential conclusion"
+            exit 0
+          fi
+          echo "::error::Latest completed publish-sequential conclusion: $conclusion"
+          exit 1

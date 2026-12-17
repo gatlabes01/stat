@@ -3,7 +3,8 @@ name: Publish news then trending (sequential)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "1,6,11,16,21,26,31,36,41,46,51,56 * * * *"
+    # Backup if Worker cron fails (offset 5 min from Worker at :07,:22,...).
+    - cron: "12,27,42,57 * * * *"
   repository_dispatch:
     types: [publish-sequential]
 

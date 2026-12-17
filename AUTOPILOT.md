@@ -4,14 +4,14 @@ Everything below runs without manual steps. Monitor: [gatlabes01/stat Actions](h
 
 ## Primary loop (fastest)
 
-1. **Cloudflare Worker** `detailz-publish-trigger` — every **3 minutes** → `publish-sequential` (queued, never cancelled mid-run)
+1. **Cloudflare Worker** `detailz-publish-trigger` — every **15 minutes** at `:07, :22, :37, :52` → `publish-sequential` **only if** no sequential run is queued or in progress
 2. **Publish news then trending (sequential)** — TMZ + Google Trends → git push `[CI Skip]`
 3. **Deploy** — regenerates `sitemap-headlines.xml` + priority sitemaps → Cloudflare Pages
-4. **Index pulse** — headline IndexNow (3×) → priority → ~8.5k URL full-site blast + RSS hubs
+4. **Index pulse** — headline IndexNow waves + priority URLs (full-site blast on **index-surge**)
 
-Backup: sequential cron every 5 min at `:01, :06, …`
+Backup: sequential cron at `:12, :27, :42, :57`. **Autopilot health check** hourly (:25) — live URLs, Worker PAT, last sequential not failed.
 
-**Actions UI:** One **publish-sequential** run can stay yellow **12–20 minutes** (huge repo: news ~2 min, trending ~6 min, deploy ~2 min, index ~2 min). That is normal. Old grey **cancelled** rows are from the 1-minute Worker era. Full-site IndexNow runs on **index-surge** every 3 min, not on every sequential run.
+**Actions UI:** One **publish-sequential** run can stay yellow **~12–15 minutes**. That is normal. **Cancelled** standalone **Deploy Cloudflare Pages** means sequential or index-surge already deployed (same `deploy-pages` queue). Full-site IndexNow runs on **index-surge** every 3 min.
 
 ## Ranking signals (automatic)
 
@@ -21,7 +21,7 @@ Backup: sequential cron every 5 min at `:01, :06, …`
 | `sitemap-priority.xml` | ~800 crawl-priority URLs |
 | `news/news-sitemap.xml` | Google News titles (7-day window) |
 | Index surge | Every 3 min: IndexNow + **deploy live** sitemaps |
-| Deploy Pages | Every :05/:20/:35/:50 + after every publish |
+| Deploy Pages | After sequential + index-surge (no standalone schedule) |
 | Homepage | Internal links to latest headlines |
 | Worker + feeds | PubSubHubbub on `/news/feed.xml` and `/trending/feed.xml` |
 
@@ -35,4 +35,5 @@ Recommended for second-read rewrites: `OPENAI_API_KEY`
 
 - https://detailz.xyz/sitemap-headlines.xml
 - https://detailz.xyz/sitemap_index.xml
-- Worker: `https://detailz-publish-trigger.anastasiyazhugn3d.workers.dev/ping` → `has_pat: true`
+- Worker: `.../ping` → `has_pat: true`; `.../status` → `sequential_busy`
+- Actions: **Autopilot health check** (hourly)

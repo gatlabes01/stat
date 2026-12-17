@@ -4,5 +4,5 @@ compatibility_date = "2024-11-01"
 account_id = "9902812ce46987fa915cd671de1c3808"
 
 [triggers]
-# Every 3 minutes (full sequential run needs ~4–8 min; avoid cancelling mid-pipeline).
-crons = ["2,5,8,11,14,17,20,23,26,29,32,35,38,41,44,47,50,53,56,59 * * * *"]
+# Every 15 minutes; worker skips tick if publish-sequential is queued or running (~14 min runs).
+crons = ["7,22,37,52 * * * *"]
