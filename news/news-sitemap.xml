@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/dave-portnoy-says-lebron-james-could-play-in-internet-invitational/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:19:58+00:00</news:publication_date>
+      <news:title>Dave Portnoy Says LeBron James Could Play In…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/elon-musk-sued-by-mother-who-claims-grok-instructed-son-on-how-to-die-by-suicide/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:19:19+00:00</news:publication_date>
+      <news:title>Elon Musk Sued by Mother Who Claims Grok…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/epstein-files-house-votes-to-override-president-trumps-veto/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:55:37+00:00</news:publication_date>
+      <news:title>Epstein Files: House Votes To Override…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/drake-reveals-being-7-million-in-debt-in-2011-after-adin-ross-gifts-him-jewelry/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:33:02+00:00</news:publication_date>
+      <news:title>Drake Reveals Being $7 Million in Debt in 2011…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ufc-star-tommy-mcmillen-had-suspected-cocaine-in-hand-during-overdose-cops-say/</loc>
     <news:news>
       <news:publication>
@@ -4003,72 +4047,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T17:15:09+00:00</news:publication_date>
       <news:title>Bryan Kohberger Appears in Court, Attorney's…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/melissa-mccarthy-doesnt-believe-jonbenet-ramseys-family-killed-her/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:43:32+00:00</news:publication_date>
-      <news:title>Melissa McCarthy Doesn't Believe JonBenét…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-reflects-on-failed-romance-with-britney-spears/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:32:15+00:00</news:publication_date>
-      <news:title>Justin Timberlake Reflects on Failed Romance…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-inside-the-stunning-twist-in-the-luigi-mangione-murder-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:20:50+00:00</news:publication_date>
-      <news:title>TMZ, NYP 'The Low Down:' Inside The Stunning……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/dr-faucis-personal-assistant-wanted-to-meet-kate-middleton-loved-martinis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:13:31+00:00</news:publication_date>
-      <news:title>Dr. Fauci's Personal Assistant Wanted to Meet…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ron-howard-opens-up-about-whether-hed-use-ai-in-future-films/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:35:12+00:00</news:publication_date>
-      <news:title>Ron Howard Opens Up About Whether He'd Use…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nvidia-ceo-jensen-huangs-salary-slashed-to-1-after-affair-scandal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:27:48+00:00</news:publication_date>
-      <news:title>Nvidia CEO Jensen Huang's Salary Slashed to $1…</news:title>
     </news:news>
   </url>
 </urlset>
