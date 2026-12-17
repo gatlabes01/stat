@@ -108,18 +108,59 @@ def collect_all_site_urls(repo_root: Path, site_url: str) -> list[str]:
     paths = [
         "sitemap-headlines.xml",
         "sitemap-priority.xml",
-        "news/sitemap.xml",
         "news/news-sitemap.xml",
+        "news/sitemap.xml",
+        "sitemap-trending-hot.xml",
         "trending/sitemap-hot.xml",
         "trending/sitemap.xml",
         "trending/sitemap-archive.xml",
+        "post-sitemap.xml",
+        "page-sitemap.xml",
+        "category-sitemap.xml",
+        "post_tag-sitemap.xml",
     ]
+    headline_first = parse_sitemap_locs(repo_root / "sitemap-headlines.xml")
     urls: list[str] = []
     for rel in paths:
         p = repo_root / rel
         if p.is_file():
             urls.extend(parse_sitemap_locs(p))
-    return merge_indexnow_urls(urls, [site + "/", site + "/news/", site + "/trending/"])
+    return merge_indexnow_urls(
+        headline_first,
+        urls,
+        [site + "/", site + "/news/", site + "/trending/"],
+    )
+
+
+def blast_indexnow_for_ranking(
+    site_url: str,
+    key: str | None,
+    *,
+    headline_urls: list[str],
+    priority_urls: list[str],
+    full_site_urls: list[str],
+    headline_retries: int = 2,
+) -> dict:
+    """Headline URLs first (Bing/IndexNow), then priority, then full-site batches."""
+    site = site_url.rstrip("/")
+    report: dict = {"headline_waves": [], "priority": {"skipped": True}, "full_site": {"skipped": True}}
+    if not key:
+        return report
+    headlines = merge_indexnow_urls(headline_urls)
+    if headlines:
+        for attempt in range(max(1, headline_retries)):
+            wave = submit_indexnow(site, key, headlines)
+            wave["attempt"] = attempt + 1
+            report["headline_waves"].append(wave)
+            if attempt + 1 < headline_retries:
+                time.sleep(1.5)
+    priority = merge_indexnow_urls(headlines, priority_urls)
+    if priority:
+        report["priority"] = submit_indexnow(site, key, priority)
+        time.sleep(1.0)
+    if full_site_urls:
+        report["full_site"] = submit_indexnow_batched(site, key, full_site_urls)
+    return report
 
 
 def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:

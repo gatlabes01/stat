@@ -3,7 +3,7 @@ name: Index surge (priority sitemap)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
+    - cron: "2,5,8,11,14,17,20,23,26,29,32,35,38,41,44,47,50,53,56,59 * * * *"
   push:
     branches: [main]
     paths:
@@ -38,4 +38,9 @@ jobs:
           SITE_URL: https://detailz.xyz
           REPO_ROOT: ${{ github.workspace }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_BLAST_ALL: "1"
+          INDEXNOW_HEADLINE_RETRIES: "3"
+          HEADLINE_SITEMAP_CAP: "200"
+          PRIORITY_SITEMAP_CAP: "800"
+          NEWS_SITEMAP_HOURS: "168"
         run: python publisher/tools/index_surge.py

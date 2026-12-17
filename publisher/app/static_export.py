@@ -22,6 +22,7 @@ from app.format_dates import (
 from app.faq_util import faq_to_schema, news_faq_fallback, parse_faq_json
 from app.htmltext import decode_html_text
 from app.crawl_priority import (
+    bump_sitemap_index_lastmods,
     ensure_sitemap_index_priority,
     refresh_homepage_latest,
     refresh_root_priority_sitemap,
@@ -123,8 +124,15 @@ def _ensure_news_sitemap_index(repo_root: Path, lastmod: str) -> None:
             path.write_text(text, encoding="utf-8")
 
 
+def _news_sitemap_hours() -> int:
+    try:
+        return max(24, int(__import__("os").environ.get("NEWS_SITEMAP_HOURS", "168")))
+    except ValueError:
+        return 168
+
+
 def _write_google_news_sitemap(story_rows: list[dict], news_out: Path) -> None:
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=_news_sitemap_hours())
     lines: list[str] = []
     pub_name = escape_xml_text(SETTINGS.site_name)
     for s in story_rows:
@@ -363,15 +371,25 @@ def export_static_site(export_dir: Path | None = None) -> dict:
         f"  <url><loc>{_abs_url('/')}</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>"
     ]
     seen_slugs = set()
+    fresh_cutoff = datetime.now(timezone.utc) - timedelta(hours=_news_sitemap_hours())
+    rank = 0
     for slug, published_at, enriched_at in slugs:
         if not slug or slug in _SKIP_STORY_DIRS or slug in seen_slugs:
             continue
         seen_slugs.add(slug)
+        rank += 1
         lastmod = _sitemap_lastmod(published_at, enriched_at)
         loc = _abs_url(f"/{slug}/")
+        dt = parse_utc(published_at)
+        if rank <= 40 or (dt and dt >= fresh_cutoff):
+            cf, pri = "hourly", "0.95"
+        elif rank <= 200:
+            cf, pri = "daily", "0.85"
+        else:
+            cf, pri = "weekly", "0.8"
         sitemap_urls.append(
             f"  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod>"
-            f"<changefreq>weekly</changefreq><priority>0.8</priority></url>"
+            f"<changefreq>{cf}</changefreq><priority>{pri}</priority></url>"
         )
     # Older stories stay on disk after they drop out of the database.
     # They still need a sitemap URL or Google never discovers them.
@@ -434,6 +452,7 @@ def export_static_site(export_dir: Path | None = None) -> dict:
     refresh_root_priority_sitemap(repo_root)
     update_root_robots(repo_root)
     ensure_sitemap_index_priority(repo_root, lastmod_day)
+    bump_sitemap_index_lastmods(repo_root, lastmod_day)
     refresh_homepage_latest(repo_root)
     (news_out / "publish-meta.json").write_text(
         json.dumps(

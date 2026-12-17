@@ -71,7 +71,11 @@ def main() -> int:
         log.info("Instant pulse (%s, %s urls): %s", kind, len(urls), instant)
 
     surge = run_index_surge(repo_root)
-    log.info("Index surge: url_count=%s", surge.get("url_count"))
+    log.info(
+        "Index surge: headlines=%s full_site=%s",
+        surge.get("headline_count"),
+        surge.get("full_site_count"),
+    )
     try:
         pulse_path.unlink(missing_ok=True)
     except OSError:

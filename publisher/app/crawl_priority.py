@@ -11,13 +11,12 @@ from pathlib import Path
 from app.config import SETTINGS
 from app.format_dates import parse_utc
 from app.seo_ping import (
+    blast_indexnow_for_ranking,
     collect_all_site_urls,
     merge_indexnow_urls,
     parse_sitemap_locs,
     ping_pubsubhubbub,
     ping_sitemaps,
-    submit_indexnow,
-    submit_indexnow_batched,
 )
 
 
@@ -38,11 +37,15 @@ def hot_traffic_threshold() -> int:
 
 
 def priority_sitemap_cap() -> int:
-    return max(100, int(os.environ.get("PRIORITY_SITEMAP_CAP", "600")))
+    return max(100, int(os.environ.get("PRIORITY_SITEMAP_CAP", "800")))
 
 
 def headline_sitemap_cap() -> int:
-    return max(50, int(os.environ.get("HEADLINE_SITEMAP_CAP", "120")))
+    return max(50, int(os.environ.get("HEADLINE_SITEMAP_CAP", "200")))
+
+
+def news_sitemap_hours() -> int:
+    return max(24, int(os.environ.get("NEWS_SITEMAP_HOURS", "168")))
 
 
 def topic_published_at(topic: dict, published_by_slug: dict[str, str]) -> datetime | None:
@@ -338,6 +341,21 @@ def update_root_robots(repo_root: Path) -> None:
     path.write_text(text.rstrip() + "\n" + "\n".join(missing) + "\n", encoding="utf-8")
 
 
+def bump_sitemap_index_lastmods(repo_root: Path, lastmod: str) -> None:
+    """Refresh every child sitemap lastmod so Google/Bing refetch the index."""
+    path = repo_root / "sitemap_index.xml"
+    if not path.is_file():
+        return
+    text = path.read_text(encoding="utf-8")
+    text = re.sub(
+        r"(<sitemap>\s*<loc>[^<]+</loc>\s*<lastmod>)[^<]+(</lastmod>)",
+        rf"\g<1>{lastmod}\2",
+        text,
+        flags=re.I,
+    )
+    path.write_text(text, encoding="utf-8")
+
+
 def _ensure_sitemap_loc(repo_root: Path, loc: str, lastmod: str) -> None:
     """Add a child sitemap, or refresh its lastmod so Google refetches it."""
     path = repo_root / "sitemap_index.xml"
@@ -403,10 +421,11 @@ def refresh_homepage_latest(repo_root: Path) -> None:
         return True
 
     for rel, limit in (
-        ("trending/sitemap-hot.xml", 18),
-        ("news/news-sitemap.xml", 8),
-        ("news/sitemap.xml", 6),
-        ("trending/sitemap.xml", 6),
+        ("sitemap-headlines.xml", 24),
+        ("trending/sitemap-hot.xml", 20),
+        ("news/news-sitemap.xml", 16),
+        ("news/sitemap.xml", 12),
+        ("trending/sitemap.xml", 12),
     ):
         path = repo_root / rel
         if not path.is_file():
@@ -444,13 +463,17 @@ def refresh_homepage_latest(repo_root: Path) -> None:
 
 
 def run_index_surge(repo_root: Path) -> dict:
-    """IndexNow the priority list only. The archive stays in the sitemap index for Google."""
+    """Rebuild strongest sitemaps, homepage links, IndexNow waves, feeds."""
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     refresh_root_priority_sitemap(repo_root)
     refresh_homepage_latest(repo_root)
+    bump_sitemap_index_lastmods(repo_root, today)
+    ensure_sitemap_index_priority(repo_root, today)
+
     priority_path = repo_root / "sitemap-priority.xml"
-    urls = parse_sitemap_locs(priority_path)
+    priority_urls = parse_sitemap_locs(priority_path)
     site = SETTINGS.site_url.rstrip("/")
-    report: dict = {"url_count": len(urls), "indexnow": {"skipped": True}, "sitemap_ping": {}}
+    report: dict = {"priority_url_count": len(priority_urls), "sitemap_ping": {}}
     headline_urls = (
         parse_sitemap_locs(repo_root / "sitemap-headlines.xml")
         if (repo_root / "sitemap-headlines.xml").is_file()
@@ -461,30 +484,33 @@ def run_index_surge(repo_root: Path) -> dict:
         if (repo_root / "trending" / "sitemap-hot.xml").is_file()
         else []
     )
-    index_urls = merge_indexnow_urls(headline_urls, hot_urls, urls)
-    if SETTINGS.indexnow_key and index_urls:
-        report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, index_urls)
-        if hot_urls:
-            report["indexnow_hot"] = submit_indexnow(site, SETTINGS.indexnow_key, hot_urls)
+    full_urls: list[str] = []
+    if os.environ.get("INDEXNOW_BLAST_ALL", "1").lower() in ("1", "true", "yes"):
+        full_urls = collect_all_site_urls(repo_root, site)
+
+    retries = int(os.environ.get("INDEXNOW_HEADLINE_RETRIES", "2"))
+    report["indexnow"] = blast_indexnow_for_ranking(
+        site,
+        SETTINGS.indexnow_key,
+        headline_urls=merge_indexnow_urls(headline_urls, hot_urls),
+        priority_urls=merge_indexnow_urls(priority_urls),
+        full_site_urls=full_urls,
+        headline_retries=retries,
+    )
     ping_targets = [
         f"{site}/sitemap_index.xml",
         f"{site}/sitemap-headlines.xml",
         f"{site}/sitemap-priority.xml",
+        f"{site}/news/news-sitemap.xml",
         f"{site}/news/sitemap.xml",
         f"{site}/trending/sitemap-hot.xml",
         f"{site}/trending/sitemap.xml",
         f"{site}/trending/sitemap-archive.xml",
-        f"{site}/sitemap_index.xml",
+        f"{site}/sitemap-trending-hot.xml",
     ]
-    if (repo_root / "news" / "news-sitemap.xml").is_file():
-        ping_targets.insert(2, f"{site}/news/news-sitemap.xml")
     report["sitemap_ping"] = ping_sitemaps(ping_targets)
     report["pubsub_trending"] = ping_pubsubhubbub(f"{site}/trending/feed.xml")
     report["pubsub_news"] = ping_pubsubhubbub(f"{site}/news/feed.xml")
-    if os.environ.get("INDEXNOW_BLAST_ALL", "1").lower() in ("1", "true", "yes"):
-        all_urls = collect_all_site_urls(repo_root, site)
-        if SETTINGS.indexnow_key and all_urls:
-            report["indexnow_full_site"] = submit_indexnow_batched(
-                site, SETTINGS.indexnow_key, all_urls
-            )
+    report["headline_count"] = len(headline_urls)
+    report["full_site_count"] = len(full_urls)
     return report
