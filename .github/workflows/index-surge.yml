@@ -1,6 +1,7 @@
 name: Index surge (priority sitemap)
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "8,23,38,53 * * * *"
   push:
