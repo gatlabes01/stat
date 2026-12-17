@@ -30,6 +30,7 @@ load_dotenv(ROOT / ".env")
 from app.cloudflare_deploy import deploy_to_cloudflare  # noqa: E402
 from app.config import SETTINGS  # noqa: E402
 from app.git_publish import publish_to_github  # noqa: E402
+from app.publish_pulse import write_publish_pulse  # noqa: E402
 from app.static_export import export_static_site  # noqa: E402
 from app.sync import sync_tmz  # noqa: E402
 
@@ -92,9 +93,10 @@ def run_once(*, deploy: str) -> None:
                 fresh.append(s)
         pub = publish_to_github(
             new_slugs=fresh,
-            breaking_slugs=list(sync_result.get("new_slugs") or []),
+            breaking_slugs=fresh,
         )
         if pub.get("pushed"):
+            write_publish_pulse(kind="news", fresh_slugs=fresh)
             log.info("Pushed to %s/%s", pub["remote"], pub["branch"])
             log.info("Instant index (breaking=%s): %s", pub.get("breaking_count"), pub.get("instant_index"))
         else:

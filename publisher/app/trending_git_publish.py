@@ -17,6 +17,7 @@ from app.seo_ping import (
 )
 from app.git_keep import git_add_keep
 from app.paths import project_root
+from app.publish_pulse import defer_instant_index
 from app.trending_export import _abs_url, trending_root_dir
 
 
@@ -113,25 +114,32 @@ def publish_trending_to_github(
     if last_err:
         raise RuntimeError(last_err)
 
-    ping = ping_sitemap(_abs_url("/sitemap.xml"))
-    ping["pubsub"] = ping_pubsubhubbub(_abs_url("/feed.xml"))
-    ping.update(
-        {f"hub_{k}": v for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()}
-    )
-    indexnow = {"skipped": True}
-    if SETTINGS.indexnow_key:
-        host = SETTINGS.site_url.rstrip("/")
-        fresh = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
-        hot_map = parse_sitemap_locs(trend_dir / "sitemap-hot.xml")
-        from_sitemap = parse_sitemap_locs(trend_dir / "sitemap.xml")
-        urls = merge_indexnow_urls([_abs_url("/")], fresh, hot_map, from_sitemap)
-        if urls:
-            indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
-            if fresh:
-                time.sleep(max(0.0, float(SETTINGS.instant_index_deploy_wait_seconds)))
-                indexnow["retry"] = submit_indexnow(host, SETTINGS.indexnow_key, fresh)
+    ping: dict = {}
+    indexnow = {"skipped": True, "deferred": defer_instant_index()}
+    surge: dict = {"skipped": True}
+    if not defer_instant_index():
+        ping = ping_sitemap(_abs_url("/sitemap.xml"))
+        ping["pubsub"] = ping_pubsubhubbub(_abs_url("/feed.xml"))
+        ping.update(
+            {
+                f"hub_{k}": v
+                for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()
+            }
+        )
+        if SETTINGS.indexnow_key:
+            host = SETTINGS.site_url.rstrip("/")
+            fresh_urls = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
+            hot_map = parse_sitemap_locs(trend_dir / "sitemap-hot.xml")
+            from_sitemap = parse_sitemap_locs(trend_dir / "sitemap.xml")
+            urls = merge_indexnow_urls([_abs_url("/")], fresh_urls, hot_map, from_sitemap)
+            if urls:
+                indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
+                if fresh_urls:
+                    time.sleep(max(0.0, float(SETTINGS.instant_index_deploy_wait_seconds)))
+                    indexnow["retry"] = submit_indexnow(host, SETTINGS.indexnow_key, fresh_urls)
+                indexnow["deferred"] = False
 
-    surge = run_index_surge(root)
+        surge = run_index_surge(root)
 
     return {
         "pushed": True,

@@ -16,6 +16,7 @@ from app.seo_ping import (
 )
 from app.crawl_priority import run_index_surge
 from app.paths import project_root
+from app.publish_pulse import defer_instant_index
 from app.static_export import _abs_url, news_root_dir
 
 
@@ -136,26 +137,30 @@ def publish_to_github(
     article_urls = [_abs_url(f"/{s}/") for s in breaking if s]
     feed_url = _abs_url("/feed.xml")
 
-    instant: dict = {"skipped": True}
-    if article_urls:
-        instant = notify_instant_news_release(
-            site_url=SETTINGS.site_url,
-            indexnow_key=SETTINGS.indexnow_key,
-            article_urls=article_urls,
-            feed_url=feed_url,
-            sitemap_urls=sitemap_urls,
-            deploy_wait_seconds=SETTINGS.instant_index_deploy_wait_seconds,
-            retry_attempts=2,
-        )
-    elif SETTINGS.indexnow_key:
-        from_sitemap = parse_sitemap_locs(news_dir / "sitemap.xml")
-        urls = merge_indexnow_urls([_abs_url("/")], from_sitemap)
-        if urls:
-            instant = {
-                "indexnow_full": submit_indexnow(SETTINGS.site_url, SETTINGS.indexnow_key, urls)
-            }
+    instant: dict = {"skipped": True, "deferred": defer_instant_index()}
+    surge: dict = {"skipped": True}
+    if not defer_instant_index():
+        if article_urls:
+            instant = notify_instant_news_release(
+                site_url=SETTINGS.site_url,
+                indexnow_key=SETTINGS.indexnow_key,
+                article_urls=article_urls,
+                feed_url=feed_url,
+                sitemap_urls=sitemap_urls,
+                deploy_wait_seconds=SETTINGS.instant_index_deploy_wait_seconds,
+                retry_attempts=2,
+            )
+            instant["deferred"] = False
+        elif SETTINGS.indexnow_key:
+            from_sitemap = parse_sitemap_locs(news_dir / "sitemap.xml")
+            urls = merge_indexnow_urls([_abs_url("/")], from_sitemap)
+            if urls:
+                instant = {
+                    "indexnow_full": submit_indexnow(SETTINGS.site_url, SETTINGS.indexnow_key, urls),
+                    "deferred": False,
+                }
 
-    surge = run_index_surge(root)
+        surge = run_index_surge(root)
 
     return {
         "pushed": True,

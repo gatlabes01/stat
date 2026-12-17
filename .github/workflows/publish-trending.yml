@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publish-trending
@@ -21,6 +22,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.mark.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,8 +86,78 @@ jobs:
           TRENDING_SITEMAP_CAP: "250"
           TRENDING_HOT_SITEMAP_CAP: "100"
           HOT_TRAFFIC_SCORE: "1200"
-          INDEXNOW_BLAST_ALL: "1"
+          DEFER_INSTANT_INDEX: "1"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python publisher/tools/trending_publisher.py --deploy github
+
+      - name: Mark deploy needed
+        id: mark
+        run: |
+          if [ -f .detailz-pulse.json ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: steps.mark.outputs.deploy == 'true'
+        with:
+          name: detailz-pulse-trending
+          path: .detailz-pulse.json
+          retention-days: 1
+
+  deploy:
+    needs: publish
+    if: needs.publish.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Prune deploy tree
+        run: |
+          python publisher/scripts/prune_pages_deploy.py "${{ github.workspace }}" "${{ runner.temp }}/detailz-pages"
+          python -c "import os; n=sum(len(f) for _,_,f in os.walk('${{ runner.temp }}/detailz-pages')); print('files', n)"
+
+      - name: Publish to Cloudflare Pages
+        run: npx wrangler@4 pages deploy "${{ runner.temp }}/detailz-pages" --project-name=stat --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  index-pulse:
+    needs: [publish, deploy]
+    if: needs.publish.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: detailz-pulse-trending
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: publisher/requirements.txt
+
+      - run: pip install -r publisher/requirements.txt
+
+      - name: IndexNow after live deploy
+        env:
+          SITE_URL: https://detailz.xyz
+          REPO_ROOT: ${{ github.workspace }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_BLAST_ALL: "1"
+        run: python publisher/tools/post_deploy_pulse.py

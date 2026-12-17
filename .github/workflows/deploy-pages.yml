@@ -2,6 +2,8 @@ name: Deploy Cloudflare Pages
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [deploy-pages]
   schedule:
     - cron: "5,20,35,50 * * * *"
   push:

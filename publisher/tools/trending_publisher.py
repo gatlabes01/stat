@@ -24,6 +24,7 @@ from dotenv import load_dotenv
 
 load_dotenv(ROOT / ".env")
 
+from app.publish_pulse import write_publish_pulse  # noqa: E402
 from app.trending_export import export_trending_site  # noqa: E402
 from app.trending_git_publish import publish_trending_to_github  # noqa: E402
 from app.trending_sync import sync_trending  # noqa: E402
@@ -54,6 +55,7 @@ def run_once(*, deploy: str) -> None:
             drop_slugs=export_result.get("dropped_no_thumb") or [],
         )
         if pub.get("pushed"):
+            write_publish_pulse(kind="trending", fresh_slugs=urls)
             log.info("Pushed: %s", pub.get("commit_message"))
             log.info("Sitemap ping: %s", pub.get("sitemap_ping"))
             log.info("IndexNow: %s", pub.get("indexnow"))

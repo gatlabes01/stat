@@ -3,7 +3,7 @@ name: Index surge (priority sitemap)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "8,23,38,53 * * * *"
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   push:
     branches: [main]
     paths:
