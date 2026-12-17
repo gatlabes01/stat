@@ -1,12 +1,33 @@
-# Stay under the Cloudflare Pages 20,000 file limit.
-# These paths are not requested by the live pages.
+# Cloudflare Pages hard limit: 20,000 files per deployment.
+# These paths are not needed for live detailz.xyz HTML.
+
 publisher/
 workers/
 .github/
-wp-includes/blocks/
-wp-includes/images/
-wp-includes/css/
-wp-includes/fonts/
+
+wp-includes/
+
+wp-content/cache/
+wp-content/uploads/2020/
+wp-content/uploads/2021/
+wp-content/uploads/2022/
+wp-content/uploads/2023/
+wp-content/uploads/2024/01/
+wp-content/uploads/2024/02/
+wp-content/uploads/2024/03/
+
+# Extra TMZ gallery images; pages use 01.webp only
+news/media/**/02.*
+news/media/**/03.*
+news/media/**/04.*
+news/media/**/05.*
+news/media/**/06.*
+news/media/**/07.*
+news/media/**/08.*
+news/media/**/09.*
+
+__pycache__/
+*.pyc
 *.py
 *.ps1
 *.db
