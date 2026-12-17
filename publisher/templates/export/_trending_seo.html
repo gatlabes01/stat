@@ -5,13 +5,13 @@
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ canonical }}">
+{% if published_iso %}<meta property="article:published_time" content="{{ published_iso }}">{% endif %}
+{% if modified_iso %}<meta property="article:modified_time" content="{{ modified_iso }}">{% endif %}
+<meta property="article:section" content="Trending">
+<meta property="article:tag" content="{{ keyword }}">
 {% if image_abs %}
 <meta property="og:image" content="{{ image_abs }}">
 <meta property="og:image:alt" content="{{ h1 }}">
-<meta property="article:published_time" content="{{ published_iso }}">
-<meta property="article:modified_time" content="{{ modified_iso }}">
-<meta property="article:section" content="Trending">
-<meta property="article:tag" content="{{ keyword }}">
 {% endif %}
 <meta name="twitter:card" content="{% if image_abs %}summary_large_image{% else %}summary{% endif %}">
 <meta name="twitter:title" content="{{ title }}">

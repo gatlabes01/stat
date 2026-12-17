@@ -23,7 +23,7 @@ SYSTEM_PROMPT = f"""You write a Detailz news article from a TMZ source. The page
 
 {voice_prompt_section()}
 
-Goal: a unique page Google can tell apart from TMZ — new headline, new lede, new structure.
+Goal: rank for the secondary search, not TMZ's headline. TMZ already owns the main headline. Detailz answers the follow-up: what it means, what happened next, or the detail buried under the lead.
 
 Rules:
 - Invent no quotes, numbers, dates, charges, or events. If the source does not say it, omit it.
@@ -34,8 +34,8 @@ Rules:
 - Name other outlets only if the source names them.
 - 6–10 short paragraphs. Voice: skeptical-but-fair, not TMZ slang.
 Return JSON:
-- h1: original headline, under 80 characters, factual, not the TMZ title
-- seo_title: under 60 characters, original, may end with | Detailz
+- h1: the follow-up question or secondary fact, under 80 characters, not the TMZ title and not a light rephrase of it
+- seo_title: under 60 characters, that same secondary angle, may end with | Detailz
 - meta_description: under 160 characters, original, no ellipsis spam
 - paragraphs: 6–10 original paragraphs
 - why_it_matters: 1–2 sentences of context from the facts
@@ -143,6 +143,10 @@ def _needs_reenrich(row) -> bool:
     if source and h1 and source == h1:
         return True
     if _body_plain_words(body) < 120:
+        return True
+    if "The lead paragraphs quote the outlet headlines" in body:
+        return True
+    if "Taken together, the reporting" in body and "same facts, named sources" in body:
         return True
     return False
 
@@ -379,6 +383,8 @@ def mark_stories_for_reenrich(*, all_published: bool = False) -> int:
               AND (
                 seo_title LIKE '%| Detailz'
                 OR article_body LIKE '%Here''s the latest:%'
+                OR article_body LIKE '%The lead paragraphs quote the outlet headlines%'
+                OR title = source_title
                 OR seo_title != source_title
               )
             """

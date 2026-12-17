@@ -11,6 +11,7 @@ from app.seo_ping import (
     ensure_indexnow_key_file,
     merge_indexnow_urls,
     parse_sitemap_locs,
+    ping_pubsubhubbub,
     ping_sitemap,
     submit_indexnow,
 )
@@ -105,6 +106,7 @@ def publish_trending_to_github(
         raise RuntimeError(last_err)
 
     ping = ping_sitemap(_abs_url("/sitemap.xml"))
+    ping["pubsub"] = ping_pubsubhubbub(_abs_url("/feed.xml"))
     ping.update(
         {f"hub_{k}": v for k, v in ping_sitemap(f"{SETTINGS.site_url.rstrip('/')}/sitemap_index.xml").items()}
     )

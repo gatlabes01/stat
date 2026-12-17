@@ -258,6 +258,11 @@ def export_static_site(export_dir: Path | None = None) -> dict:
         for key in ("title", "seo_title", "meta_description", "source_title"):
             if story.get(key):
                 story[key] = decode_html_text(story[key])
+        src = (story.get("source_title") or "").strip().lower()
+        tit = (story.get("title") or "").strip().lower()
+        seo = (story.get("seo_title") or "").strip()
+        if src and tit and src == tit and seo:
+            story["title"] = seo.replace(" | Detailz", "").replace("| Detailz", "").strip()
         story["article_body"] = _rewrite_body(decode_html_text(story.get("article_body") or ""))
         slug = story["slug"]
         if not slug or slug in _SKIP_STORY_DIRS:

@@ -23,7 +23,7 @@ from app.crawl_priority import (
 )
 from app.seo_ping import ensure_indexnow_key_file
 from app.sync import COPYRIGHT_NOTICE
-from app.trending_enrich import _faq_fallback, _faq_to_schema
+from app.trending_enrich import _faq_fallback, _faq_to_schema, refresh_topic_body
 from app.trending_links import pick_cluster_topics, pick_related_topics, pick_topic_tags
 from app.trending_titles import apply_polished_titles
 def export_root() -> Path:
@@ -139,18 +139,19 @@ def _topics_on_disk(trend_out: Path, known_slugs: set[str]) -> list[dict]:
         ts = datetime.fromtimestamp(idx.stat().st_mtime, tz=timezone.utc).strftime(
             "%Y-%m-%dT%H:%M:%S+00:00"
         )
-        extras.append(
-            {
-                "slug": child.name,
-                "keyword": child.name.replace("-", " "),
-                "h1": title,
-                "display_title": title,
-                "meta_description": "",
-                "published_at": ts,
-                "published_label": format_story_date(ts),
-                "published_iso": to_iso8601(ts),
-            }
-        )
+        stub = {
+            "slug": child.name,
+            "keyword": child.name.replace("-", " "),
+            "source_links": "[]",
+            "h1": title,
+            "display_title": title,
+            "meta_description": "",
+            "published_at": ts,
+            "published_label": format_story_date(ts),
+            "published_iso": to_iso8601(ts),
+        }
+        apply_polished_titles(stub)
+        extras.append(stub)
     return extras
 
 
@@ -223,7 +224,7 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
             topic["image_url_abs"] = ""
         topic["published_label"] = format_story_date(topic.get("published_at"))
         topic["published_iso"] = to_iso8601(topic.get("published_at"))
-        apply_polished_titles(topic)
+        refresh_topic_body(topic)
         for key in (
             "display_title",
             "h1",
@@ -246,7 +247,7 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
                 sources = []
             faq_raw = _faq_fallback(topic["keyword"], sources if isinstance(sources, list) else [])
         topic["faq_schema"] = _faq_to_schema(faq_raw)
-        topic["modified_iso"] = topic["published_iso"]
+        topic["modified_iso"] = to_iso8601(datetime.now(timezone.utc))
 
         stories_for_index.append(topic)
 
@@ -304,8 +305,6 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
             if s["slug"] != slug
         ][:8]
         canonical = _abs_url(f"/{slug}/")
-        if not (topic.get("article_body") or (dest / "index.html").is_file()):
-            continue
         if not topic.get("article_body"):
             continue
         dest.mkdir(parents=True, exist_ok=True)

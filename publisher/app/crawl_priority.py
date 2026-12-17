@@ -146,6 +146,8 @@ def update_root_robots(repo_root: Path) -> None:
     path = repo_root / "robots.txt"
     extras = [
         f"Sitemap: {site}/sitemap-priority.xml",
+        f"Sitemap: {site}/news/sitemap.xml",
+        f"Sitemap: {site}/trending/sitemap.xml",
         f"Sitemap: {site}/trending/sitemap-archive.xml",
     ]
     if not path.is_file():
@@ -159,14 +161,17 @@ def update_root_robots(repo_root: Path) -> None:
 
 
 def _ensure_sitemap_loc(repo_root: Path, loc: str, lastmod: str) -> None:
+    """Add a child sitemap, or refresh its lastmod so Google refetches it."""
     path = repo_root / "sitemap_index.xml"
     if not path.is_file():
         return
     text = path.read_text(encoding="utf-8")
-    if loc in text:
-        return
-    entry = (
-        f"\t<sitemap>\n\t\t<loc>{loc}</loc>\n\t\t<lastmod>{lastmod}</lastmod>\n\t</sitemap>\n"
+    entry = f"\t<sitemap>\n\t\t<loc>{loc}</loc>\n\t\t<lastmod>{lastmod}</lastmod>\n\t</sitemap>\n"
+    text = re.sub(
+        rf"<sitemap>\s*<loc>\s*{re.escape(loc)}\s*</loc>.*?</sitemap>\s*",
+        "",
+        text,
+        flags=re.S,
     )
     if "</sitemapindex>" not in text:
         return
@@ -177,10 +182,16 @@ def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
     site = _public_site()
     if not site:
         return
-    _ensure_sitemap_loc(repo_root, f"{site}/sitemap-priority.xml", lastmod)
-    archive = repo_root / "trending" / "sitemap-archive.xml"
-    if archive.is_file():
-        _ensure_sitemap_loc(repo_root, f"{site}/trending/sitemap-archive.xml", lastmod)
+    for rel in (
+        "/sitemap-priority.xml",
+        "/news/sitemap.xml",
+        "/news/news-sitemap.xml",
+        "/trending/sitemap.xml",
+        "/trending/sitemap-archive.xml",
+        "/gta6/sitemap.xml",
+    ):
+        if (repo_root / rel.lstrip("/")).is_file():
+            _ensure_sitemap_loc(repo_root, f"{site}{rel}", lastmod)
 
 
 def refresh_homepage_latest(repo_root: Path) -> None:

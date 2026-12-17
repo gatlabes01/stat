@@ -21,15 +21,12 @@
           <div class="entry-meta"><div class="meta-item date"><span class="updated">{{ topic['published_label'] }}</span></div></div>
           {% endif %}
         </header>
-        {{ adsense_unit() }}
+        <div class="entry-headline"><p>{{ description }}</p></div>
         {% if topic['image_url'] %}
         <div class="meta-image meta-image-single">
           <img width="780" height="405" src="{{ topic['image_url'] }}" alt="{{ h1 }}" loading="eager" class="attachment-vce-lay-a size-vce-lay-a wp-post-image">
         </div>
-        {{ adsense_unit() }}
         {% endif %}
-        <div class="entry-headline"><p>{{ deck }}</p></div>
-        {{ adsense_unit() }}
         <div class="entry-content">
           {{ topic['article_body']|safe }}
           {% if tag_links %}

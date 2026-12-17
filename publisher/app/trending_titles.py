@@ -56,47 +56,58 @@ def _short_angle(news_title: str, max_words: int = 9) -> str:
     return t
 
 
-def human_seo_title(keyword: str, news_titles: list[str]) -> str:
+def _secondary_angle(keyword: str, news_titles: list[str]) -> str:
+    """Title for the follow-up query, not the headline every outlet already ranks for."""
     subj = smart_display(keyword)
-    if news_titles:
-        angle = _short_angle(news_titles[0], 8)
-        base = f"{subj}: {angle}" if len(f"{subj}: {angle}") <= 54 else f"{subj}: {angle[:40].rsplit(' ', 1)[0]}…"
-        return f"{base} | Detailz"
-    return f"{subj} | Detailz"
+    primary = _clean_news_line(news_titles[0]).lower() if news_titles else ""
+    for title in news_titles[1:]:
+        angle = _short_angle(title, 8)
+        if angle and angle.lower() not in primary:
+            base = f"{subj}: {angle}"
+            return base if len(base) <= 70 else f"{subj}: {angle[:48].rsplit(' ', 1)[0]}"
+    return f"{subj} follow-up"
+
+
+def human_seo_title(keyword: str, news_titles: list[str]) -> str:
+    suffix = " | Detailz"
+    base = _secondary_angle(keyword, news_titles)
+    limit = 60 - len(suffix)
+    if len(base) > limit:
+        base = base[:limit].rsplit(" ", 1)[0]
+    return f"{base}{suffix}"
 
 
 def human_h1(keyword: str, news_titles: list[str]) -> str:
-    subj = smart_display(keyword)
-    if news_titles:
-        return f"{subj}: {_short_angle(news_titles[0], 10)}"
-    return subj
+    return _secondary_angle(keyword, news_titles)
 
 
 def human_list_title(keyword: str, news_titles: list[str]) -> str:
-    subj = smart_display(keyword)
-    if news_titles:
-        return f"{subj}: {_short_angle(news_titles[0], 7)}"
-    return subj
+    return _secondary_angle(keyword, news_titles)
 
 
 def human_meta_description(keyword: str, news_titles: list[str]) -> str:
-    if news_titles:
-        text = _clean_news_line(news_titles[0])
+    subj = smart_display(keyword)
+    if len(news_titles) > 1:
+        text = f"Beyond the main headline on {subj}: {_clean_news_line(news_titles[1])}"
+    elif news_titles:
+        text = f"What the follow-up reports add about {subj}."
     else:
-        text = f"Coverage and updates on {smart_display(keyword)}."
+        text = f"What else is being reported about {subj}."
     return re.sub(r"\s+", " ", text)[:160]
 
 
 def human_list_deck(keyword: str, news_titles: list[str]) -> str:
-    """Hub excerpt: lead headline + optional second angle (not SEO boilerplate)."""
-    if not news_titles:
-        return f"Reports and updates on {smart_display(keyword)}."
-    lead = _clean_news_line(news_titles[0])
+    """Visible lede matches the secondary query, then names the main headline."""
+    subj = smart_display(keyword)
     if len(news_titles) > 1:
-        extra = _short_angle(news_titles[1], 18)
-        text = f"{lead} Also in the mix: {extra}"
+        text = (
+            f"What else is being reported about {subj}: {_clean_news_line(news_titles[1])} "
+            f"The main headline was {_clean_news_line(news_titles[0])}."
+        )
+    elif news_titles:
+        text = f"What the reports add about {subj}. The main headline: {_clean_news_line(news_titles[0])}."
     else:
-        text = lead
+        text = f"What else is being reported about {subj}."
     return re.sub(r"\s+", " ", text)[:300]
 
 

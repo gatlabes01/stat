@@ -25,12 +25,13 @@ def trending_system_prompt() -> str:
 
 {voice_prompt_section()}
 
-Goal: a page that is useful even if the reader already saw one headline — compare sources, do not clone them.
+Goal: rank for the follow-up search, not the primary headline. The first outlet headline is already ranking. This page answers the next question a reader types: what else was reported, who else is involved, what is still unclear.
 
 Rules:
 - Use ALL provided headlines. Name each outlet.
 - Use ONLY facts implied by those headlines. No invented quotes, scores, dates, or drama.
-- Structure: (1) original lede stating the situation, (2) what outlets agree on, (3) where headlines diverge, (4) what is still unconfirmed.
+- The H1 and first sentence must NOT repeat the first headline. Lead with the second report or with what the accounts disagree on.
+- Structure: (1) the follow-up, (2) the original headline only as a cited source, (3) where later reports add a fact, (4) what is still unconfirmed.
 - Never mention Google, search volume, trending, AI, or "people are searching".
 - Banned phrases: rundown, news cycle, catch up quickly, smart move, traction, puzzle pieces.
 - Use the display keyword naturally at least twice.
@@ -119,11 +120,18 @@ def _fallback_paragraphs(item: TrendItem) -> list[str]:
 
     if item.news:
         lead = item.news[0]
+        later = item.news[1] if len(item.news) > 1 else None
+        if later and later.title:
+            paras.append(
+                f"The follow-up on {name} is {_strip_google_jargon(later.title).rstrip('.')}."
+                + (f" ({later.source})" if later.source else "")
+            )
         paras.append(
-            f"{name}: {_strip_google_jargon(lead.title).rstrip('.')}."
-            + (f" ({lead.source})" if lead.source else "")
+            f"The main headline, from {lead.source or 'the first report'}: "
+            f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
         )
-        for n in item.news[1:5]:
+        quoted = item.news[2:5] if later and later.title else item.news[1:5]
+        for n in quoted:
             if not n.title:
                 continue
             label = n.source or "Another outlet"
@@ -298,7 +306,7 @@ def refresh_topic_body(topic: dict) -> dict:
     topic["seo_keywords"] = ", ".join(
         dict.fromkeys([topic.get("keyword") or "", *(extra.split(", ") if extra else [])])
     )[:500]
-    return topic
+    return apply_polished_titles(topic)
 
 
 def build_article(item: TrendItem, image_url: str | None) -> dict[str, Any]:

@@ -2,7 +2,8 @@
 {% from "export/_adsense.html" import adsense_unit %}
 {% from "export/_seo.html" import article_seo_head %}
 {% set page_title = story['seo_title'] or story['title'] %}
-{% set h1 = story['title'] or page_title %}
+{% set raw_h1 = story['title'] or page_title %}
+{% set h1 = page_title|replace(' | Detailz', '') if story['source_title'] and raw_h1 == story['source_title'] else raw_h1 %}
 {% set description = story['meta_description_short'] or story['meta_description'] or page_title %}
 {% set seo = article_seo_head(page_title, h1, description, canonical, story['image_url_abs'] or '', story['published_iso'], story['modified_iso'], story['keywords'] or '', story['faq_schema'], abs_url('/')) %}
 {{ voice_head(page_title, description, canonical, seo, 'wp-singular single single-post vce-single', 'news', abs_url('/feed.xml')) }}
@@ -17,10 +18,8 @@
         <header class="entry-header">
           <h1 class="entry-title">{{ h1 }}</h1>
         </header>
-        {{ adsense_unit() }}
-        {% if story['meta_description'] %}
-        <div class="entry-headline"><p>{{ story['meta_description'] }}</p></div>
-        {{ adsense_unit() }}
+        {% if description %}
+        <div class="entry-headline"><p>{{ description }}</p></div>
         {% endif %}
         <div class="entry-content">
           {{ story['article_body']|safe }}
