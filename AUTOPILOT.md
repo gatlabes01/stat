@@ -11,6 +11,8 @@ Everything below runs without manual steps. Monitor: [gatlabes01/stat Actions](h
 
 Backup: sequential cron every 5 min at `:01, :06, …`
 
+**Actions UI:** You may see old grey **cancelled** runs from the 1-minute Worker + cancel-mid-run era. Normal now: **success** or **queued** (yellow), not a wall of cancels. Red **Deploy publish-trigger Worker** is harmless if the CF token is Pages-only (Worker already deployed via wrangler).
+
 ## Ranking signals (automatic)
 
 | Signal | What |
