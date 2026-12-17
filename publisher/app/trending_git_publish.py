@@ -36,7 +36,13 @@ def publish_trending_to_github(
         raise RuntimeError(f"No git repo at {root}")
 
     rel_paths = [str(trend_dir.relative_to(root))]
-    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml", "index.html"):
+    for extra in (
+        "sitemap-priority.xml",
+        "sitemap-trending-hot.xml",
+        "robots.txt",
+        "sitemap_index.xml",
+        "index.html",
+    ):
         p = root / extra
         if p.is_file():
             rel_paths.append(str(p.relative_to(root)))

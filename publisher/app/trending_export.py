@@ -351,12 +351,14 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
     write_trending_sitemap_files(
         trend_out, recent_topics, archive_topics, published_by_slug, _abs_url
     )
-    write_hot_trending_sitemap(
+    hot_path = write_hot_trending_sitemap(
         trend_out,
         hot_topics(stories_for_index, published_by_slug),
         published_by_slug,
         _abs_url,
     )
+    if hot_path and hot_path.is_file():
+        shutil.copy2(hot_path, repo_root / "sitemap-trending-hot.xml")
 
     robot_lines = [
         "User-agent: *",

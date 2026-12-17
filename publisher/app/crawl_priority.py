@@ -303,6 +303,7 @@ def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
         return
     for rel in (
         "/sitemap-priority.xml",
+        "/sitemap-trending-hot.xml",
         "/news/sitemap.xml",
         "/news/news-sitemap.xml",
         "/trending/sitemap-hot.xml",
