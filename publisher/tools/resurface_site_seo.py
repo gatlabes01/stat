@@ -28,6 +28,7 @@ from dotenv import load_dotenv
 
 load_dotenv(ROOT / ".env")
 
+from app.config import SETTINGS  # noqa: E402
 from app.crawl_priority import run_index_surge  # noqa: E402
 from app.git_publish import publish_to_github  # noqa: E402
 from app.paths import project_root  # noqa: E402
@@ -53,7 +54,7 @@ def main() -> int:
 
     log.info("Exporting trending site (refresh bodies + secondary titles)...")
     trend = export_trending_site()
-    log.info("Trending: %s topics -> %s", trend.get("topics"), trend.get("export_dir"))
+    log.info("Trending: %s articles -> %s", trend.get("articles"), trend.get("export_dir"))
 
     news_stats = None
     if args.news:
@@ -63,7 +64,7 @@ def main() -> int:
 
     if args.indexnow:
         log.info("IndexNow + sitemap surge...")
-        surge = run_index_surge(project_root())
+        surge = run_index_surge(Path(SETTINGS.repo_root).resolve())
         log.info("Surge: %s", surge)
 
     if args.deploy == "github":

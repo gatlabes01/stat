@@ -81,6 +81,9 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           TRENDING_SITEMAP_CAP: "250"
+          TRENDING_HOT_SITEMAP_CAP: "100"
+          HOT_TRAFFIC_SCORE: "1200"
+          INDEXNOW_BLAST_ALL: "1"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -11,10 +11,13 @@ from pathlib import Path
 from app.config import SETTINGS
 from app.format_dates import parse_utc
 from app.seo_ping import (
+    collect_all_site_urls,
     merge_indexnow_urls,
     parse_sitemap_locs,
+    ping_pubsubhubbub,
     ping_sitemaps,
     submit_indexnow,
+    submit_indexnow_batched,
 )
 
 
@@ -31,7 +34,7 @@ def hot_sitemap_cap() -> int:
 
 
 def hot_traffic_threshold() -> int:
-    return int(os.environ.get("HOT_TRAFFIC_SCORE", "2500"))
+    return int(os.environ.get("HOT_TRAFFIC_SCORE", "1200"))
 
 
 def topic_published_at(topic: dict, published_by_slug: dict[str, str]) -> datetime | None:
@@ -408,4 +411,12 @@ def run_index_surge(repo_root: Path) -> dict:
     if (repo_root / "news" / "news-sitemap.xml").is_file():
         ping_targets.insert(2, f"{site}/news/news-sitemap.xml")
     report["sitemap_ping"] = ping_sitemaps(ping_targets)
+    report["pubsub_trending"] = ping_pubsubhubbub(f"{site}/trending/feed.xml")
+    report["pubsub_news"] = ping_pubsubhubbub(f"{site}/news/feed.xml")
+    if os.environ.get("INDEXNOW_BLAST_ALL", "1").lower() in ("1", "true", "yes"):
+        all_urls = collect_all_site_urls(repo_root, site)
+        if SETTINGS.indexnow_key and all_urls:
+            report["indexnow_full_site"] = submit_indexnow_batched(
+                site, SETTINGS.indexnow_key, all_urls
+            )
     return report

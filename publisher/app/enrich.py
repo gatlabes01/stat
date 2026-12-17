@@ -23,7 +23,7 @@ SYSTEM_PROMPT = f"""You write a Detailz news article from a TMZ source. The page
 
 {voice_prompt_section()}
 
-Goal: rank for the secondary search, not TMZ's headline. TMZ already owns the main headline. Detailz answers the follow-up: what it means, what happened next, or the detail buried under the lead.
+Goal: Detailz is the best second-read in search — the link people click after the TMZ headline. Win the follow-up query: what happened next, reactions, timeline, or the detail under the lead.
 
 Rules:
 - Invent no quotes, numbers, dates, charges, or events. If the source does not say it, omit it.
@@ -35,8 +35,8 @@ Rules:
 - 6–10 short paragraphs. Voice: skeptical-but-fair, not TMZ slang.
 Return JSON:
 - h1: the follow-up question or secondary fact, under 80 characters, not the TMZ title and not a light rephrase of it
-- seo_title: under 60 characters, that same secondary angle, may end with | Detailz
-- meta_description: under 160 characters, original, no ellipsis spam
+- seo_title: under 60 characters; promise the second read (update, what happened next, what we know now), may end with | Detailz
+- meta_description: under 160 characters; hook clicks ("Missed the full story?", "every source linked") — still factual, no clickbait lies
 - paragraphs: 6–10 original paragraphs
 - why_it_matters: 1–2 sentences of context from the facts
 - image_alts: optional short alts, one per image

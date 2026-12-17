@@ -1,8 +1,8 @@
 {% from "export/_voice_shell.html" import voice_head, voice_footer %}
 {% from "export/_adsense.html" import adsense_unit %}
 {% from "export/_trending_seo.html" import trending_hub_seo %}
-{% set title = 'Trending News & Hot Searches Today | Detailz' %}
-{% set description = 'Live trending searches in the US: breaking headlines, updates, and Detailz roundups on the hottest topics people are reading about right now.' %}
+{% set title = 'Trending Now — Your Second Read | Detailz' %}
+{% set description = 'After the headline everywhere else: Detailz is the second click—hot US searches, follow-up reporting, every outlet linked.' %}
 {% set canonical = abs_url('/') %}
 {% set seo = trending_hub_seo(title, description, canonical, item_list, site_name, site_url) %}
 {{ voice_head(title, description, canonical, seo, 'archive category-trending', 'trending', abs_url('/feed.xml')) }}
@@ -14,10 +14,10 @@
   <div id="primary" class="vce-main-content">
     <div class="main-box">
       <div class="main-box-head vce-border-top">
-        <h1 class="main-box-title">Trending Searches</h1>
+        <h1 class="main-box-title">Trending — Your Second Read</h1>
       </div>
       <div class="main-box-inside">
-        <p class="entry-headline">What people in the United States are searching right now, with a Detailz write-up on each topic. Updated throughout the day.</p>
+        <p class="entry-headline">What the US is searching right now. Detailz is the follow-up page: the next headline, more sources, one click. Updated all day.</p>
         <div class="vce-loop-wrap">
           {% for t in topics[:48] %}
           {% set t_title = t.display_title or t.h1 or t.keyword %}

@@ -58,92 +58,114 @@ def _short_angle(news_title: str, max_words: int = 9) -> str:
 
 
 def hot_traffic_threshold() -> int:
-    return int(os.environ.get("HOT_TRAFFIC_SCORE", "2500"))
+    return int(os.environ.get("HOT_TRAFFIC_SCORE", "1200"))
 
 
-def _primary_angle(keyword: str, news_titles: list[str]) -> str:
-    """Keyword-first title for high-volume Trends queries."""
-    subj = smart_display(keyword)
-    if news_titles:
-        angle = _short_angle(news_titles[0], 10)
-        base = f"{subj}: {angle}"
-        return base if len(base) <= 72 else f"{subj}: {angle[:52].rsplit(' ', 1)[0]}"
-    return f"{subj} news today"
-
-
-def _secondary_angle(keyword: str, news_titles: list[str]) -> str:
-    """Title for the follow-up query, not the headline every outlet already ranks for."""
+def _second_headline_angle(keyword: str, news_titles: list[str]) -> str:
+    """Clickable second-read angle: follow-up headline, not the one everyone saw."""
     subj = smart_display(keyword)
     primary = _clean_news_line(news_titles[0]).lower() if news_titles else ""
     for title in news_titles[1:]:
-        angle = _short_angle(title, 8)
+        angle = _short_angle(title, 9)
         if angle and angle.lower() not in primary:
             base = f"{subj}: {angle}"
-            return base if len(base) <= 70 else f"{subj}: {angle[:48].rsplit(' ', 1)[0]}"
-    return f"{subj} follow-up"
+            return base if len(base) <= 72 else f"{subj}: {_short_angle(title, 6)}"
+    if news_titles:
+        return f"{subj}: what the next reports say"
+    return f"{subj}: second-read roundup"
+
+
+def _hot_list_angle(keyword: str, news_titles: list[str]) -> str:
+    """SERP line 1: keyword + urgency for trending queries."""
+    subj = smart_display(keyword)
+    if news_titles:
+        hook = _short_angle(news_titles[0], 8)
+        base = f"{subj} update — {hook}"
+        return base if len(base) <= 72 else f"{subj} trending: {hook}"
+    return f"{subj} — live second-read on Detailz"
+
+
+def _seo_title_pack(base: str, *, hot: bool) -> str:
+    suffix = " | Detailz"
+    if hot and "Detailz" not in base:
+        extra = " | Detailz"
+    else:
+        extra = suffix
+    limit = 60 - len(extra)
+    if len(base) > limit:
+        base = base[:limit].rsplit(" ", 1)[0]
+    return f"{base}{extra}"
 
 
 def human_seo_title(keyword: str, news_titles: list[str]) -> str:
-    suffix = " | Detailz"
-    base = _secondary_angle(keyword, news_titles)
-    limit = 60 - len(suffix)
-    if len(base) > limit:
-        base = base[:limit].rsplit(" ", 1)[0]
-    return f"{base}{suffix}"
+    subj = smart_display(keyword)
+    base = f"What happened next on {subj}"
+    if len(news_titles) > 1:
+        snippet = _short_angle(news_titles[1], 4)
+        alt = f"{subj}: {snippet}"
+        if len(alt) <= 52:
+            base = alt
+    return _seo_title_pack(base, hot=False)
 
 
 def human_h1(keyword: str, news_titles: list[str]) -> str:
-    return _secondary_angle(keyword, news_titles)
+    return _second_headline_angle(keyword, news_titles)
 
 
 def human_list_title(keyword: str, news_titles: list[str]) -> str:
-    return _secondary_angle(keyword, news_titles)
+    return _second_headline_angle(keyword, news_titles)
 
 
 def human_meta_description(keyword: str, news_titles: list[str]) -> str:
     subj = smart_display(keyword)
     if len(news_titles) > 1:
-        text = f"Beyond the main headline on {subj}: {_clean_news_line(news_titles[1])}"
+        text = (
+            f"Missed the full story on {subj}? Detailz links the second wave—"
+            f"starting with: {_clean_news_line(news_titles[1])}"
+        )
     elif news_titles:
-        text = f"What the follow-up reports add about {subj}."
+        text = (
+            f"After the lead headline on {subj}, read what other outlets added—"
+            f"every source linked on Detailz."
+        )
     else:
-        text = f"What else is being reported about {subj}."
+        text = f"The second read on {subj}: more reporting, one page, all sources linked."
     return re.sub(r"\s+", " ", text)[:160]
 
 
 def human_list_deck(keyword: str, news_titles: list[str]) -> str:
-    """Visible lede matches the secondary query, then names the main headline."""
     subj = smart_display(keyword)
     if len(news_titles) > 1:
         text = (
-            f"What else is being reported about {subj}: {_clean_news_line(news_titles[1])} "
-            f"The main headline was {_clean_news_line(news_titles[0])}."
+            f"Second-read on {subj}: {_clean_news_line(news_titles[1])} "
+            f"(Lead was: {_clean_news_line(news_titles[0])}.) Tap through for every linked outlet."
         )
     elif news_titles:
-        text = f"What the reports add about {subj}. The main headline: {_clean_news_line(news_titles[0])}."
+        text = (
+            f"Detailz second-read on {subj}. Lead headline: {_clean_news_line(news_titles[0])} "
+            f"— open for more sources and context."
+        )
     else:
-        text = f"What else is being reported about {subj}."
+        text = f"Detailz second-read roundup on {subj} — more angles, linked reporting."
     return re.sub(r"\s+", " ", text)[:300]
 
 
 def human_hot_seo_title(keyword: str, news_titles: list[str]) -> str:
-    suffix = " | Detailz"
     subj = smart_display(keyword)
-    base = f"{subj} Trending News"
-    limit = 60 - len(suffix)
-    if len(base) > limit:
-        base = subj[:limit].rsplit(" ", 1)[0]
-    return f"{base}{suffix}"
+    return _seo_title_pack(f"{subj} — what to read next", hot=True)
 
 
 def human_hot_meta_description(keyword: str, news_titles: list[str]) -> str:
     subj = smart_display(keyword)
     if news_titles:
-        text = f"{subj} trending now. Latest: {_clean_news_line(news_titles[0])}"
+        text = (
+            f"{subj} is exploding in search. Detailz is your second read—"
+            f"lead: {_clean_news_line(news_titles[0])[:70]}"
+        )
         if len(news_titles) > 1:
-            text += f" Also: {_clean_news_line(news_titles[1])[:60]}."
+            text += f" Plus: {_clean_news_line(news_titles[1])[:40]}."
     else:
-        text = f"{subj} is trending — live roundup of what major outlets report."
+        text = f"Trending now: {subj}. Detailz rounds up the next reports people click after the headline."
     return re.sub(r"\s+", " ", text)[:160]
 
 
@@ -151,12 +173,13 @@ def human_hot_list_deck(keyword: str, news_titles: list[str]) -> str:
     subj = smart_display(keyword)
     if news_titles:
         text = (
-            f"{subj} is among today's hot searches. Top headline: {_clean_news_line(news_titles[0])}."
+            f"Hot search: {subj}. Open Detailz for the second wave after "
+            f"“{_clean_news_line(news_titles[0])[:80]}”"
         )
         if len(news_titles) > 1:
-            text += f" Also in the news: {_clean_news_line(news_titles[1])}."
+            text += f" — including {_clean_news_line(news_titles[1])[:60]}."
     else:
-        text = f"{subj} — what people are searching right now, with linked reporting."
+        text = f"{subj} is trending. Detailz collects the follow-up reads in one place."
     return re.sub(r"\s+", " ", text)[:300]
 
 
@@ -165,8 +188,8 @@ def apply_polished_titles(topic: dict) -> dict:
     news = _news_titles_from_topic(topic)
     hot = int(topic.get("traffic_score") or 0) >= hot_traffic_threshold()
     if hot:
-        topic["display_title"] = _primary_angle(kw, news)
-        topic["h1"] = _primary_angle(kw, news)
+        topic["display_title"] = _hot_list_angle(kw, news)
+        topic["h1"] = _hot_list_angle(kw, news)
         topic["seo_title"] = human_hot_seo_title(kw, news)
         topic["meta_description"] = human_hot_meta_description(kw, news)
         topic["list_deck"] = human_hot_list_deck(kw, news)

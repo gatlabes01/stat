@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import time
 import urllib.parse
 import urllib.request
@@ -85,6 +86,38 @@ def merge_indexnow_urls(*groups: list[str] | None) -> list[str]:
             if len(out) >= 10000:
                 return out
     return out
+
+
+def submit_indexnow_batched(
+    site_host: str, key: str, url_list: list[str], *, chunk_size: int = 10000
+) -> dict:
+    """Send every URL to Bing/Yandex IndexNow in 10k chunks (Google uses sitemaps)."""
+    if not key or not url_list:
+        return {"skipped": "no_key_or_urls", "batches": 0}
+    unique = merge_indexnow_urls(url_list)
+    batches: list[dict] = []
+    for i in range(0, len(unique), chunk_size):
+        chunk = unique[i : i + chunk_size]
+        batches.append(submit_indexnow(site_host, key, chunk))
+    return {"total_urls": len(unique), "batches": len(batches), "results": batches}
+
+
+def collect_all_site_urls(repo_root: Path, site_url: str) -> list[str]:
+    site = site_url.rstrip("/")
+    paths = [
+        "sitemap-priority.xml",
+        "news/sitemap.xml",
+        "news/news-sitemap.xml",
+        "trending/sitemap-hot.xml",
+        "trending/sitemap.xml",
+        "trending/sitemap-archive.xml",
+    ]
+    urls: list[str] = []
+    for rel in paths:
+        p = repo_root / rel
+        if p.is_file():
+            urls.extend(parse_sitemap_locs(p))
+    return merge_indexnow_urls(urls, [site + "/", site + "/news/", site + "/trending/"])
 
 
 def submit_indexnow(site_host: str, key: str, url_list: list[str]) -> dict:
