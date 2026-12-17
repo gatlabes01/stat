@@ -11,7 +11,7 @@ Everything below runs without manual steps. Monitor: [gatlabes01/stat Actions](h
 
 Backup: sequential cron every 5 min at `:01, :06, …`
 
-**Actions UI:** You may see old grey **cancelled** runs from the 1-minute Worker + cancel-mid-run era. Normal now: **success** or **queued** (yellow), not a wall of cancels. Red **Deploy publish-trigger Worker** is harmless if the CF token is Pages-only (Worker already deployed via wrangler).
+**Actions UI:** One **publish-sequential** run can stay yellow **12–20 minutes** (huge repo: news ~2 min, trending ~6 min, deploy ~2 min, index ~2 min). That is normal. Old grey **cancelled** rows are from the 1-minute Worker era. Full-site IndexNow runs on **index-surge** every 3 min, not on every sequential run.
 
 ## Ranking signals (automatic)
 

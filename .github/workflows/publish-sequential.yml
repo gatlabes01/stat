@@ -15,6 +15,9 @@ concurrency:
   group: publish-sequential
   cancel-in-progress: false
 
+# Full sequential (news + trending + deploy + index) often runs 12–20 min on a large repo.
+timeout-minutes: 45
+
 jobs:
   news:
     runs-on: ubuntu-latest
@@ -141,8 +144,25 @@ jobs:
     needs: deploy
     if: needs.deploy.result == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            publisher
+            sitemap-headlines.xml
+            sitemap-priority.xml
+            sitemap-trending-hot.xml
+            sitemap_index.xml
+            robots.txt
+            index.html
+            news/sitemap.xml
+            news/news-sitemap.xml
+            trending/sitemap-hot.xml
+            trending/sitemap.xml
+            trending/sitemap-archive.xml
       - uses: actions/download-artifact@v4
         continue-on-error: true
         with:
@@ -162,8 +182,8 @@ jobs:
           SITE_URL: https://detailz.xyz
           REPO_ROOT: ${{ github.workspace }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-          INDEXNOW_BLAST_ALL: "1"
-          INDEXNOW_HEADLINE_RETRIES: "3"
+          INDEXNOW_BLAST_ALL: "0"
+          INDEXNOW_HEADLINE_RETRIES: "2"
           HEADLINE_SITEMAP_CAP: "200"
           PRIORITY_SITEMAP_CAP: "800"
           NEWS_SITEMAP_HOURS: "168"
@@ -172,10 +192,10 @@ jobs:
           for f in pulse-news/.detailz-pulse.json pulse-trending/.detailz-pulse.json; do
             if [ -f "$f" ]; then
               cp "$f" .detailz-pulse.json
-              python publisher/tools/post_deploy_pulse.py
+              INDEXNOW_BLAST_ALL=0 python publisher/tools/post_deploy_pulse.py
               ran=1
             fi
           done
           if [ "$ran" -eq 0 ]; then
-            python publisher/tools/index_surge.py
+            python publisher/tools/fast_headline_index.py
           fi
