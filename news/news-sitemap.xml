@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/prince-harry-and-meghan-markle-denied-overnight-stay-at-royal-residences/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:15:05+00:00</news:publication_date>
+      <news:title>Prince Harry and Meghan Markle Denied Overnight Stay at Royal Residences</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/floyd-mayweathers-daughter-yaya-opens-up-about-stabbing-nba-youngboys-ex/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T21:13:22+00:00</news:publication_date>
       <news:title>Beyoncé to Perform With Jay-Z at Super Bowl Halftime Show, Report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/66-year-old-womans-teen-situationship-said-on-video-hed-changed-before-murder/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:00:22+00:00</news:publication_date>
-      <news:title>66-Year-Old Woman's Teen 'Situationship' Said on Video He'd Changed Before Murder Charge</news:title>
     </news:news>
   </url>
   <url>
