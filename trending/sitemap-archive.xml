@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://detailz.xyz/trending/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/road/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/road-conditions/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/robert-downey-jr/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/robert-downey-jr-indio-appearance/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/robert-downey-jr-warning-chalamet/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/robert-eggers/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -83,7 +86,6 @@
   <url><loc>https://detailz.xyz/trending/south-carolina-gamecocks-football/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/space-exploration-technologies-corp/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/sparta-prague/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/spectrum-outage/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/sphere-orlando/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/sporting-vs-atletico-cp/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/spurs-injury-report/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -419,7 +421,6 @@
   <url><loc>https://detailz.xyz/trending/bill-gates-warning/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/bill-murray/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/bills-nfl-standings/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/black-panther/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/blake-baker/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/blake-coleman/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/blake-miller/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -918,6 +919,21 @@
   <url><loc>https://detailz.xyz/trending/max-preps/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/mayor-of-kingstown/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/measles-symptoms/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/iran/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/steelers-record/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/martha-stewart/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/mega-millions-numbers/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/steelers-depth-chart/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/x-men/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/amanda-seyfried/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/reservist/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/basketball-games-today/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/nba-today/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/canary-islands/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/west-virginia-vs-notre-dame/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/uga-basketball/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/vibe-coding/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://detailz.xyz/trending/when-will-ios-273-be-released/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/china-earthquake/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/sabonis/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/santiago-sandoval/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -7132,16 +7148,6 @@
   <url><loc>https://detailz.xyz/trending/oklahoma-vs-purdue/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/ras-tanura/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/viktoria-plzen-vs-benfica/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/reservist/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/basketball-games-today/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/nba-today/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/uga-basketball/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/vibe-coding/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/when-will-ios-273-be-released/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/iran/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/martha-stewart/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/canary-islands/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/west-virginia-vs-notre-dame/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/amazon-usa/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/georgia-vs-cincinnati/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/carving-a-turkey/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -7167,9 +7173,4 @@
   <url><loc>https://detailz.xyz/trending/heat-76ers/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/heat-vs-76ers/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://detailz.xyz/trending/start-em-sit-em/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/mega-millions-numbers/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/steelers-record/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/steelers-depth-chart/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/x-men/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://detailz.xyz/trending/amanda-seyfried/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 </urlset>

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Sitemap: https://detailz.xyz/trending/sitemap-hot.xml
 Sitemap: https://detailz.xyz/trending/sitemap.xml
 Sitemap: https://detailz.xyz/trending/sitemap-archive.xml
