@@ -9,7 +9,7 @@ Everything below runs without manual steps. Monitor: [gatlabes01/stat Actions](h
 3. **Deploy** — regenerates `sitemap-headlines.xml` + priority sitemaps → Cloudflare Pages
 4. **Index pulse** — headline IndexNow waves + priority URLs (full-site blast on **index-surge**)
 
-Backup: sequential cron at `:12, :27, :42, :57`. **Autopilot health check** hourly (:25) — live URLs, Worker PAT, last sequential not failed.
+Backup: sequential cron at `:12, :27, :42, :57`. **Autopilot health check** hourly (`:25`) — live URLs (retries), Worker PAT, last real sequential run; on failure it auto-starts **index-surge** and re-queues sequential if the last pipeline run failed.
 
 **Actions UI:** One **publish-sequential** run can stay yellow **~12–15 minutes**. That is normal. **Cancelled** standalone **Deploy Cloudflare Pages** means sequential or index-surge already deployed (same `deploy-pages` queue). Full-site IndexNow runs on **index-surge** every 3 min.
 

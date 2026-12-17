@@ -7,7 +7,7 @@ on:
 
 permissions:
   contents: read
-  actions: read
+  actions: write
 
 jobs:
   check:
@@ -47,16 +47,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e
-          json=$(gh run list -R "${{ github.repository }}" --workflow publish-sequential.yml -L 3 --json status,conclusion,createdAt)
+          json=$(gh run list -R "${{ github.repository }}" --workflow publish-sequential.yml -L 12 \
+            --json status,conclusion,createdAt,event)
           echo "$json"
           active=$(echo "$json" | jq -r '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="pending" or .status=="waiting")] | length')
           if [ "$active" -gt 0 ]; then
             echo "Sequential run in flight; OK"
             exit 0
           fi
-          conclusion=$(echo "$json" | jq -r '.[0].conclusion // empty')
+          conclusion=$(echo "$json" | jq -r '
+            [.[] | select(.event=="repository_dispatch" or .event=="workflow_dispatch" or .event=="schedule")]
+            | .[0].conclusion // empty')
           if [ "$conclusion" = "success" ]; then
-            echo "Last sequential run succeeded"
+            echo "Last real sequential run succeeded"
             exit 0
           fi
           if [ -z "$conclusion" ] || [ "$conclusion" = "null" ]; then
@@ -65,3 +68,31 @@ jobs:
           fi
           echo "::error::Latest completed publish-sequential conclusion: $conclusion"
           exit 1
+
+  recover:
+    needs: check
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-ping IndexNow + deploy sitemaps (index-surge)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "Index surge (priority sitemap)" -R "${{ github.repository }}"
+
+      - name: Restart publish pipeline if last real sequential failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          json=$(gh run list -R "${{ github.repository }}" --workflow publish-sequential.yml -L 8 \
+            --json status,conclusion,event)
+          busy=$(echo "$json" | jq -r '[.[] | select(.status=="in_progress" or .status=="queued")] | length')
+          if [ "$busy" -gt 0 ]; then
+            echo "Sequential already active; skip redispatch"
+            exit 0
+          fi
+          conclusion=$(echo "$json" | jq -r '
+            [.[] | select(.event=="repository_dispatch" or .event=="workflow_dispatch" or .event=="schedule")]
+            | .[0].conclusion // empty')
+          if [ "$conclusion" = "failure" ]; then
+            gh workflow run "Publish news then trending (sequential)" -R "${{ github.repository }}"
+          fi

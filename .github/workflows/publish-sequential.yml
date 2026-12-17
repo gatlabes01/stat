@@ -184,7 +184,7 @@ jobs:
           REPO_ROOT: ${{ github.workspace }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           INDEXNOW_BLAST_ALL: "0"
-          INDEXNOW_HEADLINE_RETRIES: "2"
+          INDEXNOW_HEADLINE_RETRIES: "3"
           HEADLINE_SITEMAP_CAP: "200"
           PRIORITY_SITEMAP_CAP: "800"
           NEWS_SITEMAP_HOURS: "168"
