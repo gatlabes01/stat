@@ -11,6 +11,8 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # Token is often Pages-only; do not fail the workflow when wrangler cannot edit Workers.
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
 

@@ -1,11 +1,8 @@
 name: Publish TMZ news
 
 on:
-  schedule:
-    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
+  # Canonical publish path: publish-sequential.yml (Worker + cron). Manual only here.
   workflow_dispatch:
-  repository_dispatch:
-    types: [publish-news]
 
 permissions:
   contents: write

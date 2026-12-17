@@ -1,11 +1,8 @@
 name: Publish trending searches
 
 on:
-  schedule:
-    - cron: "0,5,10,15,20,25,30,35,40,45,50,55 * * * *"
+  # Canonical publish path: publish-sequential.yml (Worker + cron). Manual only here.
   workflow_dispatch:
-  repository_dispatch:
-    types: [publish-trending]
 
 permissions:
   contents: write
