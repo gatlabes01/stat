@@ -16,7 +16,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: detailz-git-publish-main
+  group: publish-trending
   cancel-in-progress: true
 
 jobs:

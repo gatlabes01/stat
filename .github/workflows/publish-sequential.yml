@@ -1,0 +1,172 @@
+name: Publish news then trending (sequential)
+
+on:
+  repository_dispatch:
+    types: [publish-sequential]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: publish-sequential
+  cancel-in-progress: true
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.mark.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: publisher/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: publisher/data/media
+          key: detailz-news-media-v3
+          restore-keys: detailz-news-media-
+      - run: pip install -r publisher/requirements.txt
+      - name: Publish news
+        env:
+          SITE_URL: https://detailz.xyz
+          NEWS_BASE_PATH: /news
+          SITE_BASE_PATH: ""
+          DEPLOY_TARGET: github
+          REPO_ROOT: ${{ github.workspace }}
+          EXPORT_DIR: ${{ github.workspace }}
+          GIT_REMOTE: origin
+          GIT_BRANCH: main
+          SYNC_INTERVAL_SECONDS: "300"
+          ENRICH_BATCH_SIZE: "20"
+          REENRICH_ROUNDS: "3"
+          REENRICH_BATCH: "15"
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          DEFER_INSTANT_INDEX: "1"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python publisher/tools/detailz_publisher.py --deploy github
+      - id: mark
+        run: |
+          if [ -f .detailz-pulse.json ]; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: steps.mark.outputs.deploy == 'true'
+        with:
+          name: detailz-pulse-seq
+          path: .detailz-pulse.json
+          retention-days: 1
+
+  trending:
+    needs: news
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.mark.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: publisher/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: |
+            publisher/data/trending.db
+            publisher/data/trending_media
+          key: detailz-trending-media-v2
+          restore-keys: detailz-trending-
+      - run: pip install -r publisher/requirements.txt
+      - name: Download Google Trends RSS
+        run: |
+          mkdir -p publisher/data
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+          OUT=publisher/data/trends-rss.xml
+          curl -sS -L --retry 3 -A "$UA" -o "$OUT" "https://trends.google.com/trending/rss?geo=US" || true
+      - name: Publish trending
+        env:
+          SITE_URL: https://detailz.xyz
+          TRENDING_BASE_PATH: /trending
+          TRENDING_GEO: US
+          REPO_ROOT: ${{ github.workspace }}
+          EXPORT_DIR: ${{ github.workspace }}
+          GIT_REMOTE: origin
+          GIT_BRANCH: main
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          TRENDING_MAX_PER_RUN: "15"
+          HOT_TRAFFIC_SCORE: "1200"
+          DEFER_INSTANT_INDEX: "1"
+          TRENDS_RSS_FILE: ${{ github.workspace }}/publisher/data/trends-rss.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python publisher/tools/trending_publisher.py --deploy github
+      - id: mark
+        run: |
+          if [ -f .detailz-pulse.json ]; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: steps.mark.outputs.deploy == 'true'
+        with:
+          name: detailz-pulse-seq-trending
+          path: .detailz-pulse.json
+          retention-days: 1
+
+  deploy:
+    needs: trending
+    if: needs.news.outputs.deploy == 'true' || needs.trending.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python publisher/scripts/prune_pages_deploy.py "${{ github.workspace }}" "${{ runner.temp }}/detailz-pages"
+      - run: npx wrangler@4 pages deploy "${{ runner.temp }}/detailz-pages" --project-name=stat --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  index-pulse:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: detailz-pulse-seq-trending
+          path: pulse-trending
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: detailz-pulse-seq
+          path: pulse-news
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r publisher/requirements.txt
+      - name: IndexNow after live deploy
+        env:
+          SITE_URL: https://detailz.xyz
+          REPO_ROOT: ${{ github.workspace }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_BLAST_ALL: "1"
+        run: |
+          for f in pulse-news/.detailz-pulse.json pulse-trending/.detailz-pulse.json; do
+            if [ -f "$f" ]; then
+              cp "$f" .detailz-pulse.json
+              python publisher/tools/post_deploy_pulse.py
+            fi
+          done

@@ -2,8 +2,8 @@
  * Cloudflare Cron → GitHub repository_dispatch for trending + TMZ news workflows.
  * Secret: wrangler secret put GITHUB_PAT
  */
-/** News first — TMZ drops need the fastest publish + index path. */
-const EVENTS = ["publish-news", "publish-trending"];
+/** One sequential workflow avoids git push races between /news and /trending. */
+const EVENTS = ["publish-sequential"];
 
 async function dispatch(eventType, token, repo) {
   const res = await fetch(`https://api.github.com/repos/${repo}/dispatches`, {
@@ -29,11 +29,8 @@ async function runDispatches(env) {
   }
   const repo = (env.GITHUB_REPO || "gatlabes01/stat").trim();
   const results = [];
-  for (let i = 0; i < EVENTS.length; i++) {
-    if (i > 0) {
-      await new Promise((r) => setTimeout(r, 45000));
-    }
-    results.push(await dispatch(EVENTS[i], token, repo));
+  for (const eventType of EVENTS) {
+    results.push(await dispatch(eventType, token, repo));
   }
   console.log(JSON.stringify(results));
   return results;
