@@ -15,7 +15,8 @@ on:
 
 concurrency:
   group: index-surge
-  cancel-in-progress: false
+  # Latest surge only (queued cron ticks were starving scheduled IndexNow).
+  cancel-in-progress: true
 
 jobs:
   surge:
