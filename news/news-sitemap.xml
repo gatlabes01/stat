@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/missing-plane-case-in-new-hampshire-pilot-may-have-fled-the-country-police-say/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:48:51+00:00</news:publication_date>
+      <news:title>Missing Plane Case In New Hampshire: Pilot May…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/dave-portnoy-says-lebron-james-could-play-in-internet-invitational/</loc>
     <news:news>
       <news:publication>
