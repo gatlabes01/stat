@@ -17,6 +17,7 @@ from app.seo_ping import (
 )
 from app.git_keep import git_add_keep
 from app.paths import project_root
+from app.git_push import push_branch_with_retry
 from app.publish_pulse import defer_instant_index
 from app.trending_export import _abs_url, trending_root_dir
 
@@ -82,37 +83,11 @@ def publish_trending_to_github(
     if commit.returncode != 0:
         raise RuntimeError(commit.stderr or commit.stdout)
 
-    last_err = ""
-    for attempt in range(6):
-        fetch = _run(["git", "fetch", SETTINGS.git_remote, SETTINGS.git_branch], root)
-        if fetch.returncode != 0:
-            last_err = fetch.stderr or fetch.stdout or "git fetch failed"
-            time.sleep(2 * (attempt + 1))
-            continue
-        pull = _run(
-            [
-                "git",
-                "pull",
-                "--rebase",
-                "--autostash",
-                SETTINGS.git_remote,
-                SETTINGS.git_branch,
-            ],
-            root,
-        )
-        if pull.returncode != 0:
-            last_err = pull.stderr or pull.stdout or "git pull --rebase failed"
-            _run(["git", "rebase", "--abort"], root)
-            time.sleep(2 * (attempt + 1))
-            continue
-        push = _run(["git", "push", SETTINGS.git_remote, SETTINGS.git_branch], root)
-        if push.returncode == 0:
-            last_err = ""
-            break
-        last_err = push.stderr or push.stdout or "git push failed"
-        time.sleep(2 * (attempt + 1))
-    if last_err:
-        raise RuntimeError(last_err)
+    push_branch_with_retry(
+        root,
+        remote=SETTINGS.git_remote,
+        branch=SETTINGS.git_branch,
+    )
 
     ping: dict = {}
     indexnow = {"skipped": True, "deferred": defer_instant_index()}

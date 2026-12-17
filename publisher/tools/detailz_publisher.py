@@ -31,6 +31,7 @@ from app.cloudflare_deploy import deploy_to_cloudflare  # noqa: E402
 from app.config import SETTINGS  # noqa: E402
 from app.git_publish import publish_to_github  # noqa: E402
 from app.publish_pulse import write_publish_pulse  # noqa: E402
+from app.stories_disk_backfill import backfill_if_sparse  # noqa: E402
 from app.static_export import export_static_site  # noqa: E402
 from app.sync import sync_tmz  # noqa: E402
 
@@ -62,6 +63,7 @@ def _deploy(target: str) -> None:
 
 
 def run_once(*, deploy: str) -> None:
+    backfill_if_sparse()
     log.info("Syncing TMZ feed...")
     sync_result = sync_tmz()
     log.info(

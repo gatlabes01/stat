@@ -16,8 +16,8 @@ permissions:
   actions: write
 
 concurrency:
-  group: publish-news
-  cancel-in-progress: false
+  group: detailz-git-publish-main
+  cancel-in-progress: true
 
 jobs:
   publish:
@@ -37,12 +37,10 @@ jobs:
 
       - uses: actions/cache@v4
         with:
-          path: |
-            publisher/data/stories.db
-            publisher/data/media
-          key: detailz-publisher-${{ hashFiles('publisher/data/stories.db') }}
+          path: publisher/data/media
+          key: detailz-news-media-v3
           restore-keys: |
-            detailz-publisher-
+            detailz-news-media-
 
       - name: Install dependencies
         run: pip install -r publisher/requirements.txt

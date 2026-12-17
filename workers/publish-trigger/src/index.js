@@ -29,8 +29,11 @@ async function runDispatches(env) {
   }
   const repo = (env.GITHUB_REPO || "gatlabes01/stat").trim();
   const results = [];
-  for (const eventType of EVENTS) {
-    results.push(await dispatch(eventType, token, repo));
+  for (let i = 0; i < EVENTS.length; i++) {
+    if (i > 0) {
+      await new Promise((r) => setTimeout(r, 45000));
+    }
+    results.push(await dispatch(EVENTS[i], token, repo));
   }
   console.log(JSON.stringify(results));
   return results;
