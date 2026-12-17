@@ -15,12 +15,10 @@ concurrency:
   group: publish-sequential
   cancel-in-progress: false
 
-# Full sequential (news + trending + deploy + index) often runs 12–20 min on a large repo.
-timeout-minutes: 45
-
 jobs:
   news:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     outputs:
       deploy: ${{ steps.mark.outputs.deploy }}
     steps:
@@ -72,6 +70,7 @@ jobs:
   trending:
     needs: news
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     outputs:
       deploy: ${{ steps.mark.outputs.deploy }}
     steps:
@@ -130,6 +129,7 @@ jobs:
     needs: trending
     if: needs.news.result == 'success' && needs.trending.result == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     concurrency:
       group: deploy-pages
       cancel-in-progress: true
