@@ -55,7 +55,9 @@ def publish_trending_to_github(
     if db_rel:
         rel_paths.append(db_rel)
 
-    commit_msg = message or f"Publish trending {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}"
+    commit_msg = message or f"Publish trending {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} [CI Skip]"
+    if message and "[CI Skip]" not in message and "[skip ci]" not in message.lower():
+        commit_msg = f"{message} [CI Skip]"
 
     reserved = {"archive", "media", "static", "articles"}
     trend_rel = str(trend_dir.relative_to(root)).replace("\\", "/")

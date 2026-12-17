@@ -46,7 +46,13 @@ def publish_to_github(
         raise RuntimeError(f"News export {news_dir} is not under repo root {root}") from exc
 
     rel_paths = [str(rel_site)]
-    for extra in ("sitemap-priority.xml", "robots.txt", "sitemap_index.xml", "index.html"):
+    for extra in (
+        "sitemap-priority.xml",
+        "sitemap-trending-hot.xml",
+        "robots.txt",
+        "sitemap_index.xml",
+        "index.html",
+    ):
         p = root / extra
         if p.is_file():
             try:
@@ -67,7 +73,9 @@ def publish_to_github(
     if db_rel:
         rel_paths.append(db_rel)
 
-    commit_msg = message or f"Publish news {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}"
+    commit_msg = message or f"Publish news {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} [CI Skip]"
+    if message and "[CI Skip]" not in message and "[skip ci]" not in message.lower():
+        commit_msg = f"{message} [CI Skip]"
 
     news_rel = str(rel_site).replace("\\", "/")
     for rel in rel_paths:
