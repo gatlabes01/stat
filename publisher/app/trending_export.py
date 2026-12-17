@@ -247,7 +247,7 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
                 sources = []
             faq_raw = _faq_fallback(topic["keyword"], sources if isinstance(sources, list) else [])
         topic["faq_schema"] = _faq_to_schema(faq_raw)
-        topic["modified_iso"] = to_iso8601(datetime.now(timezone.utc))
+        topic["modified_iso"] = to_iso8601(None)
 
         stories_for_index.append(topic)
 
