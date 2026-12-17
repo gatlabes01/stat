@@ -4,7 +4,7 @@ Everything below runs without manual steps. Monitor: [gatlabes01/stat Actions](h
 
 ## Primary loop (fastest)
 
-1. **Cloudflare Worker** `detailz-publish-trigger` — every minute → `publish-sequential`
+1. **Cloudflare Worker** `detailz-publish-trigger` — every **3 minutes** → `publish-sequential` (queued, never cancelled mid-run)
 2. **Publish news then trending (sequential)** — TMZ + Google Trends → git push `[CI Skip]`
 3. **Deploy** — regenerates `sitemap-headlines.xml` + priority sitemaps → Cloudflare Pages
 4. **Index pulse** — headline IndexNow (3×) → priority → ~8.5k URL full-site blast + RSS hubs
