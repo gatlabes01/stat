@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sloane-in-ferris-buellers-day-off-memba-her/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:01:38+00:00</news:publication_date>
+      <news:title>Sloane In 'Ferris Bueller's Day Off' 'Memba…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/prince-harry-and-meghan-markle-denied-overnight-stay-at-royal-residences/</loc>
     <news:news>
       <news:publication>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T21:30:59+00:00</news:publication_date>
       <news:title>Diddy's Yucky Prison Meals Revealed For…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/beyonce-to-perform-with-jay-z-at-super-bowl-halftime-show-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:13:22+00:00</news:publication_date>
-      <news:title>Beyoncé to Perform With Jay-Z at Super Bowl…</news:title>
     </news:news>
   </url>
   <url>
