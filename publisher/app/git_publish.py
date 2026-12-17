@@ -149,7 +149,7 @@ def publish_to_github(
         )
     elif SETTINGS.indexnow_key:
         from_sitemap = parse_sitemap_locs(news_dir / "sitemap.xml")
-        urls = merge_indexnow_urls([[_abs_url("/")], from_sitemap])
+        urls = merge_indexnow_urls([_abs_url("/")], from_sitemap)
         if urls:
             instant = {
                 "indexnow_full": submit_indexnow(SETTINGS.site_url, SETTINGS.indexnow_key, urls)

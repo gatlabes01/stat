@@ -124,7 +124,7 @@ def publish_trending_to_github(
         fresh = [_abs_url(f"/{s}/") for s in (new_slugs or []) if s]
         hot_map = parse_sitemap_locs(trend_dir / "sitemap-hot.xml")
         from_sitemap = parse_sitemap_locs(trend_dir / "sitemap.xml")
-        urls = merge_indexnow_urls([[_abs_url("/")], fresh, hot_map, from_sitemap])
+        urls = merge_indexnow_urls([_abs_url("/")], fresh, hot_map, from_sitemap)
         if urls:
             indexnow = submit_indexnow(host, SETTINGS.indexnow_key, urls)
             if fresh:

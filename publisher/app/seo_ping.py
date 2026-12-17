@@ -206,21 +206,21 @@ def notify_instant_news_release(
     }
 
     if indexnow_key and fresh:
-        priority = merge_indexnow_urls([fresh, [feed], ping_pack[:3]])
+        priority = merge_indexnow_urls(fresh, [feed], ping_pack[:3])
         report["indexnow_priority"] = submit_indexnow(site, indexnow_key, priority)
 
         wait = max(0.0, float(deploy_wait_seconds))
         if wait and retry_attempts > 0:
             time.sleep(wait)
         for attempt in range(max(0, retry_attempts)):
-            retry_urls = merge_indexnow_urls([fresh, [feed]])
+            retry_urls = merge_indexnow_urls(fresh, [feed])
             if not retry_urls:
                 break
             result = submit_indexnow(site, indexnow_key, retry_urls)
             report["indexnow_retry"].append({"attempt": attempt + 1, **result})
 
     if indexnow_key and not fresh:
-        report["indexnow_full"] = submit_indexnow(site, indexnow_key, merge_indexnow_urls([ping_pack]))
+        report["indexnow_full"] = submit_indexnow(site, indexnow_key, merge_indexnow_urls(ping_pack))
 
     report["sitemap_ping"] = ping_sitemaps(ping_pack)
     return report
