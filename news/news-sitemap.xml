@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-why-is-trump-fighting-a-losing-battle-over-epstein-files/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:51:52+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' Why Is Trump Fighting…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/missing-plane-case-in-new-hampshire-pilot-may-have-fled-the-country-police-say/</loc>
     <news:news>
       <news:publication>
@@ -4058,6 +4069,28 @@
       </news:publication>
       <news:publication_date>2026-12-10T17:15:09+00:00</news:publication_date>
       <news:title>Bryan Kohberger Appears in Court, Attorney's…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:14:59+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-ai-will-loot-banks-accounts-feds-wont-help/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:14:59+00:00</news:publication_date>
+      <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
 </urlset>
