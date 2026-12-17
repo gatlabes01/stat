@@ -50,6 +50,7 @@ def publish_to_github(
     rel_paths = [str(rel_site)]
     for extra in (
         "sitemap-priority.xml",
+        "sitemap-headlines.xml",
         "sitemap-trending-hot.xml",
         "robots.txt",
         "sitemap_index.xml",

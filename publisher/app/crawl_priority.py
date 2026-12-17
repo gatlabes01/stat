@@ -37,6 +37,14 @@ def hot_traffic_threshold() -> int:
     return int(os.environ.get("HOT_TRAFFIC_SCORE", "1200"))
 
 
+def priority_sitemap_cap() -> int:
+    return max(100, int(os.environ.get("PRIORITY_SITEMAP_CAP", "600")))
+
+
+def headline_sitemap_cap() -> int:
+    return max(50, int(os.environ.get("HEADLINE_SITEMAP_CAP", "120")))
+
+
 def topic_published_at(topic: dict, published_by_slug: dict[str, str]) -> datetime | None:
     slug = topic.get("slug") or ""
     raw = published_by_slug.get(slug) or topic.get("published_at")
@@ -201,49 +209,100 @@ def write_trending_sitemap_files(
         )
 
 
+def collect_strongest_crawl_urls(repo_root: Path, site: str, *, cap: int | None = None) -> list[str]:
+    """Headline-first URL list for IndexNow and sitemap-priority (news + hot trending)."""
+    limit = cap if cap is not None else priority_sitemap_cap()
+    site = site.rstrip("/")
+    hubs = {f"{site}/", f"{site}/news/", f"{site}/trending/"}
+    ordered_sources = (
+        ("news/news-sitemap.xml", 220),
+        ("trending/sitemap-hot.xml", 120),
+        ("sitemap-trending-hot.xml", 80),
+        ("news/sitemap.xml", 280),
+        ("trending/sitemap.xml", 120),
+    )
+    out: list[str] = [f"{site}/", f"{site}/news/", f"{site}/trending/"]
+    seen = set(out)
+    for rel, sub_cap in ordered_sources:
+        path = repo_root / rel
+        if not path.is_file():
+            continue
+        kept = 0
+        for loc in parse_sitemap_locs(path):
+            if loc in seen or loc.rstrip("/") in {h.rstrip("/") for h in hubs}:
+                continue
+            if not loc.startswith(site + "/"):
+                continue
+            seen.add(loc)
+            out.append(loc)
+            kept += 1
+            if kept >= sub_cap or len(out) >= limit:
+                break
+        if len(out) >= limit:
+            break
+    return out[:limit]
+
+
+def write_headline_sitemap(repo_root: Path) -> Path | None:
+    site = _public_site()
+    if not site:
+        return None
+    urls = collect_strongest_crawl_urls(
+        repo_root, site, cap=headline_sitemap_cap()
+    )
+    if len(urls) < 4:
+        return None
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    rows = [(u, today) for u in urls]
+    meta: list[tuple[str, str]] = []
+    news_prefix = f"{site}/news/"
+    trend_prefix = f"{site}/trending/"
+    for u in urls:
+        if u.endswith("/news/") or u.endswith("/trending/") or u == f"{site}/":
+            meta.append(("hourly", "0.95"))
+        elif u.startswith(news_prefix):
+            meta.append(("hourly", "1.0"))
+        elif u.startswith(trend_prefix):
+            meta.append(("hourly", "0.98"))
+        else:
+            meta.append(("daily", "0.92"))
+    out = repo_root / "sitemap-headlines.xml"
+    out.write_text(
+        "\n".join(
+            _urlset_lines(rows, changefreq="hourly", priority="0.95", per_url_meta=meta)
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    return out
+
+
 def refresh_root_priority_sitemap(repo_root: Path) -> Path:
     """Small combined sitemap for Google crawl priority (news + recent trending)."""
     site = SETTINGS.site_url.rstrip("/")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    urls: list[tuple[str, str]] = [
-        (f"{site}/", today),
-        (f"{site}/news/", today),
-        (f"{site}/trending/", today),
-    ]
-    news_map = repo_root / "news"
-    for name in ("sitemap.xml", "news-sitemap.xml"):
-        path = news_map / name
-        if path.is_file():
-            for loc in parse_sitemap_locs(path):
-                if loc.endswith("/news/"):
-                    continue
-                urls.append((loc, today))
-    trend_hot = repo_root / "trending" / "sitemap-hot.xml"
-    if trend_hot.is_file():
-        for loc in parse_sitemap_locs(trend_hot):
-            if loc.endswith("/trending/"):
-                continue
-            urls.append((loc, today))
-    trend_main = repo_root / "trending" / "sitemap.xml"
-    if trend_main.is_file():
-        for loc in parse_sitemap_locs(trend_main):
-            if loc.endswith("/trending/"):
-                continue
-            urls.append((loc, today))
-
-    seen: set[str] = set()
-    deduped: list[tuple[str, str]] = []
-    for loc, lm in urls:
-        if loc in seen:
-            continue
-        seen.add(loc)
-        deduped.append((loc, lm))
+    strongest = collect_strongest_crawl_urls(repo_root, site)
+    deduped = [(loc, today) for loc in strongest]
 
     out = repo_root / "sitemap-priority.xml"
+    meta: list[tuple[str, str]] = []
+    for loc, _ in deduped:
+        if loc.endswith("/news/") or loc.endswith("/trending/") or loc == f"{site}/":
+            meta.append(("hourly", "0.95"))
+        elif "/news/" in loc:
+            meta.append(("hourly", "1.0"))
+        elif loc.startswith(f"{site}/trending/"):
+            meta.append(("hourly", "0.98"))
+        else:
+            meta.append(("daily", "0.9"))
     out.write_text(
-        "\n".join(_urlset_lines(deduped, changefreq="daily", priority="0.9")) + "\n",
+        "\n".join(
+            _urlset_lines(deduped, changefreq="daily", priority="0.9", per_url_meta=meta)
+        )
+        + "\n",
         encoding="utf-8",
     )
+    write_headline_sitemap(repo_root)
     return out
 
 
@@ -259,7 +318,7 @@ def update_root_robots(repo_root: Path) -> None:
     if not site:
         return
     path = repo_root / "robots.txt"
-    extras = [f"Sitemap: {site}/sitemap-priority.xml"]
+    extras = [f"Sitemap: {site}/sitemap-priority.xml", f"Sitemap: {site}/sitemap-headlines.xml"]
     for rel in (
         "news/sitemap.xml",
         "news/news-sitemap.xml",
@@ -303,6 +362,7 @@ def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
         return
     for rel in (
         "/sitemap-priority.xml",
+        "/sitemap-headlines.xml",
         "/sitemap-trending-hot.xml",
         "/news/sitemap.xml",
         "/news/news-sitemap.xml",
@@ -391,17 +451,24 @@ def run_index_surge(repo_root: Path) -> dict:
     urls = parse_sitemap_locs(priority_path)
     site = SETTINGS.site_url.rstrip("/")
     report: dict = {"url_count": len(urls), "indexnow": {"skipped": True}, "sitemap_ping": {}}
+    headline_urls = (
+        parse_sitemap_locs(repo_root / "sitemap-headlines.xml")
+        if (repo_root / "sitemap-headlines.xml").is_file()
+        else []
+    )
     hot_urls = (
         parse_sitemap_locs(repo_root / "trending" / "sitemap-hot.xml")
         if (repo_root / "trending" / "sitemap-hot.xml").is_file()
         else []
     )
-    index_urls = merge_indexnow_urls(hot_urls, urls)
+    index_urls = merge_indexnow_urls(headline_urls, hot_urls, urls)
     if SETTINGS.indexnow_key and index_urls:
         report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, index_urls)
         if hot_urls:
             report["indexnow_hot"] = submit_indexnow(site, SETTINGS.indexnow_key, hot_urls)
     ping_targets = [
+        f"{site}/sitemap_index.xml",
+        f"{site}/sitemap-headlines.xml",
         f"{site}/sitemap-priority.xml",
         f"{site}/news/sitemap.xml",
         f"{site}/trending/sitemap-hot.xml",

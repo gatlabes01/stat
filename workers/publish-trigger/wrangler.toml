@@ -1,6 +1,7 @@
 name = "detailz-publish-trigger"
 main = "src/index.js"
 compatibility_date = "2024-11-01"
+account_id = "9902812ce46987fa915cd671de1c3808"
 
 [triggers]
 crons = ["* * * * *"]

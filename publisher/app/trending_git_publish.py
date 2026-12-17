@@ -40,6 +40,7 @@ def publish_trending_to_github(
     rel_paths = [str(trend_dir.relative_to(root))]
     for extra in (
         "sitemap-priority.xml",
+        "sitemap-headlines.xml",
         "sitemap-trending-hot.xml",
         "robots.txt",
         "sitemap_index.xml",

@@ -15,6 +15,7 @@ INDEXNOW_POST_ENDPOINTS = (
     "https://api.indexnow.org/IndexNow",
     "https://www.bing.com/indexnow",
     "https://yandex.com/indexnow/indexnow",
+    "https://search.seznam.cz/indexnow",
 )
 
 PUBSUB_HUBS = (
@@ -105,6 +106,7 @@ def submit_indexnow_batched(
 def collect_all_site_urls(repo_root: Path, site_url: str) -> list[str]:
     site = site_url.rstrip("/")
     paths = [
+        "sitemap-headlines.xml",
         "sitemap-priority.xml",
         "news/sitemap.xml",
         "news/news-sitemap.xml",
