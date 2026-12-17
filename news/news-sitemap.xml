@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/michael-jacksons-estate-calls-out-paris-lawyers-claims-they-misunderstand/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:40:33+00:00</news:publication_date>
+      <news:title>Michael Jackson's Estate Calls Out Paris' Lawyers, Claims They Misunderstand Basics of Case</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/convicted-pedophile-teachers-former-colleague-interviewed-about-what-she-saw/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T20:39:27+00:00</news:publication_date>
       <news:title>Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/elderly-womans-19-year-old-situationship-criminal-history-revealed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:06+00:00</news:publication_date>
-      <news:title>Elderly Woman's 19-Year-Old 'Situationship' Criminal History Revealed</news:title>
     </news:news>
   </url>
   <url>
