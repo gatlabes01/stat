@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/convicted-pedophile-teachers-former-colleague-interviewed-about-what-she-saw/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:30:34+00:00</news:publication_date>
+      <news:title>Convicted Pedophile Teacher's Former Colleague Interviewed About What She Saw</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/khloe-kardashians-good-american-ordered-to-pay-9-million-to-cancer-stricken-ex/</loc>
     <news:news>
       <news:publication>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T20:39:27+00:00</news:publication_date>
       <news:title>Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/senator-elect-annie-andrews-adjusting-to-dc-move-no-furniture-or-transportation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:34:44+00:00</news:publication_date>
-      <news:title>Senator-Elect Annie Andrews Adjusting to D.C. Move, No Furniture or Transportation</news:title>
     </news:news>
   </url>
   <url>
