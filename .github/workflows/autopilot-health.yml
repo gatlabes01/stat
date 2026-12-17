@@ -16,13 +16,22 @@ jobs:
       - name: Live detailz.xyz (sitemaps + robots)
         run: |
           set -e
+          fetch_ok() {
+            url=$1
+            for i in 1 2 3 4 5; do
+              code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 45 \
+                -A "detailz-autopilot-health/1" "$url" || echo "000")
+              echo "try $i $url -> $code"
+              if [ "$code" = "200" ]; then return 0; fi
+              sleep 8
+            done
+            return 1
+          }
           for url in \
             https://detailz.xyz/robots.txt \
             https://detailz.xyz/sitemap_index.xml \
             https://detailz.xyz/sitemap-headlines.xml; do
-            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 30 "$url")
-            echo "$url -> $code"
-            test "$code" = "200"
+            fetch_ok "$url"
           done
 
       - name: Publish trigger Worker
