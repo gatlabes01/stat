@@ -357,12 +357,29 @@ def export_static_site(export_dir: Path | None = None) -> dict:
     sitemap_urls = [
         f"  <url><loc>{_abs_url('/')}</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>"
     ]
+    seen_slugs = set()
     for slug, published_at, enriched_at in slugs:
+        if not slug or slug in _SKIP_STORY_DIRS or slug in seen_slugs:
+            continue
+        seen_slugs.add(slug)
         lastmod = _sitemap_lastmod(published_at, enriched_at)
         loc = _abs_url(f"/{slug}/")
         sitemap_urls.append(
             f"  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod>"
             f"<changefreq>weekly</changefreq><priority>0.8</priority></url>"
+        )
+    # Older stories stay on disk after they drop out of the database.
+    # They still need a sitemap URL or Google never discovers them.
+    disk_lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for child in sorted(news_out.iterdir(), key=lambda p: p.name):
+        if not child.is_dir() or child.name in _SKIP_STORY_DIRS or child.name in seen_slugs:
+            continue
+        if not (child / "index.html").is_file():
+            continue
+        seen_slugs.add(child.name)
+        sitemap_urls.append(
+            f"  <url><loc>{_abs_url(f'/{child.name}/')}</loc><lastmod>{disk_lastmod}</lastmod>"
+            f"<changefreq>weekly</changefreq><priority>0.6</priority></url>"
         )
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
