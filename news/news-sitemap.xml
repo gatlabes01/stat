@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/brandi-glanville-says-mysterious-stomach-bump-has-moved-to-her-face/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:30:02+00:00</news:publication_date>
+      <news:title>Brandi Glanville Says Mysterious Stomach Bump Has Moved to Her Face</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/floyd-mayweathers-bankruptcy-battle-intensifies-as-5-more-creditors-join/</loc>
     <news:news>
       <news:publication>
@@ -153,17 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T21:30:59+00:00</news:publication_date>
       <news:title>Diddy's Yucky Prison Meals Revealed For Christmas Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ethan-kleins-alleged-mistress-tamara-joseph-spotted-out-after-making-explosive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:16:18+00:00</news:publication_date>
-      <news:title>Ethan Klein's Alleged Mistress Tamara Joseph Spotted Out After Making Explosive Claims</news:title>
     </news:news>
   </url>
   <url>
