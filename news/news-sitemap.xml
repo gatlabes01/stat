@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/savannah-chrisley-defends-todd-and-julie-for-being-mum-on-brother-chases-new/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:50:56+00:00</news:publication_date>
+      <news:title>Savannah Chrisley Defends Todd and Julie For…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bluefaces-manager-wack-100-arrested-for-terroristic-threats-in-georgia/</loc>
     <news:news>
       <news:publication>
@@ -4025,50 +4036,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:48:40+00:00</news:publication_date>
       <news:title>Luigi Mangione Can Be Tried in State Court For…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/aaron-rodgers-left-car-dealers-suv-dirty-with-dog-hairs-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:33:14+00:00</news:publication_date>
-      <news:title>Aaron Rodgers Left Car Dealer's SUV Dirty With…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/taylor-swift-fuels-pregnancy-rumors-with-latest-public-appearance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:32:05+00:00</news:publication_date>
-      <news:title>Taylor Swift Fuels Pregnancy Rumors With… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/bomb-threat-on-turkish-airlines-leads-to-emergency-landing-at-lax/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:15:37+00:00</news:publication_date>
-      <news:title>Bomb Threat on Turkish Airlines Leads To…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nicky-hilton-apologizes-for-insensitive-comments-about-former-nannys-lobster/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:57:43+00:00</news:publication_date>
-      <news:title>Nicky Hilton Apologizes For ‘Insensitive’…</news:title>
     </news:news>
   </url>
 </urlset>
