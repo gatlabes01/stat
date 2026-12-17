@@ -125,7 +125,7 @@ jobs:
 
   deploy:
     needs: trending
-    if: needs.news.outputs.deploy == 'true' || needs.trending.outputs.deploy == 'true'
+    if: needs.news.result == 'success' && needs.trending.result == 'success'
     runs-on: ubuntu-latest
     concurrency:
       group: deploy-pages
@@ -139,6 +139,7 @@ jobs:
 
   index-pulse:
     needs: deploy
+    if: needs.deploy.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -167,9 +168,14 @@ jobs:
           PRIORITY_SITEMAP_CAP: "800"
           NEWS_SITEMAP_HOURS: "168"
         run: |
+          ran=0
           for f in pulse-news/.detailz-pulse.json pulse-trending/.detailz-pulse.json; do
             if [ -f "$f" ]; then
               cp "$f" .detailz-pulse.json
               python publisher/tools/post_deploy_pulse.py
+              ran=1
             fi
           done
+          if [ "$ran" -eq 0 ]; then
+            python publisher/tools/index_surge.py
+          fi

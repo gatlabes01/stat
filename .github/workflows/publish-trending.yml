@@ -3,11 +3,7 @@ name: Publish trending searches
 on:
   schedule:
     - cron: "0,5,10,15,20,25,30,35,40,45,50,55 * * * *"
-  push:
-    branches: [main]
-    paths:
-      - publisher/**
-      - .github/workflows/publish-trending.yml
+  workflow_dispatch:
   repository_dispatch:
     types: [publish-trending]
 
@@ -133,6 +129,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           name: detailz-pulse-trending
 
@@ -150,4 +147,10 @@ jobs:
           REPO_ROOT: ${{ github.workspace }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           INDEXNOW_BLAST_ALL: "1"
-        run: python publisher/tools/post_deploy_pulse.py
+          INDEXNOW_HEADLINE_RETRIES: "3"
+        run: |
+          if [ -f .detailz-pulse.json ]; then
+            python publisher/tools/post_deploy_pulse.py
+          else
+            python publisher/tools/index_surge.py
+          fi
