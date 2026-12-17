@@ -1,4 +1,5 @@
-{% macro trending_article_seo(title, h1, description, canonical, image_abs, published_iso, modified_iso, keyword, slug, faq_items, site_name, site_url, trending_hub_url) %}
+{% macro trending_article_seo(title, h1, description, canonical, image_abs, published_iso, modified_iso, keyword, slug, faq_items, site_name, site_url, trending_hub_url, seo_keywords='') %}
+{% if seo_keywords %}<meta name="keywords" content="{{ seo_keywords }}">{% endif %}
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="{{ site_name }}">

@@ -5,7 +5,7 @@
 {% set h1 = topic['h1'] or topic['keyword'] %}
 {% set description = topic['meta_description_short'] or topic['meta_description'] or title %}
 {% set deck = topic['list_deck'] or description %}
-{% set seo = trending_article_seo(title, h1, description, canonical, topic['image_url_abs'] or '', topic['published_iso'], topic['modified_iso'], topic['keyword'], topic['slug'], topic['faq_schema'], site_name, site_url, trending_hub_url) %}
+{% set seo = trending_article_seo(title, h1, description, canonical, topic['image_url_abs'] or '', topic['published_iso'], topic['modified_iso'], topic['keyword'], topic['slug'], topic['faq_schema'], site_name, site_url, trending_hub_url, topic['seo_keywords'] or topic['keyword']) %}
 {{ voice_head(title, description, canonical, seo, 'wp-singular single single-post vce-single category-trending', 'trending', abs_url('/feed.xml')) }}
 {{ adsense_unit('vce-ad-below-header vce-ad-container') }}
 <div id="mks-breadcrumbs" class="container mks-bredcrumbs-container">

@@ -10,7 +10,7 @@ import httpx
 
 from app.config import SETTINGS
 from app.trending_rss import TrendItem, TrendNewsItem
-from app.trending_titles import apply_polished_titles, smart_display
+from app.trending_titles import apply_polished_titles, hot_traffic_threshold, smart_display
 from app.voice import voice_prompt_section
 
 logger = logging.getLogger(__name__)
@@ -117,19 +117,36 @@ def _strip_google_jargon(text: str) -> str:
 def _fallback_paragraphs(item: TrendItem) -> list[str]:
     name = _keyword_label(item.keyword)
     paras: list[str] = []
+    hot = item.traffic_score >= hot_traffic_threshold()
 
     if item.news:
         lead = item.news[0]
         later = item.news[1] if len(item.news) > 1 else None
-        if later and later.title:
+        if hot:
+            paras.append(
+                f"{name} is driving heavy search interest right now. "
+                f"The lead report, from {lead.source or 'the first outlet'}: "
+                f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
+            )
+            if later and later.title:
+                paras.append(
+                    f"More on {name}: {_strip_google_jargon(later.title).rstrip('.')}."
+                    + (f" ({later.source})" if later.source else "")
+                )
+        elif later and later.title:
             paras.append(
                 f"The follow-up on {name} is {_strip_google_jargon(later.title).rstrip('.')}."
                 + (f" ({later.source})" if later.source else "")
             )
-        paras.append(
-            f"The main headline, from {lead.source or 'the first report'}: "
-            f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
-        )
+            paras.append(
+                f"The main headline, from {lead.source or 'the first report'}: "
+                f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
+            )
+        else:
+            paras.append(
+                f"The main headline, from {lead.source or 'the first report'}: "
+                f"“{_strip_google_jargon(lead.title).rstrip('.')}.”"
+            )
         quoted = item.news[2:5] if later and later.title else item.news[1:5]
         for n in quoted:
             if not n.title:

@@ -1,8 +1,8 @@
 {% from "export/_voice_shell.html" import voice_head, voice_footer %}
 {% from "export/_adsense.html" import adsense_unit %}
 {% from "export/_trending_seo.html" import trending_hub_seo %}
-{% set title = 'Trending | Detailz' %}
-{% set description = 'Stories and topics in the news right now on Detailz.' %}
+{% set title = 'Trending News & Hot Searches Today | Detailz' %}
+{% set description = 'Live trending searches in the US: breaking headlines, updates, and Detailz roundups on the hottest topics people are reading about right now.' %}
 {% set canonical = abs_url('/') %}
 {% set seo = trending_hub_seo(title, description, canonical, item_list, site_name, site_url) %}
 {{ voice_head(title, description, canonical, seo, 'archive category-trending', 'trending', abs_url('/feed.xml')) }}

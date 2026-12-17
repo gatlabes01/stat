@@ -15,10 +15,13 @@ from app import trending_db as tdb
 from app.htmltext import decode_html_text
 from app.crawl_priority import (
     ensure_sitemap_index_priority,
+    hot_topics,
+    rank_topics_by_heat,
     refresh_homepage_latest,
     refresh_root_priority_sitemap,
     split_topics_recent,
     update_root_robots,
+    write_hot_trending_sitemap,
     write_trending_sitemap_files,
 )
 from app.seo_ping import ensure_indexnow_key_file
@@ -279,6 +282,8 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
         for t in stories_for_index
         if t.get("slug") and _local_thumb_file(t["slug"], media_src, export_media)
     ]
+    published_by_slug_pre = {slug: published_at for slug, published_at in slugs}
+    stories_for_index = rank_topics_by_heat(stories_for_index, published_by_slug_pre)
     dropped = []
     for child in list(trend_out.iterdir()):
         if not child.is_dir() or child.name in _SKIP_TOPIC_DIRS:
@@ -346,10 +351,17 @@ def export_trending_site(export_dir: Path | None = None) -> dict:
     write_trending_sitemap_files(
         trend_out, recent_topics, archive_topics, published_by_slug, _abs_url
     )
+    write_hot_trending_sitemap(
+        trend_out,
+        hot_topics(stories_for_index, published_by_slug),
+        published_by_slug,
+        _abs_url,
+    )
 
     robot_lines = [
         "User-agent: *",
         "Allow: /",
+        f"Sitemap: {_abs_url('/sitemap-hot.xml')}",
         f"Sitemap: {_abs_url('/sitemap.xml')}",
     ]
     if archive_topics and (trend_out / "sitemap-archive.xml").is_file():

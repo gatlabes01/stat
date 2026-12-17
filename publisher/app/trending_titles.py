@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 
 from app.htmltext import decode_html_text
@@ -54,6 +55,20 @@ def _short_angle(news_title: str, max_words: int = 9) -> str:
     if len(words) > max_words:
         t = " ".join(words[:max_words]).rstrip(",;:") + "…"
     return t
+
+
+def hot_traffic_threshold() -> int:
+    return int(os.environ.get("HOT_TRAFFIC_SCORE", "2500"))
+
+
+def _primary_angle(keyword: str, news_titles: list[str]) -> str:
+    """Keyword-first title for high-volume Trends queries."""
+    subj = smart_display(keyword)
+    if news_titles:
+        angle = _short_angle(news_titles[0], 10)
+        base = f"{subj}: {angle}"
+        return base if len(base) <= 72 else f"{subj}: {angle[:52].rsplit(' ', 1)[0]}"
+    return f"{subj} news today"
 
 
 def _secondary_angle(keyword: str, news_titles: list[str]) -> str:
@@ -111,13 +126,55 @@ def human_list_deck(keyword: str, news_titles: list[str]) -> str:
     return re.sub(r"\s+", " ", text)[:300]
 
 
+def human_hot_seo_title(keyword: str, news_titles: list[str]) -> str:
+    suffix = " | Detailz"
+    subj = smart_display(keyword)
+    base = f"{subj} Trending News"
+    limit = 60 - len(suffix)
+    if len(base) > limit:
+        base = subj[:limit].rsplit(" ", 1)[0]
+    return f"{base}{suffix}"
+
+
+def human_hot_meta_description(keyword: str, news_titles: list[str]) -> str:
+    subj = smart_display(keyword)
+    if news_titles:
+        text = f"{subj} trending now. Latest: {_clean_news_line(news_titles[0])}"
+        if len(news_titles) > 1:
+            text += f" Also: {_clean_news_line(news_titles[1])[:60]}."
+    else:
+        text = f"{subj} is trending — live roundup of what major outlets report."
+    return re.sub(r"\s+", " ", text)[:160]
+
+
+def human_hot_list_deck(keyword: str, news_titles: list[str]) -> str:
+    subj = smart_display(keyword)
+    if news_titles:
+        text = (
+            f"{subj} is among today's hot searches. Top headline: {_clean_news_line(news_titles[0])}."
+        )
+        if len(news_titles) > 1:
+            text += f" Also in the news: {_clean_news_line(news_titles[1])}."
+    else:
+        text = f"{subj} — what people are searching right now, with linked reporting."
+    return re.sub(r"\s+", " ", text)[:300]
+
+
 def apply_polished_titles(topic: dict) -> dict:
     kw = topic.get("keyword") or ""
     news = _news_titles_from_topic(topic)
-    topic["display_title"] = human_list_title(kw, news)
-    topic["h1"] = human_h1(kw, news)
-    topic["seo_title"] = human_seo_title(kw, news)
-    topic["meta_description"] = human_meta_description(kw, news)
+    hot = int(topic.get("traffic_score") or 0) >= hot_traffic_threshold()
+    if hot:
+        topic["display_title"] = _primary_angle(kw, news)
+        topic["h1"] = _primary_angle(kw, news)
+        topic["seo_title"] = human_hot_seo_title(kw, news)
+        topic["meta_description"] = human_hot_meta_description(kw, news)
+        topic["list_deck"] = human_hot_list_deck(kw, news)
+    else:
+        topic["display_title"] = human_list_title(kw, news)
+        topic["h1"] = human_h1(kw, news)
+        topic["seo_title"] = human_seo_title(kw, news)
+        topic["meta_description"] = human_meta_description(kw, news)
+        topic["list_deck"] = human_list_deck(kw, news)
     topic["meta_description_short"] = topic["meta_description"][:300]
-    topic["list_deck"] = human_list_deck(kw, news)
     return topic

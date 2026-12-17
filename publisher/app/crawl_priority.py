@@ -11,6 +11,7 @@ from pathlib import Path
 from app.config import SETTINGS
 from app.format_dates import parse_utc
 from app.seo_ping import (
+    merge_indexnow_urls,
     parse_sitemap_locs,
     ping_sitemaps,
     submit_indexnow,
@@ -25,39 +26,126 @@ def sitemap_cap() -> int:
     return max(50, int(os.environ.get("TRENDING_SITEMAP_CAP", "250")))
 
 
+def hot_sitemap_cap() -> int:
+    return max(20, int(os.environ.get("TRENDING_HOT_SITEMAP_CAP", "100")))
+
+
+def hot_traffic_threshold() -> int:
+    return int(os.environ.get("HOT_TRAFFIC_SCORE", "2500"))
+
+
 def topic_published_at(topic: dict, published_by_slug: dict[str, str]) -> datetime | None:
     slug = topic.get("slug") or ""
     raw = published_by_slug.get(slug) or topic.get("published_at")
     return parse_utc(raw)
 
 
+def topic_heat_rank(
+    topic: dict, published_by_slug: dict[str, str], *, now: datetime | None = None
+) -> tuple[int, float, str]:
+    """Higher sort key = hotter for Google/Bing crawl priority."""
+    score = int(topic.get("traffic_score") or 0)
+    dt = topic_published_at(topic, published_by_slug)
+    ref = now or datetime.now(timezone.utc)
+    recency_boost = 0
+    if dt:
+        age_h = max(0.0, (ref - dt.astimezone(timezone.utc)).total_seconds() / 3600.0)
+        recency_boost = int(max(0.0, 72.0 - age_h) * 80)
+    pub = published_by_slug.get(topic.get("slug") or "") or topic.get("published_at") or ""
+    return (score + recency_boost, dt.timestamp() if dt else 0.0, pub)
+
+
+def rank_topics_by_heat(
+    topics: list[dict], published_by_slug: dict[str, str]
+) -> list[dict]:
+    now = datetime.now(timezone.utc)
+    return sorted(
+        topics,
+        key=lambda t: topic_heat_rank(t, published_by_slug, now=now),
+        reverse=True,
+    )
+
+
+def hot_topics(
+    topics: list[dict], published_by_slug: dict[str, str], *, limit: int | None = None
+) -> list[dict]:
+    cap = limit if limit is not None else hot_sitemap_cap()
+    min_score = hot_traffic_threshold()
+    ranked = rank_topics_by_heat(topics, published_by_slug)
+    out: list[dict] = []
+    for topic in ranked:
+        if int(topic.get("traffic_score") or 0) < min_score:
+            break
+        out.append(topic)
+        if len(out) >= cap:
+            break
+    if len(out) < min(12, cap):
+        for topic in ranked:
+            if topic in out:
+                continue
+            out.append(topic)
+            if len(out) >= min(12, cap):
+                break
+    return out
+
+
 def split_topics_recent(
     topics: list[dict], published_by_slug: dict[str, str], *, days: int | None = None
 ) -> tuple[list[dict], list[dict]]:
-    """Primary sitemap = newest N URLs (crawl budget); archive holds the long tail."""
-    del days  # reserved for future date-window tuning
+    """Primary sitemap = hottest + freshest URLs; archive holds the long tail."""
+    del days
     cap = sitemap_cap()
-    ranked = sorted(
-        topics,
-        key=lambda t: topic_published_at(t, published_by_slug)
-        or datetime.min.replace(tzinfo=timezone.utc),
-        reverse=True,
-    )
+    ranked = rank_topics_by_heat(topics, published_by_slug)
     return ranked[:cap], ranked[cap:]
 
 
-def _urlset_lines(urls: list[tuple[str, str]], *, changefreq: str, priority: str) -> list[str]:
+def _urlset_lines(
+    urls: list[tuple[str, str]],
+    *,
+    changefreq: str,
+    priority: str,
+    per_url_meta: list[tuple[str, str]] | None = None,
+) -> list[str]:
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ]
-    for loc, lastmod in urls:
+    meta = per_url_meta or []
+    for i, (loc, lastmod) in enumerate(urls):
+        cf, pri = (meta[i] if i < len(meta) else (changefreq, priority))
         lines.append(
             f"  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod>"
-            f"<changefreq>{changefreq}</changefreq><priority>{priority}</priority></url>"
+            f"<changefreq>{cf}</changefreq><priority>{pri}</priority></url>"
         )
     lines.append("</urlset>")
     return lines
+
+
+def write_hot_trending_sitemap(
+    trend_out: Path,
+    hot_list: list[dict],
+    published_by_slug: dict[str, str],
+    abs_url,
+) -> Path | None:
+    if not hot_list:
+        return None
+    lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    urls: list[tuple[str, str]] = [(abs_url("/"), lastmod)]
+    meta: list[tuple[str, str]] = [("hourly", "0.95")]
+    for topic in hot_list:
+        slug = topic["slug"]
+        lm = (published_by_slug.get(slug) or topic.get("published_at") or lastmod)[:10]
+        urls.append((abs_url(f"/{slug}/"), lastmod))
+        meta.append(("hourly", "1.0"))
+    path = trend_out / "sitemap-hot.xml"
+    path.write_text(
+        "\n".join(
+            _urlset_lines(urls, changefreq="hourly", priority="0.9", per_url_meta=meta)
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    return path
 
 
 def write_trending_sitemap_files(
@@ -80,8 +168,26 @@ def write_trending_sitemap_files(
         return out
 
     recent_urls = rows(recent_topics)
+    hot_slugs = {
+        t["slug"]
+        for t in hot_topics(recent_topics, published_by_slug)
+        if t.get("slug")
+    }
+    meta: list[tuple[str, str]] = []
+    for loc, _lm in recent_urls:
+        if loc.endswith("/trending/"):
+            meta.append(("hourly", "0.9"))
+        elif any(f"/{slug}/" in loc for slug in hot_slugs):
+            meta.append(("hourly", "1.0"))
+        else:
+            meta.append(("daily", "0.85"))
     (trend_out / "sitemap.xml").write_text(
-        "\n".join(_urlset_lines(recent_urls, changefreq="daily", priority="0.85")) + "\n",
+        "\n".join(
+            _urlset_lines(
+                recent_urls, changefreq="daily", priority="0.85", per_url_meta=meta
+            )
+        )
+        + "\n",
         encoding="utf-8",
     )
     if archive_topics:
@@ -109,6 +215,12 @@ def refresh_root_priority_sitemap(repo_root: Path) -> Path:
                 if loc.endswith("/news/"):
                     continue
                 urls.append((loc, today))
+    trend_hot = repo_root / "trending" / "sitemap-hot.xml"
+    if trend_hot.is_file():
+        for loc in parse_sitemap_locs(trend_hot):
+            if loc.endswith("/trending/"):
+                continue
+            urls.append((loc, today))
     trend_main = repo_root / "trending" / "sitemap.xml"
     if trend_main.is_file():
         for loc in parse_sitemap_locs(trend_main):
@@ -144,12 +256,16 @@ def update_root_robots(repo_root: Path) -> None:
     if not site:
         return
     path = repo_root / "robots.txt"
-    extras = [
-        f"Sitemap: {site}/sitemap-priority.xml",
-        f"Sitemap: {site}/news/sitemap.xml",
-        f"Sitemap: {site}/trending/sitemap.xml",
-        f"Sitemap: {site}/trending/sitemap-archive.xml",
-    ]
+    extras = [f"Sitemap: {site}/sitemap-priority.xml"]
+    for rel in (
+        "news/sitemap.xml",
+        "news/news-sitemap.xml",
+        "trending/sitemap-hot.xml",
+        "trending/sitemap.xml",
+        "trending/sitemap-archive.xml",
+    ):
+        if (repo_root / rel).is_file():
+            extras.append(f"Sitemap: {site}/{rel}")
     if not path.is_file():
         path.write_text("User-agent: *\nAllow: /\n" + "\n".join(extras) + "\n", encoding="utf-8")
         return
@@ -186,6 +302,7 @@ def ensure_sitemap_index_priority(repo_root: Path, lastmod: str) -> None:
         "/sitemap-priority.xml",
         "/news/sitemap.xml",
         "/news/news-sitemap.xml",
+        "/trending/sitemap-hot.xml",
         "/trending/sitemap.xml",
         "/trending/sitemap-archive.xml",
         "/gta6/sitemap.xml",
@@ -221,7 +338,12 @@ def refresh_homepage_latest(repo_root: Path) -> None:
         links.append((clean + "/", label[:90]))
         return True
 
-    for rel, limit in (("news/sitemap.xml", 12), ("trending/sitemap.xml", 12)):
+    for rel, limit in (
+        ("trending/sitemap-hot.xml", 18),
+        ("news/news-sitemap.xml", 8),
+        ("news/sitemap.xml", 6),
+        ("trending/sitemap.xml", 6),
+    ):
         path = repo_root / rel
         if not path.is_file():
             continue
@@ -265,11 +387,20 @@ def run_index_surge(repo_root: Path) -> dict:
     urls = parse_sitemap_locs(priority_path)
     site = SETTINGS.site_url.rstrip("/")
     report: dict = {"url_count": len(urls), "indexnow": {"skipped": True}, "sitemap_ping": {}}
-    if SETTINGS.indexnow_key and urls:
-        report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, urls)
+    hot_urls = (
+        parse_sitemap_locs(repo_root / "trending" / "sitemap-hot.xml")
+        if (repo_root / "trending" / "sitemap-hot.xml").is_file()
+        else []
+    )
+    index_urls = merge_indexnow_urls(hot_urls, urls)
+    if SETTINGS.indexnow_key and index_urls:
+        report["indexnow"] = submit_indexnow(site, SETTINGS.indexnow_key, index_urls)
+        if hot_urls:
+            report["indexnow_hot"] = submit_indexnow(site, SETTINGS.indexnow_key, hot_urls)
     ping_targets = [
         f"{site}/sitemap-priority.xml",
         f"{site}/news/sitemap.xml",
+        f"{site}/trending/sitemap-hot.xml",
         f"{site}/trending/sitemap.xml",
         f"{site}/trending/sitemap-archive.xml",
         f"{site}/sitemap_index.xml",
