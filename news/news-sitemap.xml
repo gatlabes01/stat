@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/beloved-family-dog-quinn-reportedly-stabbed-to-death-by-2-juveniles/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T12:52:21+00:00</news:publication_date>
+      <news:title>Beloved Family Dog Quinn Reportedly Stabbed to…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/hayden-panettieres-alleged-drug-dealer-could-be-arrested-soon/</loc>
     <news:news>
       <news:publication>
@@ -3814,7 +3825,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T12:46:29+00:00</news:publication_date>
+      <news:publication_date>2026-12-19T13:11:10+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3825,7 +3836,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T12:46:29+00:00</news:publication_date>
+      <news:publication_date>2026-12-19T13:11:10+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
