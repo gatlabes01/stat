@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/tsa-officers-discover-knife-wrapped-in-tin-foil-inside-passengers-knee-pads/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:00:47+00:00</news:publication_date>
+      <news:title>TSA Officers Discover Knife Wrapped in Tin…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/ex-arbys-worker-says-spitting-in-food-isnt-felony-poisoning-in-herpes-case/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:54:36+00:00</news:publication_date>
+      <news:title>Ex-Arby's Worker Says Spitting in Food Isn't…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/i-play-rocky-star-anthony-ippolito-ready-to-indulge-over-christmas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:32:32+00:00</news:publication_date>
+      <news:title>'I Play Rocky' Star Anthony Ippolito Ready to…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/chrisean-rock-florida-woman-sues-over-alleged-threats-after-reporting-child/</loc>
     <news:news>
       <news:publication>
@@ -3786,46 +3819,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-grilled-over-britney-spears-breakup-by-keke-palmer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:00:38+00:00</news:publication_date>
-      <news:title>Justin Timberlake Grilled Over Britney Spears……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/michael-b-jordan-goes-shirtless-shows-off-ripped-physique-on-miami-vice-85-set/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:58:31+00:00</news:publication_date>
-      <news:title>Michael B. Jordan Goes Shirtless, Shows Off… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/austin-butler-shows-off-massive-biceps-on-miami-vice-85-set/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:42:20+00:00</news:publication_date>
-      <news:title>Austin Butler Shows Off Massive Biceps on… |…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T01:27:46+00:00</news:publication_date>
+      <news:publication_date>2026-12-19T06:40:40+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3836,7 +3836,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T01:27:46+00:00</news:publication_date>
+      <news:publication_date>2026-12-19T06:40:40+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
