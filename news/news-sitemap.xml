@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/deadly-explosives-factory-blast-work-of-russian-spies-us-intelligence-believes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:54:22+00:00</news:publication_date>
+      <news:title>Deadly Explosives Factory Blast Work of…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kylie-jenner-timothee-chalamet-head-to-snl-afterparties-after-f-bomb-drop/</loc>
     <news:news>
       <news:publication>
@@ -3720,24 +3731,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/virginia-giuffre-describes-allegedly-graphic-sex-acts-with-former-prince-andrew/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:55:34+00:00</news:publication_date>
-      <news:title>Virginia Giuffre Describes Allegedly Graphic……</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T14:26:21+00:00</news:publication_date>
+      <news:publication_date>2026-12-20T14:59:21+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3748,7 +3748,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T14:26:21+00:00</news:publication_date>
+      <news:publication_date>2026-12-20T14:59:21+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
