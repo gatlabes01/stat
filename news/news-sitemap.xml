@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/amanda-bynes-seemingly-spotted-with-nitrous-oxide-canister-on-la-sidewalk/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:10:59+00:00</news:publication_date>
+      <news:title>Amanda Bynes Seemingly Spotted with Nitrous…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/dolly-partons-family-keeping-christmas-traditions-alive-after-her-death/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:00:31+00:00</news:publication_date>
+      <news:title>Dolly Parton's Family Keeping Christmas…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/the-sopranos-star-richard-portnow-dies-by-suicide-at-79/</loc>
     <news:news>
       <news:publication>
@@ -3610,57 +3632,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/porn-star-chantal-danielles-death-gofundme-launched-for-daughter/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:40:20+00:00</news:publication_date>
-      <news:title>Porn Star Chantal Danielle's Death: GoFundMe……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/avengers-doomsday-cast-had-a-blast-on-kai-cenats-stream-despite-backlash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:12:57+00:00</news:publication_date>
-      <news:title>'Avengers: Doomsday' Cast Had a Blast on Kai……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/eagles-team-doctor-on-leave-amid-jalen-hurts-blood-clot-investigation-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:12:31+00:00</news:publication_date>
-      <news:title>Eagles Team Doctor On Leave Amid Jalen Hurts……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/love-island-usa-stars-zach-and-kayda-get-in-heated-street-argument-on-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:00:56+00:00</news:publication_date>
-      <news:title>'Love Island USA' Stars Zach and Kayda Get in……</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-21T23:00:14+00:00</news:publication_date>
+      <news:publication_date>2026-12-21T23:44:04+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3671,7 +3649,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-21T23:00:14+00:00</news:publication_date>
+      <news:publication_date>2026-12-21T23:44:04+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
