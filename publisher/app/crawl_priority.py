@@ -408,24 +408,39 @@ def refresh_homepage_latest(repo_root: Path) -> None:
     links: list[tuple[str, str]] = []
     seen: set[str] = set()
     hubs = {site, f"{site}/news", f"{site}/trending", f"{site}/gta6"}
+    homepage_cap = 18
+
+    def _headline_for(loc: str) -> str:
+        rel = loc[len(site) :].strip("/")
+        page = repo_root / rel / "index.html" if rel else repo_root / "index.html"
+        if page.is_file():
+            raw = page.read_text(encoding="utf-8", errors="ignore")
+            m = re.search(r"<title>(.*?)</title>", raw, re.I | re.S)
+            if m:
+                title = html.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+                title = re.sub(r"\s*\|\s*Detailz\s*$", "", title, flags=re.I).strip()
+                if title:
+                    return title[:110]
+        slug = loc.rstrip("/").rsplit("/", 1)[-1].replace("-", " ").strip()
+        return slug[:90].title() if slug else ""
 
     def add(loc: str) -> bool:
+        if len(links) >= homepage_cap:
+            return False
         clean = loc.split("?", 1)[0].rstrip("/")
         if clean in seen or clean in hubs:
             return False
         seen.add(clean)
-        label = clean.rsplit("/", 1)[-1].replace("-", " ").strip()
+        label = _headline_for(clean + "/")
         if not label:
             return False
-        links.append((clean + "/", label[:90]))
+        links.append((clean + "/", label))
         return True
 
     for rel, limit in (
-        ("sitemap-headlines.xml", 24),
-        ("trending/sitemap-hot.xml", 20),
-        ("news/news-sitemap.xml", 16),
-        ("news/sitemap.xml", 12),
-        ("trending/sitemap.xml", 12),
+        ("sitemap-headlines.xml", 12),
+        ("trending/sitemap-hot.xml", 6),
+        ("news/news-sitemap.xml", 6),
     ):
         path = repo_root / rel
         if not path.is_file():
@@ -436,7 +451,7 @@ def refresh_homepage_latest(repo_root: Path) -> None:
                 continue
             if add(loc):
                 kept += 1
-            if kept >= limit:
+            if kept >= limit or len(links) >= homepage_cap:
                 break
     if links:
         items = "\n".join(

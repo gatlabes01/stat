@@ -51,16 +51,5 @@ def parse_faq_json(raw: str | None) -> list[dict]:
 
 
 def news_faq_fallback(headline: str) -> list[dict]:
-    h = re.sub(r"\s+", " ", headline).strip()
-    if not h:
-        return []
-    return [
-        {
-            "q": f"What is the latest on {h[:80]}?",
-            "a": f"{h} This page stays on that report and the named sources linked in the story.",
-        },
-        {
-            "q": "Where do these facts come from?",
-            "a": "The story links to the original entertainment report and names outlets when the source does.",
-        },
-    ]
+    """Skip generic FAQ blocks; thin Q&A hurts trust more than it helps."""
+    return []
