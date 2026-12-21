@@ -36,6 +36,7 @@ runs:
       shell: bash
       run: |
         python publisher/scripts/prune_pages_deploy.py "${{ github.workspace }}" "${{ runner.temp }}/detailz-pages"
+        python publisher/tools/copy_referenced_uploads.py "${{ github.workspace }}" "${{ runner.temp }}/detailz-pages"
         python -c "import os; n=sum(len(f) for _,_,f in os.walk('${{ runner.temp }}/detailz-pages')); print('files', n)"
 
     - name: Publish to Cloudflare Pages
