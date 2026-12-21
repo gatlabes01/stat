@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/wade-robson-surfaces-on-social-media-after-justin-timberlake-doc-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T23:20:15+00:00</news:publication_date>
+      <news:title>Wade Robson Surfaces on Social Media After…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/socal-man-dressed-as-santa-busted-at-dui-checkpoint/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T22:50:57+00:00</news:publication_date>
+      <news:title>SoCal Man Dressed As Santa Busted At DUI…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/prince-william-kate-middleton-share-family-christmas-card/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T22:26:46+00:00</news:publication_date>
+      <news:title>Prince William &amp; Kate Middleton Share Family…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/j-balvins-ex-valentina-ferrer-gets-sexy-for-skims-christmas-campaign/</loc>
     <news:news>
       <news:publication>
@@ -3676,46 +3709,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/rob-michele-reiners-son-jake-says-nick-didnt-fight-with-dad-at-conan-obrien/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:55:49+00:00</news:publication_date>
-      <news:title>Rob &amp; Michele Reiner's Son Jake Says Nick… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/book-of-mormon-crew-member-dead-after-medical-emergency-in-broadway-theater/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:48:15+00:00</news:publication_date>
-      <news:title>'Book of Mormon' Crew Member Dead After… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/teen-mom-star-briana-dejesus-reveals-major-career-change/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:32:01+00:00</news:publication_date>
-      <news:title>'Teen Mom’ Star Briana DeJesus Reveals Major……</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T22:20:12+00:00</news:publication_date>
+      <news:publication_date>2026-12-21T00:52:15+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3726,7 +3726,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T22:20:12+00:00</news:publication_date>
+      <news:publication_date>2026-12-21T00:52:15+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
