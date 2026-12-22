@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/amanda-bynes-seen-with-apparent-nitrous-oxide-canister-in-new-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:00:28+00:00</news:publication_date>
+      <news:title>Amanda Bynes Seen With Apparent Nitrous Oxide…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/lattos-hot-shots-to-kick-off-her-28th-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:45:03+00:00</news:publication_date>
+      <news:title>Latto's Hot Shots To Kick Off Her 28th Birthday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/guess-who-this-christmas-cutie-turned-into/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:01:02+00:00</news:publication_date>
+      <news:title>Guess Who This Christmas Cutie Turned Into!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/charlie-forde-josie-canseco-and-corey-feldman-help-rescue-beagles-from-testing/</loc>
     <news:news>
       <news:publication>
@@ -21,6 +54,17 @@
       </news:publication>
       <news:publication_date>2026-12-22T02:15:19+00:00</news:publication_date>
       <news:title>Joe Pesci Hasn't Been Approached for 'Home…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/emma-gredes-husband-jens-previously-sued-for-breach-of-contract/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:10:07+00:00</news:publication_date>
+      <news:title>Emma Grede's Husband Jens Previously Sued For…</news:title>
     </news:news>
   </url>
   <url>
@@ -3555,57 +3599,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/las-vegas-strip-club-to-roll-out-ai-robots-for-tech-week/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:00:52+00:00</news:publication_date>
-      <news:title>Las Vegas Strip Club to Roll Out A.I. Robots……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/shay-mitchell-vs-carmen-electra-who-wore-it-better/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:45:21+00:00</news:publication_date>
-      <news:title>Shay Mitchell vs. Carmen Electra Who Wore It……</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/a-list-models-with-shredded-bods-guess-who/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:01:27+00:00</news:publication_date>
-      <news:title>A-List Models With Shredded Bods -- Guess Who!…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jc-chasez-wows-fans-with-surprise-voice-performance-amid-nsync-drama/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:53:39+00:00</news:publication_date>
-      <news:title>JC Chasez Wows Fans With Surprise 'Voice'… |…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-22T03:53:31+00:00</news:publication_date>
+      <news:publication_date>2026-12-22T10:54:00+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3616,7 +3616,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-22T03:53:31+00:00</news:publication_date>
+      <news:publication_date>2026-12-22T10:54:00+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
