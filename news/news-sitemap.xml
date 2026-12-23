@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/justin-timberlake-says-breakdown-over-alleged-abuse-trauma-led-him-to-reconnect/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:13+00:00</news:publication_date>
+      <news:title>Justin Timberlake Says Breakdown Over Alleged…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sugar-ray-leonards-son-arrested-for-nitrous-oxide-possession-public-intoxication/</loc>
     <news:news>
       <news:publication>
@@ -3407,7 +3418,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T09:15:43+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T11:50:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3418,7 +3429,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T09:15:43+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T11:50:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
