@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sugar-ray-leonards-son-arrested-for-nitrous-oxide-possession-public-intoxication/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:00:23+00:00</news:publication_date>
+      <news:title>Sugar Ray Leonard's Son Arrested for Nitrous…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/grinchy-stars-stealing-christmas-in-style/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:45:43+00:00</news:publication_date>
+      <news:title>Grinchy Stars -- Stealing Christmas In Style!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/reporter-sam-coleman-in-die-hard-2-memba-her/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:01:39+00:00</news:publication_date>
+      <news:title>Reporter Sam Coleman in 'Die Hard 2' 'Memba…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jessica-biel-breaks-silence-on-justin-timberlakes-hand-holding-incident/</loc>
     <news:news>
       <news:publication>
@@ -3368,57 +3401,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/blueface-ordered-to-pay-75k-in-las-vegas-strip-club-shooting-lawsuit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:00:44+00:00</news:publication_date>
-      <news:title>Blueface Ordered to Pay $75K in Las Vegas… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alix-earle-turns-26-celebrate-with-her-hottest-pics/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:45:41+00:00</news:publication_date>
-      <news:title>Alix Earle Turns 26 ... Celebrate With Her… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chix-on-netflix-guess-the-celebrity-sex-pass-babe/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:01:56+00:00</news:publication_date>
-      <news:title>Chix On Netflix -- Guess 'The Celebrity Sex… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ghost-adventures-aaron-goodwin-wife-says-he-had-ptsd-before-her-murder-for-hire/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:07+00:00</news:publication_date>
-      <news:title>'Ghost Adventures' Aaron Goodwin: Wife Says…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T04:29:33+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T09:15:43+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3429,7 +3418,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T04:29:33+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T09:15:43+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
