@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/elon-musk-and-ashley-st-clair-reach-settlement-in-custody-dispute/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:47:47+00:00</news:publication_date>
+      <news:title>Elon Musk and Ashley St. Clair Reach…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/thomas-markles-daughter-samantha-starts-100k-fundraiser-insists-hes-innocent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:40:13+00:00</news:publication_date>
+      <news:title>Thomas Markle's Daughter Samantha Starts $100K…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bianca-censoris-wedding-corset-mirrors-kim-kardashians-2019-met-gala-look/</loc>
     <news:news>
       <news:publication>
@@ -3093,57 +3115,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/onlyfans-model-julia-filippo-not-pregnant-with-bucky-irvings-baby-despite-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:25:30+00:00</news:publication_date>
-      <news:title>OnlyFans Model Julia Filippo Not Pregnant with…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/taylor-swifts-former-mansion-sells-for-69-million/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:15:11+00:00</news:publication_date>
-      <news:title>Taylor Swift's Former Mansion Sells For $6.9…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/floyd-mayweather-sues-50-cent-after-rapper-trolls-him-over-money-troubles/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:01:24+00:00</news:publication_date>
-      <news:title>Floyd Mayweather Sues 50 Cent After Rapper…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/love-island-guess-the-christmas-kiddo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:00:15+00:00</news:publication_date>
-      <news:title>'Love Island' Guess The Christmas Kiddo!</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T21:41:54+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T23:19:34+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3154,7 +3132,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T21:41:54+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T23:19:34+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
