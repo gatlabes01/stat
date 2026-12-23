@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jessica-biel-breaks-silence-on-justin-timberlakes-hand-holding-incident/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:00:47+00:00</news:publication_date>
+      <news:title>Jessica Biel Breaks Silence on Justin…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/selling-the-city-star-allegedly-attacked-in-nyc-while-8-months-pregnant/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:00:18+00:00</news:publication_date>
+      <news:title>'Selling The City' Star Allegedly Attacked in…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/lizzo-sued-by-former-stylist-claims-star-allegedly-demanded-she-touch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T02:45:41+00:00</news:publication_date>
+      <news:title>Lizzo Sued by Former Stylist, Claims Star…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/justin-timberlake-insists-he-doesnt-need-professional-help-after-dui-arrest/</loc>
     <news:news>
       <news:publication>
@@ -3379,24 +3412,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/ethan-kleins-h3-podcast-co-host-tamara-joseph-claims-shes-his-mistress/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:15:10+00:00</news:publication_date>
-      <news:title>Ethan Klein's 'H3 Podcast' Co-Host Tamara… |…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T02:54:27+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T04:29:33+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3407,7 +3429,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T02:54:27+00:00</news:publication_date>
+      <news:publication_date>2026-12-23T04:29:33+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
