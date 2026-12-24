@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/shawne-merriman-wrongful-death-lawsuit-playboy-models-parents-seek-138k-in/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:34+00:00</news:publication_date>
+      <news:title>Shawne Merriman Wrongful Death Lawsuit:…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/alabama-barker-hot-shots-to-slay-her-21st-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:14+00:00</news:publication_date>
+      <news:title>Alabama Barker Hot Shots To Slay Her 21st…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/stars-with-santa-who-made-the-nice-list/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:45:46+00:00</news:publication_date>
+      <news:title>Stars With Santa: Who Made the Nice List?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/guess-which-mean-girl-this-santas-helper-turned-into/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:01:00+00:00</news:publication_date>
+      <news:title>Guess Which 'Mean Girl' This Santa's Helper…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/katy-perry-justin-trudeau-enjoy-family-ice-skating-outing-ahead-of-christmas/</loc>
     <news:news>
       <news:publication>
@@ -2950,46 +2994,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/ty-dolla-ign-cant-wait-for-kanye-west-to-renew-vows-with-bianca-censori/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T09:00:36+00:00</news:publication_date>
-      <news:title>Ty Dolla $ign Can't Wait for Kanye West to…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/cheek-of-the-week-guess-this-cheeky-sister-duo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:45:14+00:00</news:publication_date>
-      <news:title>Cheek of the Week -- Guess This Cheeky Sister…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/sloane-in-ferris-buellers-day-off-memba-her/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:01:38+00:00</news:publication_date>
-      <news:title>Sloane In 'Ferris Bueller's Day Off' 'Memba…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T07:58:28+00:00</news:publication_date>
+      <news:publication_date>2026-12-24T10:55:54+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3000,7 +3011,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T07:58:28+00:00</news:publication_date>
+      <news:publication_date>2026-12-24T10:55:54+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
