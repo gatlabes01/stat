@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/katy-perry-justin-trudeau-enjoy-family-ice-skating-outing-ahead-of-christmas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:30:44+00:00</news:publication_date>
+      <news:title>Katy Perry, Justin Trudeau Enjoy Family Ice…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/rhobh-pk-kemsley-claims-dorit-wont-sign-deal-allowing-kids-to-travel-with-him/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:30:35+00:00</news:publication_date>
+      <news:title>'RHOBH' PK Kemsley Claims Dorit Won't Sign…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/ryan-lochte-marries-molly-gillihan-in-christmas-themed-wedding/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T23:30:57+00:00</news:publication_date>
+      <news:title>Ryan Lochte Marries Molly Gillihan in…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/elon-musk-and-ashley-st-clair-reach-settlement-in-custody-dispute/</loc>
     <news:news>
       <news:publication>
@@ -2939,28 +2972,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/michael-jacksons-estate-calls-out-paris-lawyers-claims-they-misunderstand/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:40:33+00:00</news:publication_date>
-      <news:title>Michael Jackson's Estate Calls Out Paris'… |…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/khloe-kardashians-good-american-ordered-to-pay-9-million-to-cancer-stricken-ex/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:10:28+00:00</news:publication_date>
-      <news:title>Khloé Kardashian’s Good American Ordered to… |…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/sloane-in-ferris-buellers-day-off-memba-her/</loc>
     <news:news>
       <news:publication>
@@ -2969,17 +2980,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T08:01:38+00:00</news:publication_date>
       <news:title>Sloane In 'Ferris Bueller's Day Off' 'Memba…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/princes-family-wants-estate-managers-removed-1-million-returned/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:26:35+00:00</news:publication_date>
-      <news:title>Prince's Family Wants Estate Managers…</news:title>
     </news:news>
   </url>
   <url>
@@ -2994,134 +2994,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/floyd-mayweathers-daughter-yaya-opens-up-about-stabbing-nba-youngboys-ex/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:40:40+00:00</news:publication_date>
-      <news:title>Floyd Mayweather's Daughter Yaya Opens Up…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/brandi-glanville-says-mysterious-stomach-bump-has-moved-to-her-face/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:30:02+00:00</news:publication_date>
-      <news:title>Brandi Glanville Says Mysterious Stomach Bump…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/floyd-mayweathers-bankruptcy-battle-intensifies-as-5-more-creditors-join/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:15:22+00:00</news:publication_date>
-      <news:title>Floyd Mayweather's Bankruptcy Battle…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/michael-jacksons-estate-calls-out-paris-lawyers-claims-they-spread-lies-about/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:40:33+00:00</news:publication_date>
-      <news:title>Michael Jackson's Estate Calls Out Paris'…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/convicted-pedophile-teachers-former-colleague-interviewed-about-what-she-saw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:30:34+00:00</news:publication_date>
-      <news:title>Convicted Pedophile Teacher's Former Colleague…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/khloe-kardashian-emma-gredes-good-american-ordered-to-pay-9-million-to-cancer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:10:28+00:00</news:publication_date>
-      <news:title>Khloé Kardashian &amp; Emma Grede's Good American…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/black-ish-creator-kenya-barris-lists-mansion-he-bought-from-zedd-for-179m/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:10:12+00:00</news:publication_date>
-      <news:title>'Black-ish' Creator Kenya Barris Lists Mansion…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/netflixs-the-sticks-slammed-by-humboldt-broncos-bus-crash-victims-family/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T00:00:14+00:00</news:publication_date>
-      <news:title>Netflix's 'The Sticks' Slammed By Humboldt…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/raccoon-that-mauled-4-month-old-bit-another-child-weeks-before/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:54:51+00:00</news:publication_date>
-      <news:title>Raccoon That Mauled 4-Month-Old Bit Another…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/celina-powell-apologizes-for-falsely-claiming-she-had-sex-with-travis-scott/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:45:59+00:00</news:publication_date>
-      <news:title>Celina Powell Apologizes for Falsely Claiming…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/princes-family-members-want-estate-managers-removed-1-million-returned/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:26:35+00:00</news:publication_date>
-      <news:title>Prince's Family Members Want Estate Managers…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T23:19:34+00:00</news:publication_date>
+      <news:publication_date>2026-12-24T01:55:33+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3132,7 +3011,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T23:19:34+00:00</news:publication_date>
+      <news:publication_date>2026-12-24T01:55:33+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
