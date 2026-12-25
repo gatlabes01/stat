@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jennifer-anistons-boyfriend-jim-curtis-shares-christmas-plans-dodges-question/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:04:05+00:00</news:publication_date>
+      <news:title>Jennifer Aniston’s Boyfriend Jim Curtis Shares…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/actress-jenifer-lewis-explains-getting-duped-out-of-50k-by-alleged-con-man/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:38:26+00:00</news:publication_date>
+      <news:title>Actress Jenifer Lewis Explains Getting Duped…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/lanisha-cole-posts-about-nick-cannon-amid-drama-with-bre-tiesi/</loc>
     <news:news>
       <news:publication>
@@ -2719,101 +2741,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-claims-he-told-britney-spears-hed-raise-their-baby/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:30:31+00:00</news:publication_date>
-      <news:title>Justin Timberlake Claims He Told Britney…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/kyle-richards-defends-nicky-hilton-over-lobster-salad-drama/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:05:11+00:00</news:publication_date>
-      <news:title>Kyle Richards Defends Nicky Hilton Over…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/justin-timberlake-says-he-was-sexually-abused-when-he-was-3-years-old/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:00:39+00:00</news:publication_date>
-      <news:title>Justin Timberlake Says He Was Sexually Abused…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/elizabeth-holmes-makes-new-bid-to-overturn-theranos-fraud-conviction/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:50:48+00:00</news:publication_date>
-      <news:title>Elizabeth Holmes Makes New Bid to Overturn…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/joy-behar-cutting-back-on-the-view-hosting-duties-due-to-shoulder-injury/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:43:21+00:00</news:publication_date>
-      <news:title>Joy Behar Cutting Back on 'The View' Hosting…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/two-of-the-cornell-7-seek-dismissal-of-sexual-assault-lawsuit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:30:32+00:00</news:publication_date>
-      <news:title>Two of the 'Cornell 7' Seek Dismissal of…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/lawyer-for-khloe-kardashians-good-american-ex-employee-says-reality-star-had-no/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:30:16+00:00</news:publication_date>
-      <news:title>Lawyer For Khloé Kardashian's Good American…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/britney-spears-likely-to-attend-family-christmas-dad-jamie-could-join/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:00:29+00:00</news:publication_date>
-      <news:title>Britney Spears Likely to Attend Family…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T00:56:42+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T02:41:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2824,7 +2758,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T00:56:42+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T02:41:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
