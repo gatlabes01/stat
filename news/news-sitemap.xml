@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/elderly-man-arrested-for-murder-in-colorado-after-56-years-on-the-lam/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T14:23:41+00:00</news:publication_date>
+      <news:title>Elderly Man Arrested For Murder in Colorado…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/chevy-chases-wife-gives-health-update-after-the-actor-puilled-out-of-recent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:53:38+00:00</news:publication_date>
+      <news:title>Chevy Chase's Wife Gives Health Update After…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/savannah-guthrie-honors-her-missing-mom-in-touching-christmas-eve-tribute/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:39:26+00:00</news:publication_date>
+      <news:title>Savannah Guthrie Honors Her Missing Mom in…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/jake-paul-knocked-out-cold-by-cedric-doumbe-during-boxing-match/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:18:08+00:00</news:publication_date>
+      <news:title>Jake Paul Knocked Out Cold by Cédric Doumbé…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sexy-celebrity-santas-guess-who/</loc>
     <news:news>
       <news:publication>
@@ -2686,24 +2730,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/brian-thompsons-mom-reveals-horrible-moment-she-learned-her-son-was-shot-by/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:01:51+00:00</news:publication_date>
-      <news:title>Brian Thompson's Mom Reveals 'Horrible' Moment…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T09:32:26+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T14:57:36+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2714,7 +2747,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T09:32:26+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T14:57:36+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
