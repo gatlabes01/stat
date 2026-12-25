@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/sexy-celebrity-santas-guess-who/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:45:03+00:00</news:publication_date>
+      <news:title>Sexy Celebrity Santas Guess Who!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/santas-elf-in-home-alone-memba-her/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:01:29+00:00</news:publication_date>
+      <news:title>Santa's Elf In 'Home Alone' 'Memba Her?!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/jennifer-anistons-boyfriend-jim-curtis-shares-christmas-plans-dodges-question/</loc>
     <news:news>
       <news:publication>
@@ -2675,68 +2697,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/quadruple-amputee-murder-suspect-dayton-webber-facing-new-legal-trouble/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:00:58+00:00</news:publication_date>
-      <news:title>Quadruple Amputee Murder Suspect Dayton Webber…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/guess-the-actress-flashing-her-abs-in-a-crop-top/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:00:39+00:00</news:publication_date>
-      <news:title>Guess The Actress Flashing Her Abs in A Crop Top</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/tap-in-stassie-karanikolaou-beyonce-jay-z-harry-potter-delilah-belle-hamlin/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:45:16+00:00</news:publication_date>
-      <news:title>Tap-In: Stassie Karanikolaou, Beyoncé, Jay-Z,…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/billie-eilish-glamour-shots-to-slay-her-25th-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:01:30+00:00</news:publication_date>
-      <news:title>Billie Eilish Glamour Shots To Slay Her 25th…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jessica-biel-reveals-her-nsfw-first-instinct-when-dating-justin-timberlake/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:20+00:00</news:publication_date>
-      <news:title>Jessica Biel Reveals Her NSFW First Instinct…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T07:14:30+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T09:32:26+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2747,7 +2714,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T07:14:30+00:00</news:publication_date>
+      <news:publication_date>2026-12-25T09:32:26+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
