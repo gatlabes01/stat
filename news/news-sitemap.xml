@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/pink-ex-carey-hart-reunite-for-christmas-with-kids/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:29:15+00:00</news:publication_date>
+      <news:title>Pink &amp; Ex Carey Hart Reunite for Christmas…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/missing-5-year-old-boy-with-autism-found-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:56:31+00:00</news:publication_date>
+      <news:title>Missing 5-Year-Old Boy With Autism Found Dead</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ohio-man-allegedly-killed-by-friends-over-playstation-5/</loc>
     <news:news>
       <news:publication>
@@ -97,7 +119,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T23:03:57+00:00</news:publication_date>
-      <news:title>Miami Heat dancer Kamalia Soleil Breaks…</news:title>
+      <news:title>Miami Heat Dancer Kamalia Soleil Breaks…</news:title>
     </news:news>
   </url>
   <url>
@@ -2400,68 +2422,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/teen-accused-of-killing-nyc-chef-allegedly-threatened-10-year-old-girl-with/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:51:20+00:00</news:publication_date>
-      <news:title>Teen Accused of Killing NYC Chef Allegedly…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/taylor-swift-vanity-fair-writer-reveals-she-fled-home-amid-nightmare-harassment/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:20:10+00:00</news:publication_date>
-      <news:title>Taylor Swift Vanity Fair Writer Reveals She…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/nick-cannons-baby-mama-abby-de-la-rosa-reveals-they-live-in-separate-homes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:50:06+00:00</news:publication_date>
-      <news:title>Nick Cannon's Baby Mama Abby De La Rosa…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/fboy-island-star-cj-franco-helps-stop-homeless-man-violently-attacking-guy-with/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:36:50+00:00</news:publication_date>
-      <news:title>'FBoy Island' Star CJ Franco Helps Stop…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/chicago-med-star-marlyne-barrett-accused-husband-of-cheating-before-her-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:36:31+00:00</news:publication_date>
-      <news:title>'Chicago Med' Star Marlyne Barrett Accused…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T13:30:41+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T14:54:01+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2472,7 +2439,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T13:30:41+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T14:54:01+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
