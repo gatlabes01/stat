@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/ilhan-omar-investigation-feds-issue-80-subpoenas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T21:45:47+00:00</news:publication_date>
+      <news:title>Ilhan Omar Investigation: Feds Issue 80…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/former-nhl-star-antti-niemis-cause-of-death-withheld-by-finnish-authorities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T20:52:06+00:00</news:publication_date>
+      <news:title>Former NHL Star Antti Niemi's Cause of Death…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/florida-apartment-stabbing-leaves-3-children-1-woman-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:54:55+00:00</news:publication_date>
+      <news:title>Florida Apartment Stabbing Leaves 3 Children,…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/seattle-seahawks-mascot-lands-on-fans-head-sinks-talons-into-beanie/</loc>
     <news:news>
       <news:publication>
@@ -2389,68 +2422,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/rae-sremmurds-dj-jay-sremm-shot-outside-waffle-house/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T21:24:30+00:00</news:publication_date>
-      <news:title>Rae Sremmurd's DJ Jay Sremm Shot Outside…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ray-j-dresses-up-as-santa-christmas-carols-with-natalie-nunn-other-baddies/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:49:07+00:00</news:publication_date>
-      <news:title>Ray J Dresses Up as Santa, Christmas Carols…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jojo-siwa-sings-breakup-anthems-after-split-from-chris-hughes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:16:54+00:00</news:publication_date>
-      <news:title>JoJo Siwa Sings Breakup Anthems After Split…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/all-tucked-in-stars-show-off-their-festive-family-fits/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:00:23+00:00</news:publication_date>
-      <news:title>All Tucked In! Stars Show Off Their Festive…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/luigi-mangione-haunting-brian-thompson-footage-shows-him-laughing-with-sons/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T19:33:23+00:00</news:publication_date>
-      <news:title>Luigi Mangione: Haunting Brian Thompson…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T19:13:50+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T22:08:55+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2461,7 +2439,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T19:13:50+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T22:08:55+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
