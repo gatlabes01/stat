@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jessica-simpson-estranged-husband-eric-johnson-reunite-for-family-christmas/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:10:34+00:00</news:publication_date>
+      <news:title>Jessica Simpson &amp; Estranged Husband Eric…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/ilhan-omar-investigation-feds-issue-80-subpoenas/</loc>
     <news:news>
       <news:publication>
@@ -2389,46 +2400,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/the-brady-bunch-star-barry-williams-gives-tour-of-famous-house/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T22:54:16+00:00</news:publication_date>
-      <news:title>'The Brady Bunch' Star Barry Williams Gives…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/emilie-kiser-husband-brady-welcome-baby-no-3-after-son-triggs-death/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T22:27:58+00:00</news:publication_date>
-      <news:title>Emilie Kiser &amp; Husband Brady Welcome Baby No.…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/detroit-lions-jameson-williams-claims-sextortion-after-accuser-allegedly-leaked/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T22:14:46+00:00</news:publication_date>
-      <news:title>Detroit Lions' Jameson Williams Claims…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T22:08:55+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T22:54:40+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2439,7 +2417,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T22:08:55+00:00</news:publication_date>
+      <news:publication_date>2026-12-26T22:54:40+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
