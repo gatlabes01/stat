@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/celebs-escape-for-the-holidays-alix-earle-chloe-bailey-and-more-soak-up-the-sun/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:45:50+00:00</news:publication_date>
+      <news:title>Celebs Escape for the Holidays! Alix Earle,…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/sunday-slay-sofia-franklyn-is-dropping-the-mic-and-hot-shots/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:01:10+00:00</news:publication_date>
+      <news:title>Sunday Slay: Sofia Franklyn Is Dropping The…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/illinois-man-23-dies-from-rare-disease-more-than-a-year-after-tick-bite/</loc>
     <news:news>
       <news:publication>
@@ -2378,35 +2400,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/sunday-slay-kathryn-newtons-hot-shots-are-marvel-ous/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:45:18+00:00</news:publication_date>
-      <news:title>Sunday Slay: Kathryn Newton's Hot Shots Are…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/celebrity-christmas-trees-2026-hollywood-gets-merry/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:01:19+00:00</news:publication_date>
-      <news:title>Celebrity Christmas Trees 2026 ... Hollywood…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T07:30:55+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T08:48:18+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2417,7 +2417,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T07:30:55+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T08:48:18+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
