@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/cindy-crawford-rande-kaia-gerber-on-first-holiday-vacation-since-presleys-death/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:41+00:00</news:publication_date>
+      <news:title>Cindy Crawford, Rande &amp; Kaia Gerber On First…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/sydney-sweeney-victoria-justice-more-pose-with-holiday-lights/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:30+00:00</news:publication_date>
+      <news:title>Sydney Sweeney, Victoria Justice, More Pose…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kanye-west-drops-footage-of-wedding-ceremony-with-bianca-censori/</loc>
     <news:news>
       <news:publication>
@@ -2378,35 +2400,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/decembeards-better-scruff-or-smooth/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T20:00:49+00:00</news:publication_date>
-      <news:title>Decembeards -- Better Scruff Or Smooth?!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/rhobh-star-bozoma-saint-john-suffers-devastating-injuries-after-falling-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T19:52:59+00:00</news:publication_date>
-      <news:title>'RHOBH' Star Bozoma Saint John Suffers…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T19:15:58+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T20:15:41+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2417,7 +2417,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T19:15:58+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T20:15:41+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
