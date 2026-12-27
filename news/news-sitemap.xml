@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/florida-teen-girl-accused-of-stabbing-dad-to-death-in-fight-over-cell-phone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:29:55+00:00</news:publication_date>
+      <news:title>Florida Teen Girl Accused of Stabbing Dad to…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/nyc-subway-death-jacky-liangs-family-travels-to-china-to-tell-his-mother-he-was/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:07:05+00:00</news:publication_date>
+      <news:title>NYC Subway Death: Jacky Liang's Family Travels…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/bluefaces-mom-karlissa-speaks-out-on-viral-christmas-fight/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:42:05+00:00</news:publication_date>
+      <news:title>Blueface’s Mom Karlissa Speaks Out on Viral…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/chicago-bears-fans-under-police-investigation-for-brutal-beatdown-caught-on/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:00:01+00:00</news:publication_date>
+      <news:title>Chicago Bears Fans Under Police Investigation…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/timothee-chalamets-wildest-styles-to-celebrate-his-31st-bday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:55+00:00</news:publication_date>
+      <news:title>Timothée Chalamet's Wildest Styles To…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/erika-jayne-designer-fighting-to-see-her-amex-records-amid-malicious/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:40+00:00</news:publication_date>
+      <news:title>Erika Jayne: Designer Fighting to See Her Amex…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/celebs-escape-for-the-holidays-alix-earle-chloe-bailey-and-more-soak-up-the-sun/</loc>
     <news:news>
       <news:publication>
@@ -2334,79 +2400,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/kylie-jenner-timothee-chalamet-head-to-snl-afterparties-after-f-bomb-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:47:30+00:00</news:publication_date>
-      <news:title>Kylie Jenner &amp; Timothée Chalamet Head to 'SNL'…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/charlie-sheen-says-he-wants-out-of-los-angeles-for-good/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:44:22+00:00</news:publication_date>
-      <news:title>Charlie Sheen Says He Wants Out of Los Angeles…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/former-chicago-blackhawks-goalie-antti-niemi-dead-at-43/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:11:36+00:00</news:publication_date>
-      <news:title>Former Chicago Blackhawks Goalie Antti Niemi…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/timothee-chalamet-warns-we-all-might-fing-die-because-of-ai-during-snl/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:04:45+00:00</news:publication_date>
-      <news:title>Timothée Chalamet Warns We All Might 'F***ing'…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/erika-jayne-settles-divorce-from-tom-girardi-after-his-embezzlement-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:00:32+00:00</news:publication_date>
-      <news:title>Erika Jayne Settles Divorce From Tom Girardi…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jojo-birthday-hot-shots-to-slay-her-36th-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:00:07+00:00</news:publication_date>
-      <news:title>JoJo Birthday Hot Shots To Slay Her 36th…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T08:48:18+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T14:47:54+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2417,7 +2417,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T08:48:18+00:00</news:publication_date>
+      <news:publication_date>2026-12-27T14:47:54+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
