@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/bluefaces-baby-mama-admits-to-pooping-on-his-porch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:15:49+00:00</news:publication_date>
+      <news:title>Blueface's Baby Mama Admits to Pooping on His…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/rhobh-pk-kemsleys-lawyers-claim-dorit-took-piano-artwork-that-belonged-to-him/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:20:59+00:00</news:publication_date>
+      <news:title>'RHOBH' PK Kemsley’s Lawyers Claim Dorit Took…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/chevy-chases-health-issues-wont-hold-him-down-still-on-for-national-lampoon/</loc>
     <news:news>
       <news:publication>
@@ -2356,90 +2378,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/charlie-forde-josie-canseco-and-corey-feldman-help-rescue-beagles-from-testing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T02:30:09+00:00</news:publication_date>
-      <news:title>Charlie Forde, Josie Canseco and Corey Feldman…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/joe-pesci-hasnt-been-approached-for-home-alone-sequel-return-uncertain/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T02:15:19+00:00</news:publication_date>
-      <news:title>Joe Pesci Hasn't Been Approached for 'Home…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/emma-gredes-husband-jens-previously-sued-for-breach-of-contract/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T02:10:07+00:00</news:publication_date>
-      <news:title>Emma Grede's Husband Jens Previously Sued For…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/emma-gredes-husband-jens-previously-sued-for-fraud/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T02:10:07+00:00</news:publication_date>
-      <news:title>Emma Grede's Husband Jens Previously Sued For…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/jonbenet-ramseys-family-vows-to-keep-fighting-for-justice-30-years-after-murder/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T02:00:46+00:00</news:publication_date>
-      <news:title>JonBenét Ramsey's Family Vows to Keep Fighting…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/ruby-franke-denied-parole-after-kids-impassioned-plea-to-keep-her-locked-up/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T01:07:32+00:00</news:publication_date>
-      <news:title>Ruby Franke Denied Parole After Kids'…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/aaron-carters-dentist-argues-singers-5-year-old-son-shouldnt-be-at-trial/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T01:00:47+00:00</news:publication_date>
-      <news:title>Aaron Carter's Dentist Argues Singer's…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T00:49:49+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T03:39:50+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2450,7 +2395,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T00:49:49+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T03:39:50+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
