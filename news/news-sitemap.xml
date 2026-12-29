@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/emma-hernan-hot-shots-to-slay-her-35th-birthday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:01:35+00:00</news:publication_date>
+      <news:title>Emma Hernan Hot Shots To Slay Her 35th Birthday!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/bluefaces-baby-mama-admits-to-pooping-on-his-porch/</loc>
     <news:news>
       <news:publication>
@@ -2367,24 +2378,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/guess-who-this-christmas-cutie-turned-into/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:01:02+00:00</news:publication_date>
-      <news:title>Guess Who This Christmas Cutie Turned Into!</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T03:39:50+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T08:17:47+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2395,7 +2395,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T03:39:50+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T08:17:47+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
