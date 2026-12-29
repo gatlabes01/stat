@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/raising-the-cannons-star-lanisha-cole-got-divorced-years-before-she-had-kid/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:44+00:00</news:publication_date>
+      <news:title>'Raising The Cannons' Star LaNisha Cole Got…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/celebrity-deaths-in-2026-dolly-parton-catherine-ohara-rj-mitte/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:45:06+00:00</news:publication_date>
+      <news:title>Celebrity Deaths in 2026: Dolly Parton,…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/emma-hernan-hot-shots-to-slay-her-35th-birthday/</loc>
     <news:news>
       <news:publication>
@@ -2356,35 +2378,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/amanda-bynes-seen-with-apparent-nitrous-oxide-canister-in-new-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:00:28+00:00</news:publication_date>
-      <news:title>Amanda Bynes Seen With Apparent Nitrous Oxide…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/lattos-hot-shots-to-kick-off-her-28th-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:45:03+00:00</news:publication_date>
-      <news:title>Latto's Hot Shots To Kick Off Her 28th Birthday</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T08:17:47+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T11:38:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2395,7 +2395,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T08:17:47+00:00</news:publication_date>
+      <news:publication_date>2026-12-29T11:38:19+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
