@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/stefon-diggs-baby-mama-allegedly-harassed-hairstylist-with-rapper-larry-june/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:00:53+00:00</news:publication_date>
+      <news:title>Stefon Diggs' Baby Mama Allegedly Harassed…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/cheek-of-the-week-tammy-hembrows-cheeky-plaid-bikini/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:45:41+00:00</news:publication_date>
+      <news:title>Cheek Of The Week -- Tammy Hembrow's Cheeky…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/kiss-2026-goodbye-with-these-smoochin-stars/</loc>
     <news:news>
       <news:publication>
@@ -2774,46 +2796,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/shawne-merriman-wrongful-death-lawsuit-playboy-models-parents-seek-138k-in/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:00:34+00:00</news:publication_date>
-      <news:title>Shawne Merriman Wrongful Death Lawsuit:…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/alabama-barker-hot-shots-to-slay-her-21st-birthday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:00:14+00:00</news:publication_date>
-      <news:title>Alabama Barker Hot Shots To Slay Her 21st…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/stars-with-santa-who-made-the-nice-list/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:45:46+00:00</news:publication_date>
-      <news:title>Stars With Santa: Who Made the Nice List?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T08:42:30+00:00</news:publication_date>
+      <news:publication_date>2026-12-31T11:37:58+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -2824,7 +2813,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T08:42:30+00:00</news:publication_date>
+      <news:publication_date>2026-12-31T11:37:58+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
