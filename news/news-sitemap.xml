@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jameela-jamil-says-she-nearly-died-from-illness-that-landed-her-in-bed-for-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:01:23+00:00</news:publication_date>
+      <news:title>Jameela Jamil Says She Nearly Died From…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/tyrese-gibson-says-working-with-james-franco-was-horrible/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:52:16+00:00</news:publication_date>
+      <news:title>Tyrese Gibson Says Working With James Franco…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/ethan-klein-says-hes-seeking-restraining-order-against-alleged-mistress-tamara/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:50:16+00:00</news:publication_date>
+      <news:title>Ethan Klein Says He's Seeking Restraining…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/love-hip-hop-star-brooke-valentine-suffered-heart-attack-after-giving-birth-to/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:45:55+00:00</news:publication_date>
+      <news:title>'Love &amp; Hip Hop' Star Brooke Valentine…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/new-york-hospital-provided-donor-organs-to-foreign-countries-for-huge-fees/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:34:12+00:00</news:publication_date>
+      <news:title>New York Hospital Provided Donor Organs to…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/porn-star-chantal-danielle-was-alone-with-young-kid-during-suspected-overdose/</loc>
     <news:news>
       <news:publication>
@@ -3016,46 +3071,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/jennifer-anistons-boyfriend-jim-curtis-shares-christmas-plans-dodges-question/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T02:04:05+00:00</news:publication_date>
-      <news:title>Jennifer Aniston’s Boyfriend Jim Curtis Shares…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/actress-jenifer-lewis-explains-getting-duped-out-of-50k-by-alleged-con-man/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:38:26+00:00</news:publication_date>
-      <news:title>Actress Jenifer Lewis Explains Getting Duped…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/lanisha-cole-posts-about-nick-cannon-amid-drama-with-bre-tiesi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:43:48+00:00</news:publication_date>
-      <news:title>LaNisha Cole Posts About Nick Cannon Amid…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T00:24:55+00:00</news:publication_date>
+      <news:publication_date>2027-01-01T02:57:25+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3066,7 +3088,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T00:24:55+00:00</news:publication_date>
+      <news:publication_date>2027-01-01T02:57:25+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
