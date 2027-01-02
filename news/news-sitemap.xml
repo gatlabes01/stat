@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://detailz.xyz/news/jetblue-flights-landing-gear-collapses-leading-to-ground-stop-at-florida-airport/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T23:04:13+00:00</news:publication_date>
+      <news:title>JetBlue Flight's Landing Gear Collapses…</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://detailz.xyz/news/bella-hadids-ex-adan-banuelos-engaged-to-former-gf-months-after-splitting-from/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Detailz</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:19:48+00:00</news:publication_date>
+      <news:title>Bella Hadid’s Ex Adan Banuelos Engaged To…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://detailz.xyz/news/sommer-ray-rings-in-2027-as-a-sexy-silver-ball-drop/</loc>
     <news:news>
       <news:publication>
@@ -3137,46 +3159,13 @@
     </news:news>
   </url>
   <url>
-    <loc>https://detailz.xyz/news/miami-heat-dancer-kamalia-soleil-breaks-silence-after-collapsing-during/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:03:57+00:00</news:publication_date>
-      <news:title>Miami Heat Dancer Kamalia Soleil Breaks…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/olympic-track-star-clarence-munyai-dead-at-28/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:52:40+00:00</news:publication_date>
-      <news:title>Olympic Track Star Clarence Munyai Dead at 28</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://detailz.xyz/news/millie-bobby-brown-shares-video-from-first-family-christmas-since-adopting-son/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Detailz</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:43:22+00:00</news:publication_date>
-      <news:title>Millie Bobby Brown Shares Video From First…</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://detailz.xyz/news/tmz-nyp-the-low-down-the-fdic-wont-protect-consumers-from-ai/</loc>
     <news:news>
       <news:publication>
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T22:14:34+00:00</news:publication_date>
+      <news:publication_date>2027-01-02T00:07:04+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' The FDIC Won't…</news:title>
     </news:news>
   </url>
@@ -3187,7 +3176,7 @@
         <news:name>Detailz</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T22:14:34+00:00</news:publication_date>
+      <news:publication_date>2027-01-02T00:07:04+00:00</news:publication_date>
       <news:title>TMZ, NYP 'The Low Down:' A.I. Will Loot Banks…</news:title>
     </news:news>
   </url>
